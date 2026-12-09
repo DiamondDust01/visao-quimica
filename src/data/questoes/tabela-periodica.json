@@ -9,7 +9,7 @@
       "resolucaoPassoAPasso": ["Mendeleev organizou os elementos pela massa atômica, com alguns ajustes.", "Moseley mostrou que a ordem correta é a do número atômico (número de prótons).", "A tabela atual segue o número atômico."],
       "dica": "Qual número identifica cada elemento?",
       "errosComuns": [{ "descricao": "A massa atômica foi o critério de Mendeleev; a tabela atual usa o número atômico.", "resposta": "a" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "tab-historia-q2", "temaId": "tab-historia", "etapa": "ef-9", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -19,7 +19,7 @@
       "resolucaoPassoAPasso": ["Mendeleev agrupou elementos com propriedades semelhantes.", "Quando a sequência não encaixava, deixou lacunas para elementos desconhecidos.", "Elementos como o gálio e o germânio foram descobertos depois, com propriedades próximas das previstas."],
       "dica": "As lacunas eram uma previsão.",
       "errosComuns": [{ "descricao": "Nenhum gás nobre tinha sido isolado quando Mendeleev publicou a tabela, em 1869.", "resposta": "c" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "tab-historia-q3", "temaId": "tab-historia", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -29,7 +29,7 @@
       "resolucaoPassoAPasso": ["Ao ordenar os elementos por número atômico, propriedades parecidas reaparecem em intervalos regulares.", "É essa repetição que define períodos e grupos."],
       "dica": "Qual grandeza ordena a tabela atual?",
       "errosComuns": [{ "descricao": "Essa era a formulação de Mendeleev; a atual usa o número atômico.", "resposta": "b" }, { "descricao": "Quem tem propriedades parecidas são os elementos de um mesmo grupo, não de um período.", "resposta": "c" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "tab-periodos-grupos-q1", "temaId": "tab-periodos-grupos", "etapa": "ef-9", "dificuldade": 1, "tipo": "multipla-escolha",
@@ -39,7 +39,7 @@
       "resolucaoPassoAPasso": ["Elementos do mesmo grupo têm o mesmo número de elétrons de valência.", "Por isso reagem de modo parecido: suas propriedades químicas são semelhantes.", "O mesmo número de camadas é característica dos elementos de um mesmo período (linha)."],
       "dica": "Coluna = família.",
       "errosComuns": [{ "descricao": "Mesmo número de camadas é característica de um período (linha), não de um grupo.", "resposta": "d" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "tab-periodos-grupos-q2", "temaId": "tab-periodos-grupos", "etapa": "em-1", "dificuldade": 1, "tipo": "tabela-periodica",
@@ -48,7 +48,7 @@
       "resolucaoPassoAPasso": ["O grupo 17 é o dos halogênios: F, Cl, Br, I, At.", "O do 3º período é o cloro (Cl)."],
       "dica": "O grupo 17 é o dos halogênios.",
       "errosComuns": [{ "descricao": "O flúor é do grupo 17, mas está no 2º período.", "resposta": "F" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "tab-periodos-grupos-q3", "temaId": "tab-periodos-grupos", "etapa": "ef-9", "dificuldade": 1, "tipo": "tabela-periodica",
@@ -57,7 +57,7 @@
       "resolucaoPassoAPasso": ["Os gases nobres ficam no grupo 18, a última coluna.", "No 2º período, o gás nobre é o neônio (Ne)."],
       "dica": "Gases nobres ficam na última coluna.",
       "errosComuns": [{ "descricao": "O hélio é o gás nobre do 1º período.", "resposta": "He" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "tab-localizacao-configuracao-q1", "temaId": "tab-localizacao-configuracao", "etapa": "em-1", "dificuldade": 2, "tipo": "tabela-periodica",
@@ -66,7 +66,7 @@
       "resolucaoPassoAPasso": ["Some os elétrons: 2 + 2 + 6 + 2 + 3 = 15. Átomo neutro: *Z* = 15.", "Camada de valência 3s² 3p³: 3º período, grupo 15.", "É o fósforo (P)."],
       "dica": "Some os expoentes para achar o número atômico.",
       "errosComuns": [{ "descricao": "O nitrogênio tem a mesma valência (s² p³), mas na camada 2.", "resposta": "N" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "tab-localizacao-configuracao-q2", "temaId": "tab-localizacao-configuracao", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -76,7 +76,7 @@
       "resolucaoPassoAPasso": ["O período é o número da camada de valência: 4.", "São 2 + 5 = 7 elétrons de valência num elemento do bloco p: grupo 17 (10 + 7).", "É o bromo."],
       "dica": "No bloco p, grupo = 10 + número de elétrons de valência.",
       "errosComuns": [{ "descricao": "Usou o expoente do p como número do grupo; no bloco p o grupo é 10 + elétrons de valência.", "resposta": "c" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "tab-localizacao-configuracao-q3", "temaId": "tab-localizacao-configuracao", "etapa": "em-1", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -86,7 +86,7 @@
       "resolucaoPassoAPasso": ["O último subnível preenchido é o d: bloco d (metal de transição).", "A camada mais externa é a 4: 4º período.", "Grupo = elétrons em 4s + 3d = 2 + 5 = 7. É o manganês."],
       "dica": "Nos metais de transição, some os elétrons do s mais externo e do d.",
       "errosComuns": [{ "descricao": "O 3d é preenchido no 4º período, não no 3º.", "resposta": "c" }, { "descricao": "O bloco é definido pelo último subnível preenchido, que é o d.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "tab-metais-ametais-q1", "temaId": "tab-metais-ametais", "etapa": "ef-9", "dificuldade": 1, "tipo": "associacao",
@@ -97,7 +97,7 @@
       "resolucaoPassoAPasso": ["Metais ficam à esquerda e no centro da tabela: ferro e sódio.", "Ametais ficam à direita: enxofre.", "Gases nobres ficam na última coluna: hélio."],
       "dica": "Use a posição na tabela.",
       "errosComuns": [{ "descricao": "O sódio é um metal (alcalino), mesmo sendo mole e muito reativo." }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "tab-metais-ametais-q2", "temaId": "tab-metais-ametais", "etapa": "ef-9", "dificuldade": 1, "tipo": "multipla-escolha",
@@ -107,7 +107,7 @@
       "resolucaoPassoAPasso": ["Metais têm elétrons livres para se mover, o que os torna bons condutores.", "Também são maleáveis, dúcteis e têm brilho metálico; quase todos são sólidos à temperatura ambiente (o mercúrio é líquido)."],
       "dica": "Do que são feitos os fios elétricos?",
       "errosComuns": [{ "descricao": "Ser quebradiço é típico de ametais sólidos, como o enxofre.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "tab-metais-ametais-q3", "temaId": "tab-metais-ametais", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -117,7 +117,7 @@
       "resolucaoPassoAPasso": ["O hidrogênio tem 1 elétron de valência, por isso costuma aparecer na coluna 1.", "Suas propriedades, porém, são as de um ametal: gás de moléculas diatômicas, que faz ligações covalentes."],
       "dica": "Pense nas propriedades, não só na posição.",
       "errosComuns": [{ "descricao": "O hidrogênio tem só 1 elétron.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "tab-familias-representativas-q1", "temaId": "tab-familias-representativas", "etapa": "em-1", "dificuldade": 1, "tipo": "associacao",
@@ -128,7 +128,7 @@
       "resolucaoPassoAPasso": ["Li: grupo 1, alcalino. Ca: grupo 2, alcalinoterroso.", "O: grupo 16, calcogênio. Cl: grupo 17, halogênio."],
       "dica": "Localize cada um na tabela e veja a coluna.",
       "errosComuns": [{ "descricao": "Trocar calcogênios (grupo 16) e halogênios (grupo 17)." }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "tab-familias-representativas-q2", "temaId": "tab-familias-representativas", "etapa": "em-1", "dificuldade": 2, "tipo": "tabela-periodica",
@@ -137,7 +137,7 @@
       "resolucaoPassoAPasso": ["Nos halogênios, o estado físico muda ao descer o grupo: flúor e cloro são gases, bromo é líquido e iodo é sólido.", "O líquido é o bromo (Br)."],
       "dica": "Descendo o grupo, as moléculas ficam maiores e as forças entre elas aumentam.",
       "errosComuns": [{ "descricao": "O iodo é sólido à temperatura ambiente (forma cristais escuros).", "resposta": "I" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "tab-familias-representativas-q3", "temaId": "tab-familias-representativas", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -147,7 +147,7 @@
       "resolucaoPassoAPasso": ["Os metais alcalinos têm 1 elétron de valência.", "Perdendo esse elétron, ficam com a configuração de um gás nobre e carga 1+."],
       "dica": "Quantos elétrons de valência tem um elemento do grupo 1?",
       "errosComuns": [{ "descricao": "Carga 2+ é típica dos alcalinoterrosos (grupo 2).", "resposta": "b" }, { "descricao": "Metais perdem elétrons e formam cátions, não ânions.", "resposta": "c" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "tab-metais-transicao-q1", "temaId": "tab-metais-transicao", "etapa": "em-1", "dificuldade": 2, "tipo": "tabela-periodica",
@@ -156,7 +156,7 @@
       "resolucaoPassoAPasso": ["O grupo 11 tem cobre, prata e ouro.", "No 4º período está o cobre (Cu), ótimo condutor e mais barato que a prata."],
       "dica": "O grupo 11 tem metais usados em moedas e joias.",
       "errosComuns": [{ "descricao": "A prata também é do grupo 11, mas está no 5º período.", "resposta": "Ag" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "tab-metais-transicao-q2", "temaId": "tab-metais-transicao", "etapa": "em-1", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -166,7 +166,7 @@
       "resolucaoPassoAPasso": ["Nos compostos, os orbitais d do metal ficam com energias um pouco diferentes.", "Um elétron pode absorver luz visível para passar de um orbital d para outro.", "Enxergamos a cor complementar da luz absorvida."],
       "dica": "Cor aparece quando parte da luz visível é absorvida.",
       "errosComuns": [{ "descricao": "Um objeto que reflete toda a luz parece branco, não colorido.", "resposta": "d" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "tab-metais-transicao-q3", "temaId": "tab-metais-transicao", "etapa": "tecnico", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -176,7 +176,7 @@
       "resolucaoPassoAPasso": ["Nesses elementos, os elétrons mais energéticos ocupam subníveis f (4f nos lantanídeos e 5f nos actinídeos).", "Por isso são chamados de **elementos de transição interna**, do bloco *f*."],
       "dica": "Eles preenchem o subnível com capacidade para 14 elétrons.",
       "errosComuns": [{ "descricao": "O bloco d é o dos metais de transição externa.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "tab-raio-atomico-q1", "temaId": "tab-raio-atomico", "etapa": "em-1", "dificuldade": 2, "tipo": "ordenacao",
@@ -187,7 +187,7 @@
       "resolucaoPassoAPasso": ["Descendo um grupo, cada elemento tem uma camada eletrônica a mais.", "Mais camadas significam átomo maior: Li < Na < K < Rb."],
       "dica": "Quem tem mais camadas eletrônicas?",
       "errosComuns": [{ "descricao": "Inverter a tendência: no grupo, o raio aumenta de cima para baixo." }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "tab-raio-atomico-q2", "temaId": "tab-raio-atomico", "etapa": "em-1", "dificuldade": 2, "tipo": "tabela-periodica",
@@ -196,7 +196,7 @@
       "resolucaoPassoAPasso": ["No mesmo período, todos têm 3 camadas.", "Da esquerda para a direita, a carga nuclear aumenta e puxa mais os elétrons, e o raio diminui.", "O maior raio fica no início do período: sódio (Na)."],
       "dica": "Com o mesmo número de camadas, o que muda é a atração do núcleo.",
       "errosComuns": [{ "descricao": "O argônio fica no fim do período: tem mais prótons atraindo as mesmas 3 camadas, e seu raio é bem menor que o do sódio.", "resposta": "Ar" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "tab-raio-atomico-q3", "temaId": "tab-raio-atomico", "etapa": "em-1", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -206,7 +206,7 @@
       "resolucaoPassoAPasso": ["Na: 1s² 2s² 2p⁶ 3s¹ (3 camadas). \\ce{Na+}: 1s² 2s² 2p⁶ (2 camadas).", "Com uma camada a menos e a mesma carga nuclear atraindo menos elétrons, o cátion é bem menor que o átomo."],
       "dica": "Quantas camadas sobram depois de perder o elétron?",
       "errosComuns": [{ "descricao": "Cátions são sempre menores que os átomos de origem.", "resposta": "b" }, { "descricao": "Cátion se forma pela perda de elétrons, não pelo ganho.", "resposta": "d" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "tab-energia-ionizacao-q1", "temaId": "tab-energia-ionizacao", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -216,7 +216,7 @@
       "resolucaoPassoAPasso": ["Ionizar é retirar um elétron, formando um cátion.", "A energia de ionização mede o quanto custa essa retirada no átomo isolado (gasoso)."],
       "dica": "Ionizar = formar íon positivo.",
       "errosComuns": [{ "descricao": "Essa é a definição de afinidade eletrônica.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "tab-energia-ionizacao-q2", "temaId": "tab-energia-ionizacao", "etapa": "em-1", "dificuldade": 2, "tipo": "tabela-periodica",
@@ -225,7 +225,7 @@
       "resolucaoPassoAPasso": ["Descendo o grupo, o elétron de valência fica mais longe do núcleo.", "Mais longe, ele é atraído com menos força e é mais fácil de retirar.", "Dos citados, o césio (Cs) é o maior: menor energia de ionização."],
       "dica": "Quanto mais longe do núcleo, mais fácil retirar o elétron.",
       "errosComuns": [{ "descricao": "O lítio é o menor do grupo e tem a maior energia de ionização entre eles.", "resposta": "Li" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "tab-energia-ionizacao-q3", "temaId": "tab-energia-ionizacao", "etapa": "em-1", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -235,7 +235,7 @@
       "resolucaoPassoAPasso": ["Os dois primeiros elétrons saem da camada de valência (3s²), com energia moderada.", "O 3º teria de sair da camada 2, completa e mais próxima do núcleo: custa muito mais.", "Por isso o magnésio forma \\ce{Mg^{2+}}."],
       "dica": "Onde está o salto: entre a 2ª e a 3ª energia.",
       "errosComuns": [{ "descricao": "O salto mostra justamente que o 3º elétron é muito difícil de retirar.", "resposta": "c" }, { "descricao": "O 3º elétron está mais perto do núcleo, numa camada interna.", "resposta": "d" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "tab-eletronegatividade-q1", "temaId": "tab-eletronegatividade", "etapa": "em-1", "dificuldade": 1, "tipo": "tabela-periodica",
@@ -244,7 +244,7 @@
       "resolucaoPassoAPasso": ["A eletronegatividade aumenta para a direita no período e para cima no grupo (sem contar os gases nobres).", "O flúor (F), no alto à direita, é o mais eletronegativo."],
       "dica": "Fica no canto superior direito, fora o grupo 18.",
       "errosComuns": [{ "descricao": "O oxigênio é o segundo mais eletronegativo, logo atrás do flúor.", "resposta": "O" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "tab-eletronegatividade-q2", "temaId": "tab-eletronegatividade", "etapa": "em-1", "dificuldade": 2, "tipo": "ordenacao",
@@ -255,7 +255,7 @@
       "resolucaoPassoAPasso": ["O sódio é um metal alcalino: baixa eletronegatividade.", "C, N e O estão no 2º período, nessa ordem da esquerda para a direita: a eletronegatividade cresce.", "Ordem: Na < C < N < O."],
       "dica": "Três deles estão no mesmo período.",
       "errosComuns": [{ "descricao": "Inverter N e O: o oxigênio fica à direita do nitrogênio e é mais eletronegativo." }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "tab-eletronegatividade-q3", "temaId": "tab-eletronegatividade", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -265,7 +265,7 @@
       "resolucaoPassoAPasso": ["Átomos menores e com maior carga nuclear atraem mais os elétrons de uma ligação.", "Isso acontece à direita nos períodos e no alto dos grupos."],
       "dica": "Segue o caminho oposto ao do raio atômico.",
       "errosComuns": [{ "descricao": "Esse é o sentido em que cresce o raio atômico e o caráter metálico.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     }
   ]
 }

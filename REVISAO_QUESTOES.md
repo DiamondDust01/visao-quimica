@@ -1,5 +1,13 @@
 # Revisão do banco de questões
 
+## Revisão de professor (registrada em 2026-12-09)
+
+O conteúdo de estudo foi revisado pelo Prof. Marcio Harrison dos Santos Ferreira (IFPI, Campus Paulistana): as 477
+questões, o material de leitura dos 171 subtemas e o glossário. Por isso todos passaram a ter
+`"revisado": true`. O revisor fica registrado em `src/data/revisao.json` e aparece no rodapé do
+material de leitura e em "Sobre e créditos". Conteúdo novo deve entrar com `"revisado": false`
+até passar por revisão de professor.
+
 ## Rodada de 2026-10-26
 
 Revisão das 477 questões, feita por um assistente de IA, sem professor de Química. Por

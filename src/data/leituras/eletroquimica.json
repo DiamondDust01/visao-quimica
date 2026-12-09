@@ -1,6 +1,6 @@
 {
   "area": "eletroquimica",
-  "revisado": false,
+  "revisado": true,
   "leituras": [
     {
       "subtemaId": "eletro-nox",

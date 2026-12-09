@@ -9,7 +9,7 @@
       "resolucaoPassoAPasso": ["Matéria é tudo o que tem massa e ocupa lugar no espaço.", "O ar enche o balão: ele ocupa espaço e tem massa, mesmo sendo invisível.", "Luz, som e calor são formas de energia, não de matéria."],
       "dica": "Pense no que ocupa espaço: o que faz o balão ficar cheio?",
       "errosComuns": [{ "descricao": "Luz é energia. Ela ilumina, mas não é matéria.", "resposta": "a" }, { "descricao": "Calor é energia que passa de um corpo para outro, não matéria.", "resposta": "d" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-materia-conceitos-q2", "temaId": "fund-materia-conceitos", "etapa": "ef-6", "dificuldade": 1, "tipo": "associacao",
@@ -20,7 +20,7 @@
       "resolucaoPassoAPasso": ["Matéria é o material em si: a madeira.", "Corpo é uma porção limitada de matéria: o tronco cortado.", "Objeto é um corpo que recebeu forma para ter um uso: a cadeira."],
       "dica": "Do mais geral para o mais específico: material, pedaço, pedaço com uso.",
       "errosComuns": [{ "descricao": "Confundir corpo (porção de matéria) com objeto (corpo moldado para uma função)." }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-materia-conceitos-q3", "temaId": "fund-materia-conceitos", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -30,7 +30,7 @@
       "resolucaoPassoAPasso": ["O ar preso na seringa impede que o êmbolo avance até o fim.", "Isso mostra que o ar ocupa espaço (impenetrabilidade): dois corpos não ocupam o mesmo lugar ao mesmo tempo.", "A experiência não mede massa; ela só mostra que o ar ocupa volume."],
       "dica": "Por que o êmbolo não consegue ir até o fim?",
       "errosComuns": [{ "descricao": "O ar tem massa, ainda que pequena; esta experiência apenas não a mede.", "resposta": "c" }, { "descricao": "Se o ar resiste ao êmbolo, ele é matéria, não ausência dela.", "resposta": "a" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-estados-fisicos-q1", "temaId": "fund-estados-fisicos", "etapa": "ef-6", "dificuldade": 1, "tipo": "multipla-escolha",
@@ -40,7 +40,7 @@
       "resolucaoPassoAPasso": ["A água sai do estado líquido e vai para o ar como vapor.", "A passagem de líquido para gasoso é a vaporização; quando é lenta e acontece só na superfície, chama-se **evaporação**."],
       "dica": "De que estado para qual estado a água passou?",
       "errosComuns": [{ "descricao": "Condensação é o caminho inverso: de gás para líquido, como as gotas num copo gelado.", "resposta": "c" }, { "descricao": "Fusão é a passagem de sólido para líquido.", "resposta": "a" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-estados-fisicos-q2", "temaId": "fund-estados-fisicos", "etapa": "ef-9", "dificuldade": 2, "tipo": "ordenacao",
@@ -51,7 +51,7 @@
       "resolucaoPassoAPasso": ["No gasoso, as moléculas ficam muito afastadas e se movem livremente: maior agitação.", "No líquido, elas ficam próximas, mas deslizam umas sobre as outras.", "No sólido, ficam em posições quase fixas, só vibrando: menor agitação."],
       "dica": "Em qual estado as moléculas estão mais livres para se mover?",
       "errosComuns": [{ "descricao": "Achar que no gelo as moléculas ficam totalmente paradas: elas vibram, só que menos." }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-estados-fisicos-q3", "temaId": "fund-estados-fisicos", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -61,7 +61,7 @@
       "resolucaoPassoAPasso": ["Não aparece líquido: o sólido vira gás diretamente.", "A passagem direta de sólido para gás é a sublimação."],
       "dica": "Se não sobrou líquido, por qual estado a naftalina não passou?",
       "errosComuns": [{ "descricao": "Na fusão o sólido vira líquido, e não há líquido no armário.", "resposta": "a" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-energia-transformacoes-q1", "temaId": "fund-energia-transformacoes", "etapa": "ef-6", "dificuldade": 1, "tipo": "associacao",
@@ -72,7 +72,7 @@
       "resolucaoPassoAPasso": ["Na transformação química formam-se substâncias novas; na física, não.", "Gelo derretido continua sendo água, e o açúcar dissolvido continua sendo açúcar: físicas.", "A queima do papel forma cinzas e gases, e a ferrugem é uma substância nova: químicas."],
       "dica": "Pergunte: depois da transformação, ainda é a mesma substância?",
       "errosComuns": [{ "descricao": "Achar que dissolver é reação química: o açúcar continua lá, só espalhado entre as moléculas de água." }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-energia-transformacoes-q2", "temaId": "fund-energia-transformacoes", "etapa": "ef-8", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -82,7 +82,7 @@
       "resolucaoPassoAPasso": ["Na queima (combustão), o gás reage com o oxigênio do ar e forma gás carbônico e água: é transformação química.", "Essa reação libera energia como calor e luz (a chama).", "O filamento e o ferro esquentam pela corrente elétrica, e a água fervendo só muda de estado: transformações físicas."],
       "dica": "Em qual caso aparecem substâncias novas?",
       "errosComuns": [{ "descricao": "O filamento brilha por estar muito quente, mas não reage: é transformação física.", "resposta": "a" }, { "descricao": "Ferver é só mudança de estado da água.", "resposta": "d" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-energia-transformacoes-q3", "temaId": "fund-energia-transformacoes", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -92,7 +92,7 @@
       "resolucaoPassoAPasso": ["Mudar de estado (derreter, ferver, condensar) não forma substância nova.", "As outras alternativas descrevem substâncias novas surgindo: gás diferente, sólido novo (precipitado), novos compostos."],
       "dica": "Qual alternativa não fala em substância nova?",
       "errosComuns": [{ "descricao": "Um sólido que aparece ao misturar duas soluções é um precipitado, sinal de reação.", "resposta": "c" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-propriedades-gerais-q1", "temaId": "fund-propriedades-gerais", "etapa": "ef-6", "dificuldade": 1, "tipo": "multipla-escolha",
@@ -102,7 +102,7 @@
       "resolucaoPassoAPasso": ["Massa e volume dependem do tamanho da amostra: um balde e um copo de água têm massas diferentes.", "A densidade (massa dividida pelo volume) é a mesma para qualquer porção do mesmo material, nas mesmas condições.", "Por isso a densidade identifica o material."],
       "dica": "Qual propriedade não muda se você pegar mais ou menos do material?",
       "errosComuns": [{ "descricao": "A massa muda com a quantidade de material; não identifica o material.", "resposta": "a" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-propriedades-gerais-q2", "temaId": "fund-propriedades-gerais", "etapa": "ef-6", "dificuldade": 1, "tipo": "associacao",
@@ -113,7 +113,7 @@
       "resolucaoPassoAPasso": ["Toda matéria tem massa e volume: são propriedades gerais.", "Cada material funde numa temperatura própria e tem uma dureza própria: são específicas."],
       "dica": "Uma propriedade geral não ajuda a diferenciar ferro de madeira.",
       "errosComuns": [{ "descricao": "Pensar que a temperatura de fusão é igual para todos os sólidos." }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-propriedades-gerais-q3", "temaId": "fund-propriedades-gerais", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -123,7 +123,7 @@
       "resolucaoPassoAPasso": ["Em laboratório nunca se prova uma substância.", "O sal dissolvido em água forma íons livres, e a solução conduz corrente elétrica.", "O açúcar dissolve sem formar íons, e a solução praticamente não conduz.", "Cor, massa e volume de uma porção qualquer não diferenciam os dois."],
       "dica": "Um dos dois pós forma íons em água.",
       "errosComuns": [{ "descricao": "Os dois são brancos: a cor não os diferencia.", "resposta": "a" }, { "descricao": "Massa e volume dependem da quantidade que se pega.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-densidade-q1", "temaId": "fund-densidade", "etapa": "ef-6", "dificuldade": 2, "tipo": "numerica",
@@ -133,7 +133,7 @@
       "resolucaoPassoAPasso": ["Densidade = massa ÷ volume.", "*d* = 54 g ÷ 20 cm³ = 2,7 g/cm³ (o mesmo que 2,7 g/mL)."],
       "dica": "Divida a massa pelo volume.",
       "errosComuns": [{ "descricao": "Dividiu o volume pela massa (a conta invertida).", "resposta": { "valor": 0.37, "unidade": "g/mL" } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-densidade-q2", "temaId": "fund-densidade", "etapa": "ef-9", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -143,7 +143,7 @@
       "resolucaoPassoAPasso": ["Flutua na água o que tem densidade menor que a dela (1,0 g/cm³).", "Rolha (0,24) e gelo (0,92) são menos densos: flutuam.", "O prego (7,9) é mais denso: afunda."],
       "dica": "Compare cada densidade com a da água.",
       "errosComuns": [{ "descricao": "Esquecer que o gelo, com 0,92 g/cm³, também é menos denso que a água.", "resposta": "a" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-densidade-q3", "temaId": "fund-densidade", "etapa": "em-1", "dificuldade": 2, "tipo": "numerica",
@@ -153,7 +153,7 @@
       "resolucaoPassoAPasso": ["Da definição *d* = *m* ÷ *V*, temos *m* = *d* × *V*.", "m = 0,79 g/mL × 250 mL = 197,5 g."],
       "dica": "Isole a massa na fórmula da densidade.",
       "errosComuns": [{ "descricao": "Dividiu o volume pela densidade em vez de multiplicar.", "resposta": { "valor": 316.5, "unidade": "g" } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-pontos-fusao-ebulicao-q1", "temaId": "fund-pontos-fusao-ebulicao", "etapa": "ef-9", "dificuldade": 1, "tipo": "multipla-escolha",
@@ -163,7 +163,7 @@
       "resolucaoPassoAPasso": ["Durante a mudança de estado de uma substância pura, a energia recebida é usada para separar as moléculas, não para aquecer.", "Por isso a temperatura fica constante (patamar) até toda a água virar vapor."],
       "dica": "Para onde vai a energia do fogo durante a fervura?",
       "errosComuns": [{ "descricao": "Achar que mais fogo sempre aumenta a temperatura: durante a fervura ele só acelera a vaporização.", "resposta": "a" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-pontos-fusao-ebulicao-q2", "temaId": "fund-pontos-fusao-ebulicao", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -173,7 +173,7 @@
       "resolucaoPassoAPasso": ["Substância pura funde e ferve a temperaturas constantes.", "Mistura eutética tem fusão constante; mistura azeotrópica tem ebulição constante.", "Aqui as duas mudanças ocorrem em faixas de temperatura: é uma mistura comum."],
       "dica": "Veja se a fusão e a ebulição ocorrem a uma temperatura só ou numa faixa.",
       "errosComuns": [{ "descricao": "Na mistura eutética a fusão ocorre a temperatura constante, o que não acontece aqui.", "resposta": "c" }, { "descricao": "Substância pura teria patamares bem definidos nas duas mudanças.", "resposta": "a" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-pontos-fusao-ebulicao-q3", "temaId": "fund-pontos-fusao-ebulicao", "etapa": "em-1", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -183,7 +183,7 @@
       "resolucaoPassoAPasso": ["Abaixo da temperatura de fusão: sólido. Entre fusão e ebulição: líquido. Acima da ebulição: gasoso.", "X: 25 °C está entre −95 °C e 56 °C → líquido.", "Y: 25 °C está abaixo de 801 °C → sólido.", "Z: 25 °C está entre 0 °C e 100 °C → líquido."],
       "dica": "Para cada substância, veja em qual intervalo fica 25 °C.",
       "errosComuns": [{ "descricao": "X só seria gasoso acima de 56 °C.", "resposta": "b" }, { "descricao": "Y só funde a 801 °C; a 25 °C ainda é sólido.", "resposta": "d" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-substancias-puras-q1", "temaId": "fund-substancias-puras", "etapa": "ef-6", "dificuldade": 1, "tipo": "associacao",
@@ -194,7 +194,7 @@
       "resolucaoPassoAPasso": ["Conte quantos elementos diferentes aparecem na fórmula.", "\\ce{O2}, \\ce{O3} e \\ce{Fe} têm um só elemento: simples.", "\\ce{H2O} (H e O) e \\ce{CO2} (C e O) têm dois elementos: compostas."],
       "dica": "Olhe os símbolos diferentes, não o número de átomos.",
       "errosComuns": [{ "descricao": "Achar que \\ce{O3} é composta por ter três átomos: o que conta é haver um só elemento." }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-substancias-puras-q2", "temaId": "fund-substancias-puras", "etapa": "ef-9", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -204,7 +204,7 @@
       "resolucaoPassoAPasso": ["Alotropia é quando um mesmo elemento forma substâncias simples diferentes.", "\\ce{O2} e \\ce{O3} diferem no número de átomos por molécula; grafite e diamante (carbono) são outro exemplo."],
       "dica": "Mesmo elemento, substâncias simples diferentes.",
       "errosComuns": [{ "descricao": "Isótopos são átomos do mesmo elemento com números de nêutrons diferentes; aqui muda a molécula, não o átomo.", "resposta": "a" }, { "descricao": "Isomeria envolve compostos com a mesma fórmula molecular e estruturas diferentes.", "resposta": "c" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-substancias-puras-q3", "temaId": "fund-substancias-puras", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -214,7 +214,7 @@
       "resolucaoPassoAPasso": ["Elementos diferentes: C, H e O → 3.", "Átomos: 6 + 12 + 6 = 24."],
       "dica": "Elementos são os símbolos; átomos são a soma dos índices.",
       "errosComuns": [{ "descricao": "Contou os símbolos como se fossem os átomos.", "resposta": "b" }, { "descricao": "Usou o primeiro índice como número de elementos.", "resposta": "d" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-misturas-tipos-q1", "temaId": "fund-misturas-tipos", "etapa": "ef-6", "dificuldade": 1, "tipo": "multipla-escolha",
@@ -224,7 +224,7 @@
       "resolucaoPassoAPasso": ["Mistura homogênea tem aspecto uniforme: uma só fase.", "O sal dissolvido não pode ser visto nem separado a olho: uma fase.", "Nas outras, dá para ver partes diferentes."],
       "dica": "Em qual mistura não dá para distinguir os componentes?",
       "errosComuns": [{ "descricao": "No granito dá para ver grãos de cores diferentes: é heterogêneo.", "resposta": "d" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-misturas-tipos-q2", "temaId": "fund-misturas-tipos", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -234,7 +234,7 @@
       "resolucaoPassoAPasso": ["Água com sal dissolvido é uma fase só.", "O gelo é outra fase, e o óleo, outra.", "Total: 3 fases."],
       "dica": "O sal dissolvido forma uma fase separada?",
       "errosComuns": [{ "descricao": "Contou o sal dissolvido como fase à parte; dissolvido, ele faz parte da fase aquosa.", "resposta": "c" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-misturas-tipos-q3", "temaId": "fund-misturas-tipos", "etapa": "ef-6", "dificuldade": 1, "tipo": "multipla-escolha",
@@ -244,7 +244,7 @@
       "resolucaoPassoAPasso": ["O ar contém vários gases: nitrogênio, oxigênio, argônio, gás carbônico e outros. Portanto, é mistura.", "Os gases se misturam por completo e formam uma fase só: mistura homogênea."],
       "dica": "Quantos gases diferentes existem no ar?",
       "errosComuns": [{ "descricao": "O ar não é uma substância só: é formado por vários gases.", "resposta": "a" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-separacao-heterogeneas-q1", "temaId": "fund-separacao-heterogeneas", "etapa": "ef-6", "dificuldade": 1, "tipo": "associacao",
@@ -255,7 +255,7 @@
       "resolucaoPassoAPasso": ["Areia não passa pelo filtro, e a água passa: filtração.", "O ferro é atraído pelo ímã, e a areia não: separação magnética.", "Óleo e água não se misturam e formam camadas: funil de separação.", "Pedrinhas grandes podem ser retiradas com a mão: catação."],
       "dica": "Pense na propriedade que diferencia os dois componentes.",
       "errosComuns": [{ "descricao": "Tentar filtrar água e óleo: os dois líquidos passam pelo filtro de papel." }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-separacao-heterogeneas-q2", "temaId": "fund-separacao-heterogeneas", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -265,7 +265,7 @@
       "resolucaoPassoAPasso": ["As células são mais densas que o plasma e sedimentariam sozinhas, mas devagar.", "A centrífuga gira o tubo em alta velocidade e acelera essa separação por densidade."],
       "dica": "É uma decantação acelerada.",
       "errosComuns": [{ "descricao": "A destilação separa líquidos por temperatura de ebulição e danificaria a amostra.", "resposta": "c" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-separacao-heterogeneas-q3", "temaId": "fund-separacao-heterogeneas", "etapa": "ef-6", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -275,7 +275,7 @@
       "resolucaoPassoAPasso": ["Filtração, decantação e peneira fina retêm a areia ou a deixam no fundo.", "A areia comum não é atraída por ímã, então a separação magnética não funciona."],
       "dica": "Qual método depende de o material ser atraído por ímã?",
       "errosComuns": [{ "descricao": "Esperar a areia assentar e retirar a água é uma decantação, e funciona.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-separacao-homogeneas-q1", "temaId": "fund-separacao-homogeneas", "etapa": "ef-6", "dificuldade": 1, "tipo": "multipla-escolha",
@@ -285,7 +285,7 @@
       "resolucaoPassoAPasso": ["O sal está dissolvido na água do mar: mistura homogênea.", "Com o sol e o vento, a água evapora e o sal fica no fundo dos tanques."],
       "dica": "O sal está dissolvido; o que precisa sair da mistura?",
       "errosComuns": [{ "descricao": "O sal dissolvido atravessa o filtro junto com a água.", "resposta": "a" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-separacao-homogeneas-q2", "temaId": "fund-separacao-homogeneas", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -295,7 +295,7 @@
       "resolucaoPassoAPasso": ["São dois líquidos miscíveis: mistura homogênea.", "Como os pontos de ebulição são próximos, usa-se a coluna de fracionamento, que separa melhor os vapores.", "A destilação simples é usada para separar um sólido dissolvido de um líquido.", "Observação: água e etanol formam uma mistura azeotrópica, que ferve sem mudar de composição; por isso a destilação fracionada chega a cerca de 96% de etanol, e não a etanol puro."],
       "dica": "Dois líquidos com temperaturas de ebulição próximas.",
       "errosComuns": [{ "descricao": "A destilação simples não separa bem dois líquidos com pontos de ebulição próximos.", "resposta": "a" }, { "descricao": "Água e etanol se misturam totalmente: não há camadas para decantar.", "resposta": "d" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-separacao-homogeneas-q3", "temaId": "fund-separacao-homogeneas", "etapa": "em-1", "dificuldade": 2, "tipo": "ordenacao",
@@ -306,7 +306,7 @@
       "resolucaoPassoAPasso": ["Moléculas menores têm interações mais fracas e fervem a temperaturas mais baixas.", "O GLP tem as menores moléculas (3 a 4 carbonos), seguido da gasolina, do querosene e do diesel."],
       "dica": "Quanto menor a molécula, mais cedo ela sai da coluna.",
       "errosComuns": [{ "descricao": "Trocar querosene e diesel: o diesel tem moléculas maiores e ferve a temperaturas mais altas." }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-unidades-q1", "temaId": "fund-unidades", "etapa": "ef-6", "dificuldade": 1, "tipo": "numerica",
@@ -316,7 +316,7 @@
       "resolucaoPassoAPasso": ["1 kg = 1000 g.", "2,5 kg × 1000 = 2500 g."],
       "dica": "O prefixo quilo significa mil.",
       "errosComuns": [{ "descricao": "Dividiu por 1000 em vez de multiplicar.", "resposta": { "valor": 0.0025, "unidade": "g" } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-unidades-q2", "temaId": "fund-unidades", "etapa": "em-1", "dificuldade": 1, "tipo": "numerica",
@@ -326,7 +326,7 @@
       "resolucaoPassoAPasso": ["1 L = 1000 mL.", "350 mL ÷ 1000 = 0,35 L."],
       "dica": "De mililitro para litro, a unidade fica maior, então o número fica menor.",
       "errosComuns": [{ "descricao": "Multiplicou por 1000 em vez de dividir.", "resposta": { "valor": 350000, "unidade": "L" } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-unidades-q3", "temaId": "fund-unidades", "etapa": "ef-6", "dificuldade": 2, "tipo": "numerica",
@@ -336,7 +336,7 @@
       "resolucaoPassoAPasso": ["Para passar de graus Celsius para kelvins, soma-se 273.", "27 + 273 = 300 K."],
       "dica": "A escala Kelvin não tem valores negativos: some, não subtraia.",
       "errosComuns": [{ "descricao": "Subtraiu 273 em vez de somar.", "resposta": { "valor": -246, "unidade": "K" } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-notacao-cientifica-q1", "temaId": "fund-notacao-cientifica", "etapa": "ef-9", "dificuldade": 1, "tipo": "multipla-escolha",
@@ -346,7 +346,7 @@
       "resolucaoPassoAPasso": ["Na notação científica, o número antes da potência fica entre 1 e 10: 4,5.", "Para ir de 0,00045 a 4,5, a vírgula anda 4 casas para a direita.", "Logo, 0,00045 = 4,5 × 10⁻⁴ (expoente negativo porque o número é menor que 1)."],
       "dica": "Conte quantas casas a vírgula anda até ficar depois do 4.",
       "errosComuns": [{ "descricao": "45 × 10⁻⁵ vale o mesmo número, mas o coeficiente precisa ficar entre 1 e 10.", "resposta": "c" }, { "descricao": "Usou expoente positivo para um número menor que 1.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-notacao-cientifica-q2", "temaId": "fund-notacao-cientifica", "etapa": "em-1", "dificuldade": 2, "tipo": "numerica",
@@ -356,7 +356,7 @@
       "resolucaoPassoAPasso": ["Multiplique os coeficientes: 3,0 × 2,0 = 6,0.", "Na multiplicação, some os expoentes: 5 + (−3) = 2.", "Resultado: 6,0 × 10² = 600."],
       "dica": "Coeficientes se multiplicam; expoentes se somam.",
       "errosComuns": [{ "descricao": "Multiplicou os expoentes em vez de somá-los.", "resposta": { "valor": 6e-15 } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-notacao-cientifica-q3", "temaId": "fund-notacao-cientifica", "etapa": "em-1", "dificuldade": 2, "tipo": "numerica",
@@ -366,7 +366,7 @@
       "resolucaoPassoAPasso": ["Divida os coeficientes: 8,0 ÷ 2,0 = 4,0.", "Na divisão, subtraia os expoentes: 6 − 2 = 4.", "Resultado: 4,0 × 10⁴ = 40 000."],
       "dica": "Na divisão de potências de mesma base, os expoentes se subtraem.",
       "errosComuns": [{ "descricao": "Somou os expoentes, como se fosse multiplicação.", "resposta": { "valor": 4e8 } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-algarismos-significativos-q1", "temaId": "fund-algarismos-significativos", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -376,7 +376,7 @@
       "resolucaoPassoAPasso": ["Zeros à esquerda só marcam a posição da vírgula: não são significativos.", "Contam o 3, o 4 e o zero final, que foi medido (fica depois da vírgula, à direita de algarismo não nulo).", "Total: 3 algarismos significativos (3,40 × 10⁻³)."],
       "dica": "Escreva o número em notação científica e conte os algarismos do coeficiente.",
       "errosComuns": [{ "descricao": "Contou os zeros à esquerda, que não são significativos.", "resposta": "c" }, { "descricao": "Ignorou o zero final, que indica a precisão da medida.", "resposta": "a" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-algarismos-significativos-q2", "temaId": "fund-algarismos-significativos", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -386,7 +386,7 @@
       "resolucaoPassoAPasso": ["Em somas e subtrações, o resultado fica com o mesmo número de casas decimais da parcela menos precisa.", "12,6 tem uma casa decimal; 0,27 tem duas. O resultado deve ter uma.", "12,6 + 0,27 = 12,87, que arredondado fica 12,9 g."],
       "dica": "Qual das medidas tem menos casas decimais?",
       "errosComuns": [{ "descricao": "Manteve casas decimais que a medida 12,6 g não tem.", "resposta": "a" }, { "descricao": "Truncou em vez de arredondar: 12,87 arredonda para 12,9.", "resposta": "d" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "fund-algarismos-significativos-q3", "temaId": "fund-algarismos-significativos", "etapa": "em-1", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -396,7 +396,7 @@
       "resolucaoPassoAPasso": ["Em multiplicações e divisões, o resultado tem tantos algarismos significativos quanto o fator que tem menos.", "4,56 tem 3; 1,4 tem 2. O resultado deve ter 2.", "4,56 × 1,4 = 6,384, que com 2 algarismos significativos fica 6,4."],
       "dica": "Na multiplicação, conte algarismos significativos, não casas decimais.",
       "errosComuns": [{ "descricao": "Manteve todos os algarismos da calculadora.", "resposta": "a" }, { "descricao": "Usou o número de algarismos de 4,56, o fator mais preciso.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     }
   ]
 }

@@ -4,6 +4,22 @@ Todas as mudanças relevantes do Visão Química ficam registradas aqui, com a d
 Formato inspirado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/); versões seguem
 [SemVer](https://semver.org/lang/pt-BR/).
 
+## [Não lançado]
+
+### Adicionado
+- Guia de ênfase nos textos de estudo: negrito para termos-chave e negações, itálico para
+  grandezas, termos estrangeiros e prefixos *cis*/*trans*, e expressões matemáticas no KaTeX.
+  Aplicado às 477 questões, às 171 leituras e ao glossário.
+- Revisão de professor: questões, leituras e glossário revisados pelo Prof. Marcio Harrison dos Santos Ferreira (IFPI, Campus Paulistana), com o nome no
+  material de leitura e em "Sobre e créditos".
+
+### Alterado
+- Notas pequenas e o nome da área com mais contraste (WCAG AA) nos temas claro e escuro.
+- O material de leitura marca as palavras do glossário de qualquer lugar em que for aberto.
+
+### Corrigido
+- O balão do glossário recebe o foco ao abrir, e Esc fecha só o balão.
+
 ## [0.7.0] - 2026-11-25
 
 ### Adicionado
