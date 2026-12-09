@@ -97,7 +97,7 @@ function QuestionStep({ question, index, last, onAnswered, onNext }) {
                 </button>
               )}
               {helpShown < levels.length && levels.length > 0 && (
-                <span className="text-xs text-slate-500">Cada ajuda usada desconta {Math.round(DESCONTO_POR_AJUDA * 100)}% dos pontos desta questão.</span>
+                <span className="text-xs text-slate-400">Cada ajuda usada desconta {Math.round(DESCONTO_POR_AJUDA * 100)}% dos pontos desta questão.</span>
               )}
             </div>
           )}
@@ -120,7 +120,7 @@ function QuestionStep({ question, index, last, onAnswered, onNext }) {
             )}
             {record?.observacoes.filter((note) => note.padrao !== 'erro-previsto').map((note) => (
               <p key={note.padrao} className="rounded-xl border border-sky-500/40 bg-sky-500/10 px-3 py-2 text-sm text-sky-100">
-                <span className="font-semibold">O Mentor notou: </span>{note.mensagem}
+                <span className="font-semibold">O Mentor notou: </span><ChemText text={note.mensagem} />
               </p>
             ))}
             {feedback.status !== 'correta' && (

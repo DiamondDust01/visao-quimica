@@ -136,7 +136,7 @@ export default function TemaSelector({ index, progress, questionCount, etapas, s
                         <legend className="flex w-full items-center gap-3">
                           <TriCheckbox label={`Selecionar todo o tema ${tema.nome}`} checked={temaState.checked} partial={temaState.partial} disabled={!temaState.usable.length} onChange={(value) => toggle(temaState.usable, value)} />
                           <span className="font-semibold text-slate-200">{tema.nome}</span>
-                          <span className="text-xs text-slate-500">{temaProgress.dominado}/{temaProgress.total}</span>
+                          <span className="text-xs text-slate-400">{temaProgress.dominado}/{temaProgress.total}</span>
                         </legend>
                         <ul className="space-y-1 pl-8">
                           {temaSubtemas.map((id) => {
@@ -152,7 +152,7 @@ export default function TemaSelector({ index, progress, questionCount, etapas, s
                                     <span className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1">
                                       <StatusBadge status={statusFor(progress[id])} />
                                       <Difficulty value={node.dificuldade} />
-                                      <span className="text-xs text-slate-500">{count ? `${count} questões` : 'sem questões ainda'}</span>
+                                      <span className="text-xs text-slate-400">{count ? `${count} questões` : 'sem questões ainda'}</span>
                                     </span>
                                   </span>
                                 </label>

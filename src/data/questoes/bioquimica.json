@@ -45,9 +45,9 @@
     {
       "id": "bio-lipidios-q2", "temaId": "bio-lipidios", "etapa": "em-3", "dificuldade": 3, "tipo": "multipla-escolha",
       "enunciado": "Por que, em geral, óleos vegetais são líquidos e gorduras animais são sólidas à temperatura ambiente?",
-      "alternativas": [{ "id": "a", "texto": "Os óleos têm mais ligações duplas cis, que dobram as cadeias e dificultam o empacotamento" }, { "id": "b", "texto": "Os óleos não têm ácidos graxos" }, { "id": "c", "texto": "As gorduras têm mais ligações duplas" }, { "id": "d", "texto": "Os óleos são proteínas" }],
+      "alternativas": [{ "id": "a", "texto": "Os óleos têm mais ligações duplas *cis*, que dobram as cadeias e dificultam o empacotamento" }, { "id": "b", "texto": "Os óleos não têm ácidos graxos" }, { "id": "c", "texto": "As gorduras têm mais ligações duplas" }, { "id": "d", "texto": "Os óleos são proteínas" }],
       "gabarito": "a",
-      "resolucaoPassoAPasso": ["Cadeias saturadas são retas e se encaixam bem: interações mais fortes, sólido.", "Duplas cis criam 'dobras' nas cadeias, que se empacotam mal: interações mais fracas, líquido."],
+      "resolucaoPassoAPasso": ["Cadeias saturadas são retas e se encaixam bem: interações mais fortes, sólido.", "Duplas *cis* criam “dobras” nas cadeias, que se empacotam mal: interações mais fracas, líquido."],
       "dica": "Pense em como as cadeias se encaixam.",
       "errosComuns": [{ "descricao": "É o contrário: as gorduras animais são mais saturadas.", "resposta": "c" }],
       "revisado": false
@@ -55,7 +55,7 @@
     {
       "id": "bio-lipidios-q3", "temaId": "bio-lipidios", "etapa": "em-3", "dificuldade": 3, "tipo": "multipla-escolha",
       "enunciado": "Por que os fosfolipídios formam as membranas das células?",
-      "alternativas": [{ "id": "a", "texto": "Têm uma 'cabeça' polar e 'caudas' apolares, e se organizam em bicamada na água" }, { "id": "b", "texto": "São totalmente polares e se dissolvem na água" }, { "id": "c", "texto": "São açúcares rígidos" }, { "id": "d", "texto": "São metais" }],
+      "alternativas": [{ "id": "a", "texto": "Têm uma “cabeça” polar e “caudas” apolares, e se organizam em bicamada na água" }, { "id": "b", "texto": "São totalmente polares e se dissolvem na água" }, { "id": "c", "texto": "São açúcares rígidos" }, { "id": "d", "texto": "São metais" }],
       "gabarito": "a",
       "resolucaoPassoAPasso": ["As cabeças polares ficam voltadas para a água, dentro e fora da célula.", "As caudas apolares ficam escondidas no meio da bicamada."],
       "dica": "Assim como o sabão, têm uma parte polar e outra apolar.",
@@ -77,7 +77,7 @@
       "enunciado": "A ligação peptídica, que une os aminoácidos numa proteína, se forma entre:",
       "alternativas": [{ "id": "a", "texto": "O grupo carboxílico de um aminoácido e o grupo amina de outro, com saída de água" }, { "id": "b", "texto": "Dois grupos amina" }, { "id": "c", "texto": "Dois grupos carboxílicos" }, { "id": "d", "texto": "Um açúcar e um fosfato" }],
       "gabarito": "a",
-      "resolucaoPassoAPasso": ["–COOH de um aminoácido reage com –NH₂ de outro.", "Sai uma molécula de água e forma-se uma ligação amida, chamada de ligação peptídica."],
+      "resolucaoPassoAPasso": ["–COOH de um aminoácido reage com –NH₂ de outro.", "Sai uma molécula de água e forma-se uma ligação amida, chamada de **ligação peptídica**."],
       "dica": "É uma ligação amida.",
       "errosComuns": [{ "descricao": "Açúcar e fosfato formam o esqueleto dos ácidos nucleicos.", "resposta": "d" }],
       "revisado": false

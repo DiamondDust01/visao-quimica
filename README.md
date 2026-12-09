@@ -153,6 +153,28 @@ não entregar o nome do composto.
 Fórmulas no texto usam a sintaxe mhchem (`\ce{H2SO4}`, `\ce{Fe^{3+}}`). Erros comuns com o
 campo `resposta` são reconhecidos automaticamente quando o estudante dá aquela resposta.
 
+### Guia de ênfase nos textos de estudo
+
+Vale para enunciados, alternativas, dicas, resoluções, erros comuns, material de leitura e
+explicações do glossário (tudo o que passa por `ChemText`). A marcação é lida por
+`splitRico` em `src/domain/textoQuimico.js`, e os testes de `src/domain/textoRico.test.js`
+conferem se ela está fechada e se cada expressão é aceita pelo KaTeX.
+
+| Recurso | Quando usar | Como escrever |
+|---|---|---|
+| **Negrito** | O termo-chave no ponto em que é definido (uma vez por seção) e a negação que muda a pergunta | `chamadas **alótropos**`, `Qual destes métodos **não** serve` |
+| *Itálico* | Símbolo de grandeza ou constante no texto (o Δ, os números e as unidades ficam retos); termo estrangeiro; nome científico; prefixos *cis*, *trans*, *orto*, *meta*, *para* | `*PV* = *nRT*`, `Δ*H* < 0`, `*Kc*`, `*spin*`, `*cis*-but-2-eno` |
+| Expressão | Fórmula com fração, expoente literal ou índice que o texto simples não mostra bem | `\(K_p = K_c(RT)^{\Delta n}\)`; vírgula decimal como `{,}` |
+| Fórmula química | Substâncias, íons e equações | `\ce{H2O}` |
+| Aspas “ ” | Apelido, metáfora ou fala citada | “pudim de passas” |
+| Asterisco literal | Quando o próprio `*` faz parte do texto | `C\*` |
+
+Não usar: caixa alta para destacar, sublinhado (no app ele indica termo do glossário ou
+ação) e cor no texto do conteúdo (a cor fica com a interface e sempre acompanha ícone ou
+rótulo: verde = correto, rosa = incorreto, âmbar = erro comum, azul = Mentor e glossário).
+Títulos de seção, `criterio`, `opcoes` de associação e `termo`/`sinonimo` do glossário
+aparecem sem formatação e não podem ter marcação.
+
 ## Dados dos elementos
 
 `src/data/elementos.json` traz os 118 elementos e, em `meta.fontes`, a origem e a data de
