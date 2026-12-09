@@ -5,6 +5,7 @@ import { inputClass } from '../ui.jsx';
 import { unitDimension, unitsOfDimension } from '../../domain/unidades.js';
 import { shuffle } from '../../domain/questoes/sessao.js';
 import { normalizeSymbol } from '../../domain/questoes/correcao.js';
+import { textoSimples } from '../../domain/textoQuimico.js';
 import { ELEMENTOS } from '../../data/index.js';
 import TabelaPeriodica from '../TabelaPeriodica.jsx';
 
@@ -106,7 +107,7 @@ function Balancing({ question, value = [], onChange, disabled }) {
         <span className="px-1 text-xl text-slate-300" aria-label="produz">→</span>
         {side(produtos, reagentes.length)}
       </div>
-      <p className="text-xs text-slate-500">Escreva 1 quando o coeficiente for 1.</p>
+      <p className="text-xs text-slate-400">Escreva 1 quando o coeficiente for 1.</p>
     </div>
   );
 }
@@ -130,7 +131,7 @@ function Naming({ question, value = '', onChange, disabled }) {
         />
       </label>
       {toFormula && (
-        <p className="text-xs text-slate-500">
+        <p className="text-xs text-slate-400">
           Use maiúsculas e minúsculas como nos símbolos (Co ≠ CO) e ^ para cargas.
           {value.trim() && <> Você escreveu: <ChemText text={`\\ce{${value.trim()}}`} className="text-base text-slate-200" /></>}
         </p>
@@ -152,7 +153,7 @@ function Matching({ question, value = {}, onChange, disabled }) {
             className={inputClass}
           >
             <option value="">Escolha…</option>
-            {question.opcoes.map((option) => <option key={option.id} value={option.id}>{option.texto.replace(/\\ce\{([^}]*)\}/g, '$1')}</option>)}
+            {question.opcoes.map((option) => <option key={option.id} value={option.id}>{textoSimples(option.texto)}</option>)}
           </select>
         </label>
       ))}
@@ -186,10 +187,10 @@ function Ordering({ question, value, onChange, disabled }) {
           <li key={id} className="flex items-center gap-2 rounded-xl border border-slate-700 bg-slate-950/60 p-2">
             <span className="w-6 text-center font-mono text-sm text-slate-400">{index + 1}</span>
             <ChemText text={label(id)} className="flex-1 text-slate-100" />
-            <button type="button" disabled={disabled || index === 0} onClick={() => move(index, -1)} aria-label={`Mover ${label(id).replace(/\\ce\{([^}]*)\}/g, '$1')} para cima`} className="rounded-lg p-2 text-slate-300 hover:bg-slate-800 disabled:opacity-30">
+            <button type="button" disabled={disabled || index === 0} onClick={() => move(index, -1)} aria-label={`Mover ${textoSimples(label(id))} para cima`} className="rounded-lg p-2 text-slate-300 hover:bg-slate-800 disabled:opacity-30">
               <ArrowUp className="h-4 w-4" aria-hidden="true" />
             </button>
-            <button type="button" disabled={disabled || index === order.length - 1} onClick={() => move(index, 1)} aria-label={`Mover ${label(id).replace(/\\ce\{([^}]*)\}/g, '$1')} para baixo`} className="rounded-lg p-2 text-slate-300 hover:bg-slate-800 disabled:opacity-30">
+            <button type="button" disabled={disabled || index === order.length - 1} onClick={() => move(index, 1)} aria-label={`Mover ${textoSimples(label(id))} para baixo`} className="rounded-lg p-2 text-slate-300 hover:bg-slate-800 disabled:opacity-30">
               <ArrowDown className="h-4 w-4" aria-hidden="true" />
             </button>
           </li>

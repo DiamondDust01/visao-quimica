@@ -33,32 +33,32 @@
     },
     {
       "id": "eq-kc-kp-q1", "temaId": "eq-kc-kp", "etapa": "em-2", "dificuldade": 2, "tipo": "multipla-escolha",
-      "enunciado": "Qual é a expressão de Kc para \\ce{N2(g) + 3H2(g) <=> 2NH3(g)}?",
+      "enunciado": "Qual é a expressão de *Kc* para \\ce{N2(g) + 3H2(g) <=> 2NH3(g)}?",
       "alternativas": [{ "id": "a", "texto": "[NH₃]² ÷ ([N₂][H₂]³)" }, { "id": "b", "texto": "[N₂][H₂]³ ÷ [NH₃]²" }, { "id": "c", "texto": "2[NH₃] ÷ ([N₂] × 3[H₂])" }, { "id": "d", "texto": "[NH₃] ÷ ([N₂][H₂])" }],
       "gabarito": "a",
-      "resolucaoPassoAPasso": ["Kc = produtos ÷ reagentes, cada concentração elevada ao seu coeficiente.", "Kc = [NH₃]² ÷ ([N₂][H₂]³)."],
+      "resolucaoPassoAPasso": ["*Kc* = produtos ÷ reagentes, cada concentração elevada ao seu coeficiente.", "*Kc* = [NH₃]² ÷ ([N₂][H₂]³)."],
       "dica": "Os coeficientes viram expoentes.",
       "errosComuns": [{ "descricao": "Inverteu: os produtos ficam no numerador.", "resposta": "b" }, { "descricao": "Os coeficientes são expoentes, não multiplicadores.", "resposta": "c" }],
       "revisado": false
     },
     {
       "id": "eq-kc-kp-q2", "temaId": "eq-kc-kp", "etapa": "em-2", "dificuldade": 3, "tipo": "numerica",
-      "enunciado": "Para \\ce{H2(g) + I2(g) <=> 2HI(g)}, no equilíbrio, [H₂] = 0,1 mol/L, [I₂] = 0,1 mol/L e [HI] = 0,8 mol/L. Calcule Kc.",
+      "enunciado": "Para \\ce{H2(g) + I2(g) <=> 2HI(g)}, no equilíbrio, [H₂] = 0,1 mol/L, [I₂] = 0,1 mol/L e [HI] = 0,8 mol/L. Calcule *Kc*.",
       "gabarito": { "valor": 64, "unidade": null },
       "verificacao": "0.8^2 / (0.1 * 0.1)",
-      "resolucaoPassoAPasso": ["Kc = [HI]² ÷ ([H₂][I₂]).", "Kc = 0,64 ÷ 0,01 = 64."],
+      "resolucaoPassoAPasso": ["*Kc* = [HI]² ÷ ([H₂][I₂]).", "*Kc* = 0,64 ÷ 0,01 = 64."],
       "dica": "Não esqueça o expoente do HI.",
       "errosComuns": [{ "descricao": "Esqueceu de elevar [HI] ao quadrado.", "resposta": { "valor": 80 } }],
       "revisado": false
     },
     {
       "id": "eq-kc-kp-q3", "temaId": "eq-kc-kp", "etapa": "em-2", "dificuldade": 2, "tipo": "multipla-escolha",
-      "enunciado": "Uma reação tem constante de equilíbrio K = 10¹⁰. Isso indica que:",
+      "enunciado": "Uma reação tem constante de equilíbrio *K* = 10¹⁰. Isso indica que:",
       "alternativas": [{ "id": "a", "texto": "No equilíbrio, há muito mais produtos que reagentes" }, { "id": "b", "texto": "No equilíbrio, predominam os reagentes" }, { "id": "c", "texto": "A reação é muito rápida" }, { "id": "d", "texto": "A reação é endotérmica" }],
       "gabarito": "a",
-      "resolucaoPassoAPasso": ["K é a razão produtos/reagentes no equilíbrio.", "Um valor enorme indica que os produtos predominam.", "K não informa a velocidade da reação."],
-      "dica": "K grande: numerador grande.",
-      "errosComuns": [{ "descricao": "K informa a extensão da reação, não a velocidade.", "resposta": "c" }],
+      "resolucaoPassoAPasso": ["*K* é a razão produtos/reagentes no equilíbrio.", "Um valor enorme indica que os produtos predominam.", "*K* não informa a velocidade da reação."],
+      "dica": "*K* grande: numerador grande.",
+      "errosComuns": [{ "descricao": "*K* informa a extensão da reação, não a velocidade.", "resposta": "c" }],
       "revisado": false
     },
     {
@@ -68,12 +68,12 @@
       "gabarito": "a",
       "resolucaoPassoAPasso": ["Reagentes: 1 + 3 = 4 mol de gás; produtos: 2 mol.", "Aumentar a pressão favorece o lado com menos mols de gás: os produtos."],
       "dica": "Conte os mols de gás de cada lado.",
-      "errosComuns": [{ "descricao": "O lado dos reagentes tem mais mols de gás; a pressão favorece o lado com menos.", "resposta": "b" }, { "descricao": "Só a temperatura altera o valor de K.", "resposta": "d" }],
+      "errosComuns": [{ "descricao": "O lado dos reagentes tem mais mols de gás; a pressão favorece o lado com menos.", "resposta": "b" }, { "descricao": "Só a temperatura altera o valor de *K*.", "resposta": "d" }],
       "revisado": false
     },
     {
       "id": "eq-le-chatelier-q2", "temaId": "eq-le-chatelier", "etapa": "em-2", "dificuldade": 3, "tipo": "multipla-escolha",
-      "enunciado": "Para \\ce{N2(g) + 3H2(g) <=> 2NH3(g)}, com ΔH < 0 no sentido direto, o que acontece ao aumentar a temperatura?",
+      "enunciado": "Para \\ce{N2(g) + 3H2(g) <=> 2NH3(g)}, com Δ*H* < 0 no sentido direto, o que acontece ao aumentar a temperatura?",
       "alternativas": [{ "id": "a", "texto": "O equilíbrio se desloca para os reagentes, sentido endotérmico" }, { "id": "b", "texto": "O equilíbrio se desloca para os produtos" }, { "id": "c", "texto": "Nada muda" }, { "id": "d", "texto": "A reação para" }],
       "gabarito": "a",
       "resolucaoPassoAPasso": ["O sentido direto é exotérmico; o inverso é endotérmico.", "Aquecer favorece o sentido que absorve calor: o inverso, para os reagentes.", "A constante de equilíbrio diminui."],
@@ -83,7 +83,7 @@
     },
     {
       "id": "eq-le-chatelier-q3", "temaId": "eq-le-chatelier", "etapa": "em-2", "dificuldade": 3, "tipo": "associacao",
-      "enunciado": "Para \\ce{N2(g) + 3H2(g) <=> 2NH3(g)}, ΔH < 0, associe cada perturbação ao efeito no equilíbrio.",
+      "enunciado": "Para \\ce{N2(g) + 3H2(g) <=> 2NH3(g)}, Δ*H* < 0, associe cada perturbação ao efeito no equilíbrio.",
       "itens": [{ "id": "n2", "texto": "Adicionar \\ce{N2}" }, { "id": "nh3", "texto": "Retirar \\ce{NH3}" }, { "id": "aquecer", "texto": "Aquecer o sistema" }, { "id": "cat", "texto": "Adicionar um catalisador" }],
       "opcoes": [{ "id": "prod", "texto": "Desloca para os produtos" }, { "id": "reag", "texto": "Desloca para os reagentes" }, { "id": "nada", "texto": "Não desloca" }],
       "gabarito": { "n2": "prod", "nh3": "prod", "aquecer": "reag", "cat": "nada" },
@@ -124,12 +124,12 @@
     },
     {
       "id": "eq-ka-kb-q1", "temaId": "eq-ka-kb", "etapa": "em-2", "dificuldade": 2, "tipo": "multipla-escolha",
-      "enunciado": "Constantes de ionização a 25 °C: ácido acético, Ka = 1,8 × 10⁻⁵; ácido fluorídrico, Ka = 6,8 × 10⁻⁴; ácido cianídrico, Ka = 6,2 × 10⁻¹⁰. Qual é o ácido mais forte?",
+      "enunciado": "Constantes de ionização a 25 °C: ácido acético, *Ka* = 1,8 × 10⁻⁵; ácido fluorídrico, *Ka* = 6,8 × 10⁻⁴; ácido cianídrico, *Ka* = 6,2 × 10⁻¹⁰. Qual é o ácido mais forte?",
       "alternativas": [{ "id": "a", "texto": "Ácido fluorídrico" }, { "id": "b", "texto": "Ácido acético" }, { "id": "c", "texto": "Ácido cianídrico" }, { "id": "d", "texto": "Os três têm a mesma força" }],
       "gabarito": "a",
-      "resolucaoPassoAPasso": ["Quanto maior o Ka, mais o ácido se ioniza: mais forte.", "6,8 × 10⁻⁴ é o maior valor: ácido fluorídrico."],
+      "resolucaoPassoAPasso": ["Quanto maior o *Ka*, mais o ácido se ioniza: mais forte.", "6,8 × 10⁻⁴ é o maior valor: ácido fluorídrico."],
       "dica": "Compare os expoentes: −4 é maior que −5 e que −10.",
-      "errosComuns": [{ "descricao": "Expoente mais negativo significa Ka menor: o ácido cianídrico é o mais fraco.", "resposta": "c" }],
+      "errosComuns": [{ "descricao": "Expoente mais negativo significa *Ka* menor: o ácido cianídrico é o mais fraco.", "resposta": "c" }],
       "revisado": false
     },
     {
@@ -144,11 +144,11 @@
     },
     {
       "id": "eq-ka-kb-q3", "temaId": "eq-ka-kb", "etapa": "em-2", "dificuldade": 4, "tipo": "numerica",
-      "enunciado": "Pela lei de Ostwald para ácidos fracos, Ka ≈ α² × M. Um ácido com Ka = 1,0 × 10⁻⁵ está em solução 0,1 mol/L. Qual é o grau de ionização α, em porcentagem?",
+      "enunciado": "Pela lei de Ostwald para ácidos fracos, *Ka* ≈ *α*² × *M*. Um ácido com *Ka* = 1,0 × 10⁻⁵ está em solução 0,1 mol/L. Qual é o grau de ionização *α*, em porcentagem?",
       "gabarito": { "valor": 1, "unidade": "%" },
       "verificacao": "sqrt(1e-5 / 0.1) * 100",
-      "resolucaoPassoAPasso": ["α² = Ka ÷ M = 10⁻⁵ ÷ 10⁻¹ = 10⁻⁴.", "α = √10⁻⁴ = 10⁻² = 0,01 = 1%."],
-      "dica": "Isole α² e tire a raiz.",
+      "resolucaoPassoAPasso": ["*α*² = *Ka* ÷ *M* = 10⁻⁵ ÷ 10⁻¹ = 10⁻⁴.", "*α* = √10⁻⁴ = 10⁻² = 0,01 = 1%."],
+      "dica": "Isole *α*² e tire a raiz.",
       "errosComuns": [{ "descricao": "Esqueceu de tirar a raiz quadrada.", "resposta": { "valor": 0.01, "unidade": "%" } }],
       "revisado": false
     },
@@ -216,21 +216,21 @@
     {
       "id": "eq-kps-q1", "temaId": "eq-kps", "etapa": "em-2", "dificuldade": 3, "tipo": "multipla-escolha",
       "enunciado": "Qual é a expressão do produto de solubilidade do fluoreto de cálcio, \\ce{CaF2}?",
-      "alternativas": [{ "id": "a", "texto": "Kps = [Ca²⁺][F⁻]²" }, { "id": "b", "texto": "Kps = [Ca²⁺][F⁻]" }, { "id": "c", "texto": "Kps = [Ca²⁺] × 2[F⁻]" }, { "id": "d", "texto": "Kps = [CaF₂]" }],
+      "alternativas": [{ "id": "a", "texto": "*Kps* = [Ca²⁺][F⁻]²" }, { "id": "b", "texto": "*Kps* = [Ca²⁺][F⁻]" }, { "id": "c", "texto": "*Kps* = [Ca²⁺] × 2[F⁻]" }, { "id": "d", "texto": "*Kps* = [CaF₂]" }],
       "gabarito": "a",
-      "resolucaoPassoAPasso": ["\\ce{CaF2(s) <=> Ca^{2+} + 2F-}.", "O sólido não entra na expressão; o coeficiente 2 vira expoente.", "Kps = [Ca²⁺][F⁻]²."],
+      "resolucaoPassoAPasso": ["\\ce{CaF2(s) <=> Ca^{2+} + 2F-}.", "O sólido não entra na expressão; o coeficiente 2 vira expoente.", "*Kps* = [Ca²⁺][F⁻]²."],
       "dica": "Sólidos não entram na expressão; coeficientes viram expoentes.",
       "errosComuns": [{ "descricao": "O coeficiente 2 do fluoreto deve virar expoente.", "resposta": "b" }, { "descricao": "Sólidos puros não aparecem na expressão da constante.", "resposta": "d" }],
       "revisado": false
     },
     {
       "id": "eq-kps-q2", "temaId": "eq-kps", "etapa": "em-2", "dificuldade": 4, "tipo": "numerica",
-      "enunciado": "O cloreto de prata tem Kps = 1,8 × 10⁻¹⁰ a 25 °C. Qual é a sua solubilidade em água, em mol/L?",
+      "enunciado": "O cloreto de prata tem *Kps* = 1,8 × 10⁻¹⁰ a 25 °C. Qual é a sua solubilidade em água, em mol/L?",
       "gabarito": { "valor": 1.34e-5, "unidade": "mol/L", "tolerancia": { "relativa": 0.02 } },
       "verificacao": "sqrt(1.8e-10)",
-      "resolucaoPassoAPasso": ["\\ce{AgCl(s) <=> Ag+ + Cl-}: se a solubilidade é s, [Ag⁺] = [Cl⁻] = s.", "Kps = s² = 1,8 × 10⁻¹⁰.", "s = √(1,8 × 10⁻¹⁰) ≈ 1,34 × 10⁻⁵ mol/L."],
-      "dica": "Escreva Kps em função de s.",
-      "errosComuns": [{ "descricao": "Usou o próprio Kps como solubilidade.", "resposta": { "valor": 1.8e-10, "unidade": "mol/L" } }],
+      "resolucaoPassoAPasso": ["\\ce{AgCl(s) <=> Ag+ + Cl-}: se a solubilidade é s, [Ag⁺] = [Cl⁻] = *s*.", "*Kps* = *s*² = 1,8 × 10⁻¹⁰.", "*s* = √(1,8 × 10⁻¹⁰) ≈ 1,34 × 10⁻⁵ mol/L."],
+      "dica": "Escreva *Kps* em função de *s*.",
+      "errosComuns": [{ "descricao": "Usou o próprio *Kps* como solubilidade.", "resposta": { "valor": 1.8e-10, "unidade": "mol/L" } }],
       "revisado": false
     },
     {
