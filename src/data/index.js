@@ -2,6 +2,7 @@ import etapasData from './etapas.json' with { type: 'json' };
 import elementosData from './elementos.json' with { type: 'json' };
 import estruturasData from './estruturas.json' with { type: 'json' };
 import glossarioData from './glossario.json' with { type: 'json' };
+import revisaoData from './revisao.json' with { type: 'json' };
 import { TAXONOMY_AREAS, TAXONOMY_META } from './taxonomia/index.js';
 import { createTaxonomyIndex } from '../domain/taxonomia.js';
 
@@ -21,3 +22,8 @@ export const TAXONOMIA = createTaxonomyIndex(TAXONOMY_AREAS, ETAPAS);
 
 // Glossário das palavras menos comuns das questões (src/domain/glossario.js).
 export const GLOSSARIO = glossarioData.termos;
+
+// Revisão de professor do conteúdo (questões, leituras e glossário com "revisado": true).
+export const REVISAO = revisaoData;
+// "Prof. Nome (IFPI, Campus X)", para os textos da interface.
+export const REVISOR_TEXTO = `${revisaoData.tratamento} ${revisaoData.revisor} (${revisaoData.instituicao}, ${revisaoData.campus})`;

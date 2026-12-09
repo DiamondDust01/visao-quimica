@@ -4,6 +4,7 @@ import { BookOpen, Lightbulb, X } from 'lucide-react';
 import ChemText from './ChemText.jsx';
 import { GlossarioProvider } from './Glossario.jsx';
 import { buttonPrimary } from './ui.jsx';
+import { REVISOR_TEXTO } from '../data/index.js';
 
 // Material de leitura de um subtema, aberto quando o estudante diz que não sabe o conteúdo
 // (na questão, na confirmação da sessão ou na Trilha). Abre por cima da tela e, ao fechar,
@@ -82,7 +83,7 @@ export default function LeituraPainel({ leitura, node, areaNome, voltarLabel = '
               {leitura.pontosChave.map((ponto) => <li key={ponto}><ChemText text={ponto} /></li>)}
             </ul>
           </section>
-          <p className="text-xs text-slate-400">Texto original do app, ainda sem revisão de professor. Ler o material não desconta pontos.</p>
+          <p className="text-xs text-slate-400">{leitura.revisado ? `Texto original do app, revisado pelo ${REVISOR_TEXTO}.` : 'Texto original do app, ainda sem revisão de professor.'} Ler o material não desconta pontos.</p>
         </div>
         </GlossarioProvider>
 

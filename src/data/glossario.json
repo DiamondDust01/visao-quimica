@@ -1,6 +1,6 @@
 {
   "observacao": "Glossário das palavras menos comuns das questões. 'formas' lista como a palavra aparece nos textos (plural, gênero, expressão). 'temas' lista os subtemas em que o termo é o próprio assunto cobrado: neles a explicação só aparece depois da resposta, para não entregar o gabarito. Um item terminado em '*' vale para todos os subtemas com aquele começo (ex.: 'termo-*'). Textos originais, revisado: false até a revisão de um professor de Química.",
-  "revisado": false,
+  "revisado": true,
   "termos": [
     { "id": "proveta", "termo": "proveta", "formas": ["proveta", "provetas"], "sinonimo": "cilindro graduado", "explicacao": "Tubo de vidro ou plástico com marcas de volume, usado para medir líquidos. A medida é aproximada: menos precisa que a de uma pipeta ou bureta.", "temas": ["lab-vidrarias", "lab-medidas"] },
     { "id": "erlenmeyer", "termo": "erlenmeyer", "formas": ["erlenmeyer", "erlenmeyers"], "explicacao": "Frasco de vidro com fundo largo e gargalo estreito, que leva o nome do químico alemão Emil Erlenmeyer. O formato deixa agitar o líquido sem que ele espirre.", "temas": ["lab-vidrarias", "lab-medidas"] },
