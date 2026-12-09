@@ -14,9 +14,9 @@
     {
       "id": "inav-isomeria-complexos-q1", "temaId": "inav-isomeria-complexos", "etapa": "superior", "dificuldade": 5, "tipo": "multipla-escolha",
       "enunciado": "O complexo quadrado planar \\ce{[Pt(NH3)2Cl2]} existe em duas formas, uma das quais é usada como fármaco anticâncer (a cisplatina). Que tipo de isomeria elas apresentam?",
-      "alternativas": [{ "id": "a", "texto": "Geométrica (cis e trans)" }, { "id": "b", "texto": "Óptica" }, { "id": "c", "texto": "De ligação" }, { "id": "d", "texto": "De ionização" }],
+      "alternativas": [{ "id": "a", "texto": "Geométrica (*cis* e *trans*)" }, { "id": "b", "texto": "Óptica" }, { "id": "c", "texto": "De ligação" }, { "id": "d", "texto": "De ionização" }],
       "gabarito": "a",
-      "resolucaoPassoAPasso": ["No quadrado planar, os dois Cl podem ficar lado a lado (cis) ou opostos (trans).", "As duas formas têm propriedades diferentes; só a forma cis tem a atividade usada em tratamentos."],
+      "resolucaoPassoAPasso": ["No quadrado planar, os dois Cl podem ficar lado a lado (*cis*) ou opostos (*trans*).", "As duas formas têm propriedades diferentes; só a forma *cis* tem a atividade usada em tratamentos."],
       "dica": "Os ligantes iguais podem estar vizinhos ou opostos.",
       "errosComuns": [{ "descricao": "Complexos quadrados planos como este não são quirais.", "resposta": "b" }],
       "revisado": false

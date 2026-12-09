@@ -47,7 +47,7 @@
       "enunciado": "Um béquer vazio pesa 52,30 g na balança. Com a amostra dentro, o conjunto pesa 64,85 g. Qual é a massa da amostra?",
       "gabarito": { "valor": 12.55, "unidade": "g", "tolerancia": { "absoluta": 0.005 } },
       "verificacao": "64.85 - 52.30",
-      "resolucaoPassoAPasso": ["Massa da amostra = massa do conjunto − massa do recipiente (tara).", "64,85 − 52,30 = 12,55 g.", "Na prática, a função 'tara' da balança zera o peso do béquer."],
+      "resolucaoPassoAPasso": ["Massa da amostra = massa do conjunto − massa do recipiente (tara).", "64,85 − 52,30 = 12,55 g.", "Na prática, a função “tara” da balança zera o peso do béquer."],
       "dica": "Desconte o recipiente.",
       "errosComuns": [{ "descricao": "Somou as massas em vez de descontar o béquer.", "resposta": { "valor": 117.15, "unidade": "g" } }],
       "revisado": false
@@ -115,12 +115,12 @@
     },
     {
       "id": "lab-rotulagem-ghs-q3", "temaId": "lab-rotulagem-ghs", "etapa": "tecnico", "dificuldade": 2, "tipo": "multipla-escolha",
-      "enunciado": "No rótulo GHS, o que indicam as palavras de advertência 'Perigo' e 'Atenção'?",
-      "alternativas": [{ "id": "a", "texto": "O grau de gravidade: 'Perigo' para os riscos mais graves e 'Atenção' para os menos graves" }, { "id": "b", "texto": "São sinônimos" }, { "id": "c", "texto": "'Atenção' é mais grave que 'Perigo'" }, { "id": "d", "texto": "Indicam só a data de validade" }],
+      "enunciado": "No rótulo GHS, o que indicam as palavras de advertência “Perigo” e “Atenção”?",
+      "alternativas": [{ "id": "a", "texto": "O grau de gravidade: “Perigo” para os riscos mais graves e “Atenção” para os menos graves" }, { "id": "b", "texto": "São sinônimos" }, { "id": "c", "texto": "“Atenção” é mais grave que “Perigo”" }, { "id": "d", "texto": "Indicam só a data de validade" }],
       "gabarito": "a",
-      "resolucaoPassoAPasso": ["O GHS usa duas palavras de advertência para indicar a gravidade.", "'Perigo' é para as categorias mais severas; 'Atenção', para as menos severas."],
+      "resolucaoPassoAPasso": ["O GHS usa duas palavras de advertência para indicar a gravidade.", "“Perigo” é para as categorias mais severas; “Atenção”, para as menos severas."],
       "dica": "Uma é mais forte que a outra.",
-      "errosComuns": [{ "descricao": "A hierarquia é a inversa: 'Perigo' é a mais grave.", "resposta": "c" }],
+      "errosComuns": [{ "descricao": "A hierarquia é a inversa: “Perigo” é a mais grave.", "resposta": "c" }],
       "revisado": false
     },
     {

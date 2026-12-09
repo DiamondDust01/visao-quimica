@@ -9,7 +9,7 @@
       "gabarito": ["alfa", "beta", "gama"],
       "resolucaoPassoAPasso": ["Alfa: partícula grande, barrada por uma folha de papel.", "Beta: elétron rápido, barrado por uma placa fina de metal.", "Gama: onda eletromagnética, exige chumbo ou concreto espesso."],
       "dica": "Quanto maior e mais carregada a partícula, mais fácil de barrar.",
-      "errosComuns": [{ "descricao": "Achar que a alfa, por ser a mais 'pesada', é a mais penetrante: é o contrário." }],
+      "errosComuns": [{ "descricao": "Achar que a alfa, por ser a mais “pesada”, é a mais penetrante: é o contrário." }],
       "revisado": false
     },
     {
@@ -34,19 +34,19 @@
     },
     {
       "id": "rad-equacoes-nucleares-q1", "temaId": "rad-equacoes-nucleares", "etapa": "em-2", "dificuldade": 3, "tipo": "tabela-periodica",
-      "enunciado": "O urânio-238 (Z = 92) emite uma partícula alfa. Indique o elemento formado.",
+      "enunciado": "O urânio-238 (*Z* = 92) emite uma partícula alfa. Indique o elemento formado.",
       "gabarito": { "simbolos": ["Th"] },
-      "resolucaoPassoAPasso": ["Emissão alfa: Z diminui 2 e A diminui 4.", "Z = 92 − 2 = 90, A = 238 − 4 = 234.", "O elemento de Z = 90 é o tório (Th)."],
+      "resolucaoPassoAPasso": ["Emissão alfa: Z diminui 2 e A diminui 4.", "*Z* = 92 − 2 = 90, *A* = 238 − 4 = 234.", "O elemento de *Z* = 90 é o tório (Th)."],
       "dica": "Calcule o novo número atômico.",
-      "errosComuns": [{ "descricao": "O protactínio (Z = 91) resultaria de uma emissão beta do tório, não de uma alfa do urânio.", "resposta": "Pa" }],
+      "errosComuns": [{ "descricao": "O protactínio (*Z* = 91) resultaria de uma emissão beta do tório, não de uma alfa do urânio.", "resposta": "Pa" }],
       "revisado": false
     },
     {
       "id": "rad-equacoes-nucleares-q2", "temaId": "rad-equacoes-nucleares", "etapa": "em-2", "dificuldade": 3, "tipo": "tabela-periodica",
-      "enunciado": "O carbono-14 (Z = 6) sofre emissão beta. Indique o elemento formado.",
+      "enunciado": "O carbono-14 (*Z* = 6) sofre emissão beta. Indique o elemento formado.",
       "gabarito": { "simbolos": ["N"] },
-      "resolucaoPassoAPasso": ["Na emissão beta, um nêutron vira próton e sai um elétron.", "Z aumenta 1 e A não muda: Z = 7, A = 14.", "Z = 7 é o nitrogênio."],
-      "dica": "Na emissão beta, Z aumenta 1.",
+      "resolucaoPassoAPasso": ["Na emissão beta, um nêutron vira próton e sai um elétron.", "*Z* aumenta 1 e *A* não muda: *Z* = 7, *A* = 14.", "*Z* = 7 é o nitrogênio."],
+      "dica": "Na emissão beta, *Z* aumenta 1.",
       "errosComuns": [{ "descricao": "Diminuiu o número atômico; na emissão beta ele aumenta.", "resposta": "B" }],
       "revisado": false
     },

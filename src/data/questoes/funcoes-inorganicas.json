@@ -63,7 +63,7 @@
       "id": "inorg-bases-q1", "temaId": "inorg-bases", "etapa": "em-1", "dificuldade": 2, "tipo": "nomenclatura", "direcao": "formula-para-nome",
       "enunciado": "Escreva o nome da base \\ce{Ca(OH)2}, presente na cal hidratada.",
       "gabarito": { "formula": "Ca(OH)2", "nomes": ["hidróxido de cálcio"] },
-      "resolucaoPassoAPasso": ["Bases de Arrhenius são hidróxidos: o nome é 'hidróxido de' + nome do metal.", "\\ce{Ca(OH)2}: hidróxido de cálcio."],
+      "resolucaoPassoAPasso": ["Bases de Arrhenius são hidróxidos: o nome é “hidróxido de” + nome do metal.", "\\ce{Ca(OH)2}: hidróxido de cálcio."],
       "dica": "O grupo \\ce{OH-} se chama hidróxido.",
       "errosComuns": [{ "descricao": "Óxido de cálcio é o \\ce{CaO}, a cal virgem.", "resposta": "óxido de cálcio" }],
       "revisado": false

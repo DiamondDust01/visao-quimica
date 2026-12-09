@@ -169,7 +169,7 @@
       "enunciado": "Na floculação, adiciona-se sulfato de alumínio e cal à água. Para quê?",
       "alternativas": [{ "id": "a", "texto": "Para formar flocos de hidróxido de alumínio que agregam as partículas de sujeira" }, { "id": "b", "texto": "Para matar os micro-organismos" }, { "id": "c", "texto": "Para adoçar a água" }, { "id": "d", "texto": "Para retirar o sal da água" }],
       "gabarito": "a",
-      "resolucaoPassoAPasso": ["O sulfato de alumínio reage em meio básico e forma \\ce{Al(OH)3}, um sólido gelatinoso.", "Esses flocos 'grudam' as partículas pequenas, que ficam pesadas e decantam."],
+      "resolucaoPassoAPasso": ["O sulfato de alumínio reage em meio básico e forma \\ce{Al(OH)3}, um sólido gelatinoso.", "Esses flocos “grudam” as partículas pequenas, que ficam pesadas e decantam."],
       "dica": "Flocos = aglomerados.",
       "errosComuns": [{ "descricao": "A desinfecção é feita depois, com cloro.", "resposta": "b" }],
       "revisado": false
@@ -186,7 +186,7 @@
     },
     {
       "id": "amb-combustao-q1", "temaId": "amb-combustao", "etapa": "ef-7", "dificuldade": 1, "tipo": "multipla-escolha",
-      "enunciado": "O 'triângulo do fogo' representa os três elementos necessários para uma combustão. Quais são?",
+      "enunciado": "O “triângulo do fogo” representa os três elementos necessários para uma combustão. Quais são?",
       "alternativas": [{ "id": "a", "texto": "Combustível, comburente (oxigênio) e calor" }, { "id": "b", "texto": "Água, terra e ar" }, { "id": "c", "texto": "Nitrogênio, gás carbônico e luz" }, { "id": "d", "texto": "Combustível, água e gelo" }],
       "gabarito": "a",
       "resolucaoPassoAPasso": ["É preciso um material que queime (combustível), o oxigênio (comburente) e uma fonte de calor para iniciar.", "Retirar qualquer um dos três apaga o fogo: é o princípio dos extintores."],
@@ -200,7 +200,7 @@
       "alternativas": [{ "id": "a", "texto": "Porque se liga à hemoglobina do sangue e impede o transporte de oxigênio" }, { "id": "b", "texto": "Porque tem cheiro forte e irrita os olhos" }, { "id": "c", "texto": "Porque é um gás nobre" }, { "id": "d", "texto": "Porque congela os pulmões" }],
       "gabarito": "a",
       "resolucaoPassoAPasso": ["O CO se liga à hemoglobina com muito mais força que o oxigênio.", "O sangue passa a transportar menos oxigênio, o que pode levar à intoxicação grave.", "Ele é incolor e inodoro: por isso aquecedores a gás e churrasqueiras nunca devem ser usados em locais fechados e sem ventilação."],
-      "dica": "Ele 'ocupa o lugar' do oxigênio no sangue.",
+      "dica": "Ele “ocupa o lugar” do oxigênio no sangue.",
       "errosComuns": [{ "descricao": "O CO é incolor e sem cheiro, o que o torna ainda mais perigoso.", "resposta": "b" }],
       "revisado": false
     },
