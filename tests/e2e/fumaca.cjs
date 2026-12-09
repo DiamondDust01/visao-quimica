@@ -153,9 +153,12 @@ app.whenReady().then(async () => {
     const links = [...main.querySelectorAll('a')].map((link) => link.href);
     return !links.some((href) => href.includes('github.com')) &&
       links.includes('https://www.ifpi.edu.br/') &&
+      /Maria do Carmo Sá da Silva/.test([...document.querySelectorAll('[data-creditos] dd')].map((dd) => dd.innerText).join(' | ')) &&
+      /DiamondDust01/.test([...document.querySelectorAll('[data-creditos] dd')].map((dd) => dd.innerText).join(' | ')) &&
+      /Marcio Harrison dos Santos Ferreira/.test([...document.querySelectorAll('[data-creditos] dd')].map((dd) => dd.innerText).join(' | ')) &&
       [...main.querySelectorAll('button')].some((button) => button.innerText.includes('estudantes e professores'));
   })()`);
-  check(credits && await js(`document.activeElement?.id === 'ajuda-creditos'`), '"Mais" → Sobre e créditos mostra IFPI e professores, sem atribuição de desenvolvedor');
+  check(credits && await js(`document.activeElement?.id === 'ajuda-creditos'`), '"Mais" → Sobre e créditos mostra IFPI, professores e os créditos do projeto, sem link para o GitHub');
   await clickText('Trilhas de Química para estudantes e professores');
   await wait(300);
   check(await js(`document.querySelector('nav[aria-label="Módulos"] button[aria-current="page"]')?.innerText === 'Trilha'`), 'atalho para professores abre a Trilha');
