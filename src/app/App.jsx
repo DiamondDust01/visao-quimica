@@ -1,5 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { BookOpen, Brain, FlaskConical, House, Menu, TestTubes } from 'lucide-react';
+import { BookOpen, Brain, House } from 'lucide-react';
+import { FlaskConical, Menu, TestTubes } from '../components/icones';
 import { ELEMENTOS, ELEMENTOS_META, ESTRUTURAS, ETAPAS, ETAPAS_OBSERVACAO, TAXONOMIA } from '../data/index.js';
 import { SCREEN_IDS, TABS, getTab } from './navigation.js';
 import useStudyState from './useStudyState.js';

@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { TriangleAlert } from 'lucide-react';
+import { TriangleAlert } from '../components/icones';
 import { buttonPrimary, buttonSecondary, Notice, inputClass } from '../components/ui.jsx';
 import TemaSelector from '../components/questoes/TemaSelector.jsx';
 import TopoDaTela from '../components/TopoDaTela.jsx';
