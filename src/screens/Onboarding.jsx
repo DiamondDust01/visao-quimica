@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { ArrowRight, BookOpen, Brain, FlaskConical, Play, Sparkles, TestTubes, Zap } from 'lucide-react';
+import { ArrowRight, BookOpen, Brain, Play, Sparkles, Zap } from 'lucide-react';
+import { FlaskConical, TestTubes } from '../components/icones';
 import { buttonPrimary, Card } from '../components/ui.jsx';
 import EtapaPicker from '../components/EtapaPicker.jsx';
 import { getTab } from '../app/navigation.js';

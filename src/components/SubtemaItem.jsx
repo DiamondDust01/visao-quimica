@@ -1,5 +1,6 @@
 import React from 'react';
-import { CircleCheck, CircleDashed, CircleDot, RotateCcw } from 'lucide-react';
+import { CircleCheck, CircleDashed, CircleDot } from 'lucide-react';
+import { RotateCcw } from './icones';
 import { STATUS_LABELS } from '../domain/progresso.js';
 
 // O status sempre aparece com ícone e texto, nunca só pela cor.
