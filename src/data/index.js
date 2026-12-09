@@ -3,6 +3,7 @@ import elementosData from './elementos.json' with { type: 'json' };
 import estruturasData from './estruturas.json' with { type: 'json' };
 import glossarioData from './glossario.json' with { type: 'json' };
 import revisaoData from './revisao.json' with { type: 'json' };
+import creditosData from './creditos.json' with { type: 'json' };
 import { TAXONOMY_AREAS, TAXONOMY_META } from './taxonomia/index.js';
 import { createTaxonomyIndex } from '../domain/taxonomia.js';
 
@@ -27,3 +28,6 @@ export const GLOSSARIO = glossarioData.termos;
 export const REVISAO = revisaoData;
 // "Prof. Nome (IFPI, Campus X)", para os textos da interface.
 export const REVISOR_TEXTO = `${revisaoData.tratamento} ${revisaoData.revisor} (${revisaoData.instituicao}, ${revisaoData.campus})`;
+
+// Créditos do projeto, na ordem de exibição; a revisão do conteúdo entra por último.
+export const CREDITOS = [...creditosData.pessoas, { papel: 'Revisão do conteúdo de Química', nome: REVISOR_TEXTO }];

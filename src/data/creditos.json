@@ -1,0 +1,7 @@
+{
+  "observacao": "Pessoas creditadas em \"Sobre e créditos\". A revisão do conteúdo vem de revisao.json.",
+  "pessoas": [
+    { "papel": "Idealização do projeto e teste com estudantes", "nome": "Maria do Carmo Sá da Silva" },
+    { "papel": "Desenvolvimento", "nome": "DiamondDust01" }
+  ]
+}
