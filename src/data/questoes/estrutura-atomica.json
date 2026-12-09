@@ -10,7 +10,7 @@
       "resolucaoPassoAPasso": ["Dalton (início do século XIX): o átomo é uma esfera maciça e indivisível.", "Thomson: descobriu o elétron em 1897 e, em 1904, propôs uma esfera positiva com elétrons incrustados.", "Rutherford (1911): o átomo tem um núcleo pequeno e denso; os elétrons ficam ao redor.", "Níveis de energia fixos são a contribuição de Bohr."],
       "dica": "Uma das opções pertence a um quarto cientista.",
       "errosComuns": [{ "descricao": "Atribuir a Rutherford os níveis de energia, que foram propostos por Bohr." }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "atom-modelos-classicos-q2", "temaId": "atom-modelos-classicos", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -20,7 +20,7 @@
       "resolucaoPassoAPasso": ["Se quase todas as partículas passam direto, quase não há obstáculo no caminho.", "Logo, a maior parte do átomo é espaço vazio.", "As poucas partículas muito desviadas indicam um núcleo pequeno, denso e positivo."],
       "dica": "O que significa a maioria das partículas não encontrar obstáculo?",
       "errosComuns": [{ "descricao": "Um átomo maciço desviaria ou barraria a maioria das partículas.", "resposta": "a" }, { "descricao": "As partículas alfa são positivas e foram repelidas pelo núcleo: ele é positivo.", "resposta": "d" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "atom-modelos-classicos-q3", "temaId": "atom-modelos-classicos", "etapa": "em-1", "dificuldade": 2, "tipo": "ordenacao",
@@ -31,7 +31,7 @@
       "resolucaoPassoAPasso": ["Dalton: início do século XIX.", "Thomson: 1904, depois de descobrir o elétron em 1897.", "Rutherford: 1911, com o experimento da lâmina de ouro.", "Bohr: 1913, aperfeiçoando o modelo de Rutherford com níveis de energia."],
       "dica": "Cada modelo corrige um problema do anterior.",
       "errosComuns": [{ "descricao": "Colocar Bohr antes de Rutherford: Bohr partiu do núcleo descoberto por Rutherford." }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "atom-modelo-bohr-q1", "temaId": "atom-modelo-bohr", "etapa": "ef-9", "dificuldade": 1, "tipo": "multipla-escolha",
@@ -41,7 +41,7 @@
       "resolucaoPassoAPasso": ["O calor fornece energia aos elétrons, que passam para níveis mais externos.", "Ao voltar para níveis mais internos, eles liberam essa energia como luz.", "Cada metal tem níveis de energia próprios, por isso emite cores próprias."],
       "dica": "Pense em quem se move entre níveis de energia no modelo de Bohr.",
       "errosComuns": [{ "descricao": "A luz não vem de transformações no núcleo, e sim de saltos dos elétrons.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "atom-modelo-bohr-q2", "temaId": "atom-modelo-bohr", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -51,7 +51,7 @@
       "resolucaoPassoAPasso": ["Níveis mais internos têm menor energia.", "Ir de um nível de maior energia para um de menor energia significa liberar a diferença.", "Essa energia sai como um fóton (luz)."],
       "dica": "Qual nível tem mais energia: o mais interno ou o mais externo?",
       "errosComuns": [{ "descricao": "Absorver energia faz o elétron ir para fora, não para dentro.", "resposta": "a" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "atom-modelo-bohr-q3", "temaId": "atom-modelo-bohr", "etapa": "em-1", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -61,7 +61,7 @@
       "resolucaoPassoAPasso": ["Cada linha do espectro corresponde a um salto entre dois níveis.", "A energia do fóton é igual à diferença de energia entre os níveis.", "Como os níveis dependem do número de prótons e de elétrons, cada elemento tem um conjunto próprio de linhas."],
       "dica": "Cada linha é a energia de um salto entre níveis.",
       "errosComuns": [{ "descricao": "Os nêutrons praticamente não alteram os níveis eletrônicos: isótopos têm espectros quase iguais.", "resposta": "c" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "atom-modelo-quantico-q1", "temaId": "atom-modelo-quantico", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -71,7 +71,7 @@
       "resolucaoPassoAPasso": ["O modelo quântico abandona a ideia de trajetórias definidas.", "Só é possível falar da probabilidade de encontrar o elétron em cada região.", "O orbital é a região em que essa probabilidade é alta."],
       "dica": "O modelo atual fala em probabilidade, não em trajetória.",
       "errosComuns": [{ "descricao": "Trajetórias circulares fixas são do modelo de Bohr, não do modelo atual.", "resposta": "a" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "atom-modelo-quantico-q2", "temaId": "atom-modelo-quantico", "etapa": "olimpiadas-quimica", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -81,7 +81,7 @@
       "resolucaoPassoAPasso": ["Quanto mais precisa a medida da posição, menos precisa a da quantidade de movimento, e vice-versa.", "Por isso o modelo atual descreve o elétron por probabilidades (orbitais).", "A alternativa d contradiz o princípio de exclusão de Pauli, outro princípio."],
       "dica": "Pense em duas grandezas que não podem ser medidas juntas com precisão total.",
       "errosComuns": [{ "descricao": "Essa frase contradiz o princípio de exclusão de Pauli, que é outro princípio.", "resposta": "d" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "atom-modelo-quantico-q3", "temaId": "atom-modelo-quantico", "etapa": "em-1", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -91,7 +91,7 @@
       "resolucaoPassoAPasso": ["Difração e interferência são comportamentos típicos de ondas.", "Feixes de elétrons formam padrões de difração em cristais, como a luz faz.", "Ser atraído por cargas e ter massa são comportamentos de partícula."],
       "dica": "Que fenômeno é típico de ondas?",
       "errosComuns": [{ "descricao": "Ser atraído por uma placa positiva mostra que o elétron tem carga, um comportamento de partícula.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "atom-particulas-subatomicas-q1", "temaId": "atom-particulas-subatomicas", "etapa": "ef-9", "dificuldade": 1, "tipo": "numerica",
@@ -101,7 +101,7 @@
       "resolucaoPassoAPasso": ["O número de massa (A) é a soma de prótons e nêutrons, as partículas do núcleo.", "*A* = 17 + 18 = 35."],
       "dica": "O número de massa conta as partículas do núcleo.",
       "errosComuns": [{ "descricao": "Subtraiu em vez de somar.", "resposta": { "valor": 1 } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "atom-particulas-subatomicas-q2", "temaId": "atom-particulas-subatomicas", "etapa": "em-1", "dificuldade": 1, "tipo": "numerica",
@@ -111,7 +111,7 @@
       "resolucaoPassoAPasso": ["Ferro-56 significa número de massa *A* = 56.", "Nêutrons = *A* − *Z* = 56 − 26 = 30."],
       "dica": "Nêutrons = número de massa − número atômico.",
       "errosComuns": [{ "descricao": "Somou *A* e *Z* em vez de subtrair.", "resposta": { "valor": 82 } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "atom-particulas-subatomicas-q3", "temaId": "atom-particulas-subatomicas", "etapa": "ef-9", "dificuldade": 1, "tipo": "associacao",
@@ -122,7 +122,7 @@
       "resolucaoPassoAPasso": ["Prótons e nêutrons formam o núcleo; os prótons são positivos e os nêutrons não têm carga.", "Os elétrons, negativos, ficam na eletrosfera."],
       "dica": "Só uma das partículas fica fora do núcleo.",
       "errosComuns": [{ "descricao": "Colocar prótons na eletrosfera: eles ficam no núcleo." }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "atom-isotopos-q1", "temaId": "atom-isotopos", "etapa": "em-1", "dificuldade": 1, "tipo": "multipla-escolha",
@@ -132,7 +132,7 @@
       "resolucaoPassoAPasso": ["Mesmo número de prótons (*Z*) significa mesmo elemento.", "Átomos do mesmo elemento com números de massa diferentes são isótopos."],
       "dica": "IsóTOPOS: mesmo lugar (topos) na tabela, ou seja, mesmo *Z*.",
       "errosComuns": [{ "descricao": "Alótropos são substâncias simples diferentes do mesmo elemento, não átomos.", "resposta": "d" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "atom-isotopos-q2", "temaId": "atom-isotopos", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -142,7 +142,7 @@
       "resolucaoPassoAPasso": ["Os dois têm número de massa 40 e números atômicos diferentes.", "Mesmo número de massa e elementos diferentes: isóbaros."],
       "dica": "Compare *Z* e *A* dos dois átomos.",
       "errosComuns": [{ "descricao": "Isótopos têm o mesmo *Z*, e aqui os números atômicos são diferentes.", "resposta": "a" }, { "descricao": "Isótonos têm o mesmo número de nêutrons: aqui são 21 e 20.", "resposta": "c" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "atom-isotopos-q3", "temaId": "atom-isotopos", "etapa": "em-1", "dificuldade": 3, "tipo": "numerica",
@@ -152,7 +152,7 @@
       "resolucaoPassoAPasso": ["Isótonos têm o mesmo número de nêutrons.", "Nêutrons de X: 42 − 20 = 22.", "Y tem 21 prótons e 22 nêutrons: *A* = 21 + 22 = 43."],
       "dica": "Comece calculando os nêutrons de X.",
       "errosComuns": [{ "descricao": "Manteve o mesmo número de massa, como se fossem isóbaros.", "resposta": { "valor": 42 } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "atom-ions-q1", "temaId": "atom-ions", "etapa": "ef-9", "dificuldade": 1, "tipo": "numerica",
@@ -162,7 +162,7 @@
       "resolucaoPassoAPasso": ["O átomo neutro tem tantos elétrons quanto prótons: 12.", "A carga 2+ indica que perdeu 2 elétrons: 12 − 2 = 10."],
       "dica": "Carga positiva significa que faltam elétrons.",
       "errosComuns": [{ "descricao": "Somou os elétrons: carga positiva significa perda, não ganho.", "resposta": { "valor": 14 } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "atom-ions-q2", "temaId": "atom-ions", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -172,7 +172,7 @@
       "resolucaoPassoAPasso": ["Formar íon não muda o número de prótons: continuam 16.", "Carga 2− significa 2 elétrons a mais: 16 + 2 = 18 elétrons."],
       "dica": "O número de prótons muda quando se forma um íon?",
       "errosComuns": [{ "descricao": "Tirou elétrons: carga negativa significa elétrons a mais.", "resposta": "c" }, { "descricao": "Mudou o número de prótons; na formação de íons só os elétrons mudam.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "atom-ions-q3", "temaId": "atom-ions", "etapa": "em-1", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -182,7 +182,7 @@
       "resolucaoPassoAPasso": ["Conte os elétrons de cada espécie.", "\\ce{Na+}: 11 − 1 = 10 elétrons, igual ao neônio.", "\\ce{K+}: 18; \\ce{Cl-}: 18; \\ce{Mg}: 12."],
       "dica": "Isoeletrônicos têm o mesmo número de elétrons.",
       "errosComuns": [{ "descricao": "\\ce{Cl-} tem 18 elétrons: é isoeletrônico do argônio, não do neônio.", "resposta": "c" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "atom-massa-atomica-q1", "temaId": "atom-massa-atomica", "etapa": "em-1", "dificuldade": 3, "tipo": "numerica",
@@ -192,7 +192,7 @@
       "resolucaoPassoAPasso": ["A massa atômica é a média das massas dos isótopos, ponderada pela abundância.", "0,75 × 35,0 + 0,25 × 37,0 = 26,25 + 9,25 = 35,5 u."],
       "dica": "Cada isótopo pesa na média conforme sua porcentagem.",
       "errosComuns": [{ "descricao": "Fez a média simples, ignorando as abundâncias.", "resposta": { "valor": 36, "unidade": "u" } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "atom-massa-atomica-q2", "temaId": "atom-massa-atomica", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -202,7 +202,7 @@
       "resolucaoPassoAPasso": ["A unidade de massa atômica (u) é 1/12 da massa do carbono-12.", "Dizer 24,3 u significa que a massa média é 24,3 dessas unidades.", "O valor não é inteiro porque é uma média dos isótopos naturais."],
       "dica": "Qual é a referência da unidade u?",
       "errosComuns": [{ "descricao": "Um mol de magnésio tem 24,3 g, não 24,3 kg.", "resposta": "d" }, { "descricao": "Número de partículas é sempre inteiro; 24,3 é uma média de massas.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "atom-massa-atomica-q3", "temaId": "atom-massa-atomica", "etapa": "em-1", "dificuldade": 3, "tipo": "numerica",
@@ -212,7 +212,7 @@
       "resolucaoPassoAPasso": ["Média ponderada: 0,20 × 10,0 + 0,80 × 11,0.", "= 2,0 + 8,8 = 10,8 u."],
       "dica": "O resultado deve ficar mais perto do isótopo mais abundante.",
       "errosComuns": [{ "descricao": "Fez a média simples, sem considerar as abundâncias.", "resposta": { "valor": 10.5, "unidade": "u" } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "atom-distribuicao-eletronica-q1", "temaId": "atom-distribuicao-eletronica", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -222,7 +222,7 @@
       "resolucaoPassoAPasso": ["Preencha na ordem de energia: 1s, 2s, 2p, 3s...", "Capacidades: s comporta 2 elétrons e p comporta 6.", "1s² 2s² 2p⁶ usa 10 elétrons; o 11º vai para 3s: 3s¹."],
       "dica": "Cada subnível tem um limite: s = 2, p = 6, d = 10, f = 14.",
       "errosComuns": [{ "descricao": "O subnível p comporta no máximo 6 elétrons.", "resposta": "b" }, { "descricao": "O 3s tem menos energia que o 3p e é preenchido antes.", "resposta": "c" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "atom-distribuicao-eletronica-q2", "temaId": "atom-distribuicao-eletronica", "etapa": "em-1", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -232,7 +232,7 @@
       "resolucaoPassoAPasso": ["Ordem de preenchimento: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁶ (total 26).", "O último subnível preenchido é o mais energético: 3d⁶."],
       "dica": "Siga as diagonais do diagrama até completar 26 elétrons.",
       "errosComuns": [{ "descricao": "O 4s é o da camada mais externa, mas é preenchido antes do 3d; o mais energético é o último preenchido.", "resposta": "a" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "atom-distribuicao-eletronica-q3", "temaId": "atom-distribuicao-eletronica", "etapa": "em-1", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -242,7 +242,7 @@
       "resolucaoPassoAPasso": ["Para formar cátions, os elétrons saem primeiro da camada mais externa (camada 4).", "Saem os dois elétrons do 4s.", "Resultado: [Ar] 3d⁶."],
       "dica": "Os elétrons saem da camada mais afastada do núcleo.",
       "errosComuns": [{ "descricao": "Os elétrons não saem do subnível mais energético (3d), e sim da camada mais externa (4s).", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "atom-camada-valencia-q1", "temaId": "atom-camada-valencia", "etapa": "em-1", "dificuldade": 2, "tipo": "numerica",
@@ -252,7 +252,7 @@
       "resolucaoPassoAPasso": ["Distribuição: 1s² 2s² 2p⁶ 3s² 3p⁴.", "A camada mais externa é a 3: 3s² 3p⁴.", "Elétrons de valência: 2 + 4 = 6."],
       "dica": "Some todos os elétrons da última camada, não só do último subnível.",
       "errosComuns": [{ "descricao": "Contou só o subnível 3p e esqueceu o 3s.", "resposta": { "valor": 4 } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "atom-camada-valencia-q2", "temaId": "atom-camada-valencia", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -262,7 +262,7 @@
       "resolucaoPassoAPasso": ["Ca: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² → camada 4 com 2 elétrons.", "Al: 3s² 3p¹ → 3; Cl: 3s² 3p⁵ → 7; Ne: 2s² 2p⁶ → 8."],
       "dica": "Faça a distribuição e olhe só para a última camada.",
       "errosComuns": [{ "descricao": "O alumínio tem 3 elétrons de valência (3s² 3p¹).", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "atom-camada-valencia-q3", "temaId": "atom-camada-valencia", "etapa": "em-1", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -272,7 +272,7 @@
       "resolucaoPassoAPasso": ["Distribuição: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p⁵.", "A camada mais externa é a 4: 4s² 4p⁵.", "O 3d pertence à camada 3, que não é a de valência. Total: 7 elétrons."],
       "dica": "A camada de valência é a de maior número (*n*), não o último subnível preenchido.",
       "errosComuns": [{ "descricao": "O 4s também pertence à camada 4 e entra na conta.", "resposta": "c" }, { "descricao": "O 3d é da camada 3, não da camada de valência.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "atom-numeros-quanticos-q1", "temaId": "atom-numeros-quanticos", "etapa": "em-1", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -282,7 +282,7 @@
       "resolucaoPassoAPasso": ["A correspondência é: *l* = 0 → s; *l* = 1 → p; *l* = 2 → d; *l* = 3 → f.", "Logo, *l* = 2 é o subnível d."],
       "dica": "Comece a contar do zero: s, p, d, f.",
       "errosComuns": [{ "descricao": "Começou a contar do 1; o subnível s tem *l* = 0.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "atom-numeros-quanticos-q2", "temaId": "atom-numeros-quanticos", "etapa": "olimpiadas-quimica", "dificuldade": 3, "tipo": "numerica",
@@ -292,7 +292,7 @@
       "resolucaoPassoAPasso": ["O número quântico magnético *m* vai de −*l* a +*l*.", "Para *l* = 3: *m* = −3, −2, −1, 0, +1, +2, +3.", "São 2l + 1 = 7 orbitais (o subnível f)."],
       "dica": "Conte os valores possíveis de *m*.",
       "errosComuns": [{ "descricao": "Usou 2*l* e esqueceu o valor *m* = 0.", "resposta": { "valor": 6 } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "atom-numeros-quanticos-q3", "temaId": "atom-numeros-quanticos", "etapa": "em-1", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -302,7 +302,7 @@
       "resolucaoPassoAPasso": ["Regras: *l* vai de 0 até *n* − 1; *m* vai de −*l* até +*l*.", "Em (2, 2, 1), *l* = 2 não é permitido para *n* = 2 (o máximo é *l* = 1).", "Os outros conjuntos obedecem às regras."],
       "dica": "Qual é o maior *l* permitido para cada *n*?",
       "errosComuns": [{ "descricao": "Para *l* = 2, *m* pode ir de −2 a +2; o conjunto (3, 2, −2) é possível.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     }
   ]
 }

@@ -6,6 +6,7 @@ import { LIMITE_DOMINADO, LIMITE_REVISAR, MIN_RESPOSTAS } from '../domain/progre
 import useSectionFocus from '../app/useSectionFocus.js';
 import { corDe } from '../app/cores.js';
 import { TABS } from '../app/navigation.js';
+import { REVISOR_TEXTO } from '../data/index.js';
 
 // Filete com a cor da área no topo do cartão de título.
 const HERO = `border-t-4 ${corDe('como-funciona').borda}`;
@@ -46,7 +47,7 @@ export default function ComoFunciona({ onOpenTab, studyAvailable, onStartGuide, 
           <li>Na Prática, cada nível de ajuda do Mentor usado desconta {pct(DESCONTO_POR_AJUDA)} dos pontos daquela questão; ela sempre vale pelo menos {pct(FATOR_MINIMO)}.</li>
           <li>As explicações do glossário (palavras com sublinhado pontilhado nas questões) não descontam pontos. Termos que são o próprio assunto da questão só ganham explicação depois da resposta.</li>
           <li>Erros não tiram pontos.</li>
-          <li>O material de leitura ("Não sei este conteúdo", na questão, ou "Ler", na Trilha) não desconta pontos. Todos os subtemas têm um texto curto, ainda sem revisão de professor.</li>
+          <li>O material de leitura ("Não sei este conteúdo", na questão, ou "Ler", na Trilha) não desconta pontos. Todos os subtemas têm um texto curto, revisado por professor.</li>
           <li>Durante a sessão, um relógio conta o tempo de estudo. Ele pausa quando o app fica em segundo plano, e o total aparece no resultado e no Início.</li>
           <li>Respostas que não puderam ser lidas (número, unidade ou fórmula mal escritos) não contam: é só corrigir e responder de novo.</li>
         </ul>
@@ -77,13 +78,14 @@ export default function ComoFunciona({ onOpenTab, studyAvailable, onStartGuide, 
           <li>Em Perfil, exporte ou compartilhe manualmente um arquivo JSON para levar o progresso a outro aparelho. O lembrete semanal ou mensal só aparece quando o app é aberto; não há envio nem notificação em segundo plano.</li>
           <li>O arquivo de backup pode incluir etapa escolar, desempenho e histórico do Mentor. Se escolher e-mail ao compartilhar, o provedor de e-mail recebe o anexo e pode armazená-lo.</li>
           <li>Massas atômicas da IUPAC (CIAAW). Todo o conteúdo funciona offline, inclusive no Android e no Windows.</li>
-          <li>As questões são originais e ainda passam por revisão de professores de Química.</li>
+          <li>As questões, o material de leitura e o glossário são originais e foram revisados pelo {REVISOR_TEXTO}.</li>
         </ul>
       </Card>
 
       <Card id="ajuda-creditos" tabIndex={-1} className="scroll-mt-24 outline-none">
         <h2 className="text-lg font-bold text-white">Projeto e créditos</h2>
         <p className="mt-2 text-sm text-slate-300">Informações sobre o desenvolvimento, a instituição e as trilhas de Química.</p>
+        <p className="mt-2 text-sm text-slate-300">Revisão do conteúdo de Química: {REVISOR_TEXTO}.</p>
         {!studyAvailable && <p className="mt-2 text-sm text-slate-400">Escolha sua etapa escolar para acessar os conteúdos de Química.</p>}
         <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm">
           <li>

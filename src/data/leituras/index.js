@@ -1,6 +1,6 @@
 // Materiais de leitura: um texto curto por subtema, que o estudante abre quando diz que não
 // sabe o conteúdo. Um arquivo por área ({ area, revisado, leituras: [...] }). Os textos são
-// originais e começam com "revisado": false até a revisão de um professor de Química.
+// originais; "revisado": true marca o arquivo revisado por professor (ver src/data/revisao.json).
 // Cada leitura: { subtemaId, introducao, secoes: [{ titulo, texto }], exemplo, pontosChave: [] }.
 // Os textos aceitam fórmulas \ce{...}, como as questões.
 import fundamentos from './fundamentos.json' with { type: 'json' };
@@ -26,6 +26,6 @@ import laboratorio from './laboratorio.json' with { type: 'json' };
 
 export const ARQUIVOS_LEITURA = [fundamentos, estruturaAtomica, tabelaPeriodica, ligacoes, funcoesInorganicas, reacoesEstequiometria, gases, solucoes, termoquimica, cinetica, equilibrio, eletroquimica, organica, bioquimica, radioatividade, ambiental, analitica, fisicoQuimica, inorganicaAvancada, laboratorio];
 
-export const LEITURAS = new Map(ARQUIVOS_LEITURA.flatMap((arquivo) => arquivo.leituras.map((leitura) => [leitura.subtemaId, leitura])));
+export const LEITURAS = new Map(ARQUIVOS_LEITURA.flatMap((arquivo) => arquivo.leituras.map((leitura) => [leitura.subtemaId, { ...leitura, revisado: arquivo.revisado }])));
 
 export const leituraDe = (subtemaId) => LEITURAS.get(subtemaId) || null;

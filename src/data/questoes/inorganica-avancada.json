@@ -9,7 +9,7 @@
       "resolucaoPassoAPasso": ["O número de coordenação é o número de átomos doadores ligados ao íon central.", "Cada \\ce{NH3} se liga pelo nitrogênio: 6 ligantes monodentados, 6 ligações."],
       "dica": "Conte as ligações entre o metal e os ligantes.",
       "errosComuns": [{ "descricao": "Usou a carga do complexo (3+) como número de coordenação.", "resposta": { "valor": 3 } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "inav-isomeria-complexos-q1", "temaId": "inav-isomeria-complexos", "etapa": "superior", "dificuldade": 5, "tipo": "multipla-escolha",
@@ -19,7 +19,7 @@
       "resolucaoPassoAPasso": ["No quadrado planar, os dois Cl podem ficar lado a lado (*cis*) ou opostos (*trans*).", "As duas formas têm propriedades diferentes; só a forma *cis* tem a atividade usada em tratamentos."],
       "dica": "Os ligantes iguais podem estar vizinhos ou opostos.",
       "errosComuns": [{ "descricao": "Complexos quadrados planos como este não são quirais.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "inav-campo-cristalino-q1", "temaId": "inav-campo-cristalino", "etapa": "olimpiadas-quimica", "dificuldade": 5, "tipo": "multipla-escolha",
@@ -29,7 +29,7 @@
       "resolucaoPassoAPasso": ["Os ligantes se aproximam ao longo dos eixos x, y e z.", "Os orbitais que apontam para os eixos (eg) são mais repelidos e sobem de energia.", "Os que ficam entre os eixos (t₂g) ficam com menor energia."],
       "dica": "Quais orbitais apontam diretamente para os ligantes?",
       "errosComuns": [{ "descricao": "Esse é o desdobramento do campo tetraédrico, invertido em relação ao octaédrico.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "inav-cor-magnetismo-q1", "temaId": "inav-cor-magnetismo", "etapa": "superior", "dificuldade": 5, "tipo": "multipla-escolha",
@@ -39,7 +39,7 @@
       "resolucaoPassoAPasso": ["A cor que enxergamos é a complementar da luz absorvida.", "No círculo de cores, o complementar do laranja é o azul."],
       "dica": "Enxergamos a luz que não foi absorvida.",
       "errosComuns": [{ "descricao": "A cor absorvida não é a cor vista; vemos a complementar.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "inav-reticulos-q1", "temaId": "inav-reticulos", "etapa": "superior", "dificuldade": 4, "tipo": "numerica",
@@ -49,7 +49,7 @@
       "resolucaoPassoAPasso": ["Vértices: 8 × 1/8 = 1 átomo.", "Centro: 1 átomo inteiro.", "Total: 2 átomos por célula."],
       "dica": "Cada vértice é dividido entre 8 células.",
       "errosComuns": [{ "descricao": "Contou os vértices inteiros, sem considerar o compartilhamento.", "resposta": { "valor": 9 } }],
-      "revisado": false
+      "revisado": true
     }
   ]
 }
