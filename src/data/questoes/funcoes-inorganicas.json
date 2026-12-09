@@ -9,7 +9,7 @@
       "resolucaoPassoAPasso": ["O \\ce{NaCl} sólido já é formado por íons \\ce{Na+} e \\ce{Cl-}.", "A água apenas separa esses íons, que ficam rodeados por moléculas de água.", "Separar íons que já existiam é dissociação iônica."],
       "dica": "O sal sólido já é feito de íons?",
       "errosComuns": [{ "descricao": "Ionização é a formação de íons a partir de moléculas, como acontece com o HCl.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "inorg-dissociacao-ionizacao-q2", "temaId": "inorg-dissociacao-ionizacao", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -19,7 +19,7 @@
       "resolucaoPassoAPasso": ["O HCl é molecular: não há íons antes do contato com a água.", "A reação com a água quebra a ligação H–Cl e forma íons.", "Formar íons a partir de moléculas é ionização."],
       "dica": "Os íons já existiam antes?",
       "errosComuns": [{ "descricao": "Dissociação só separa íons que já existiam, como no NaCl.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "inorg-dissociacao-ionizacao-q3", "temaId": "inorg-dissociacao-ionizacao", "etapa": "em-1", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -29,7 +29,7 @@
       "resolucaoPassoAPasso": ["Conduz quem tem íons livres em solução.", "NaCl e KOH se dissociam, e o HCl se ioniza: todos formam íons.", "A sacarose se dissolve como moléculas inteiras, sem formar íons."],
       "dica": "Qual delas não forma íons em água?",
       "errosComuns": [{ "descricao": "O HCl é molecular, mas se ioniza totalmente em água e conduz bem.", "resposta": "c" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "inorg-acidos-q1", "temaId": "inorg-acidos", "etapa": "em-1", "dificuldade": 2, "tipo": "nomenclatura", "direcao": "formula-para-nome",
@@ -38,7 +38,7 @@
       "resolucaoPassoAPasso": ["O enxofre forma dois oxiácidos comuns: \\ce{H2SO4} e \\ce{H2SO3}.", "O que tem mais oxigênio recebe o sufixo -ico; o que tem menos, -oso.", "\\ce{H2SO4}: ácido sulfúrico."],
       "dica": "Mais oxigênio: sufixo -ico.",
       "errosComuns": [{ "descricao": "Ácido sulfuroso é o \\ce{H2SO3}, com um oxigênio a menos.", "resposta": "ácido sulfuroso" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "inorg-acidos-q2", "temaId": "inorg-acidos", "etapa": "em-1", "dificuldade": 2, "tipo": "nomenclatura", "direcao": "nome-para-formula",
@@ -47,7 +47,7 @@
       "resolucaoPassoAPasso": ["O nitrogênio forma o ácido nítrico (\\ce{HNO3}) e o ácido nitroso (\\ce{HNO2}).", "Sufixo -ico: o de mais oxigênio, \\ce{HNO3}."],
       "dica": "O ânion correspondente é o nitrato, \\ce{NO3-}.",
       "errosComuns": [{ "descricao": "\\ce{HNO2} é o ácido nitroso.", "resposta": "HNO2" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "inorg-acidos-q3", "temaId": "inorg-acidos", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -57,7 +57,7 @@
       "resolucaoPassoAPasso": ["Entre os hidrácidos, HCl, HBr e HI são fortes.", "HCN, ácido carbônico e ácido acético são fracos: só uma pequena parte das moléculas se ioniza."],
       "dica": "Lembre os hidrácidos fortes: HCl, HBr e HI.",
       "errosComuns": [{ "descricao": "O ácido acético, do vinagre, é fraco.", "resposta": "d" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "inorg-bases-q1", "temaId": "inorg-bases", "etapa": "em-1", "dificuldade": 2, "tipo": "nomenclatura", "direcao": "formula-para-nome",
@@ -66,7 +66,7 @@
       "resolucaoPassoAPasso": ["Bases de Arrhenius são hidróxidos: o nome é “hidróxido de” + nome do metal.", "\\ce{Ca(OH)2}: hidróxido de cálcio."],
       "dica": "O grupo \\ce{OH-} se chama hidróxido.",
       "errosComuns": [{ "descricao": "Óxido de cálcio é o \\ce{CaO}, a cal virgem.", "resposta": "óxido de cálcio" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "inorg-bases-q2", "temaId": "inorg-bases", "etapa": "em-1", "dificuldade": 2, "tipo": "nomenclatura", "direcao": "nome-para-formula",
@@ -75,7 +75,7 @@
       "resolucaoPassoAPasso": ["Um \\ce{Al^{3+}} precisa de três \\ce{OH-} para ficar neutro.", "Fórmula: \\ce{Al(OH)3}."],
       "dica": "Quantos \\ce{OH-} equilibram a carga 3+?",
       "errosComuns": [{ "descricao": "Uniu um \\ce{OH-} só: a carga total ficaria +2.", "resposta": "AlOH" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "inorg-bases-q3", "temaId": "inorg-bases", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -85,7 +85,7 @@
       "resolucaoPassoAPasso": ["Os hidróxidos de metais alcalinos (grupo 1) são solúveis e fortes.", "Os de magnésio, alumínio e ferro são pouco solúveis."],
       "dica": "Procure o hidróxido de um metal do grupo 1.",
       "errosComuns": [{ "descricao": "O hidróxido de magnésio (leite de magnésia) é pouco solúvel em água.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "inorg-indicadores-q1", "temaId": "inorg-indicadores", "etapa": "em-1", "dificuldade": 1, "tipo": "multipla-escolha",
@@ -95,7 +95,7 @@
       "resolucaoPassoAPasso": ["A fenolftaleína muda de incolor para rosa por volta de pH 8 a 10.", "Ou seja, fica rosa em meio básico."],
       "dica": "O enunciado já diz onde ela fica incolor.",
       "errosComuns": [{ "descricao": "Em meio ácido a fenolftaleína fica incolor.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "inorg-indicadores-q2", "temaId": "inorg-indicadores", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -105,7 +105,7 @@
       "resolucaoPassoAPasso": ["O vinagre é ácido e deixa o extrato avermelhado.", "O bicarbonato forma uma solução levemente básica e deixa o extrato verde.", "A solução desconhecida teve o mesmo comportamento do bicarbonato: é básica."],
       "dica": "Compare com as duas referências dadas.",
       "errosComuns": [{ "descricao": "A cor verde coincide com a da solução de bicarbonato, que é básica.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "inorg-indicadores-q3", "temaId": "inorg-indicadores", "etapa": "em-1", "dificuldade": 2, "tipo": "associacao",
@@ -116,7 +116,7 @@
       "resolucaoPassoAPasso": ["Vinagre (ácido acético) e limão (ácido cítrico) são ácidos.", "Água sanitária e leite de magnésia são básicos.", "Água pura é neutra (pH 7 a 25 °C).", "Segurança: nunca misture água sanitária com vinagre, amoníaco ou outros produtos de limpeza; a mistura pode liberar gases tóxicos."],
       "dica": "Produtos azedos costumam ser ácidos.",
       "errosComuns": [{ "descricao": "Achar que a água sanitária é ácida: ela é básica." }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "inorg-neutralizacao-q1", "temaId": "inorg-neutralizacao", "etapa": "em-1", "dificuldade": 2, "tipo": "balanceamento",
@@ -126,7 +126,7 @@
       "resolucaoPassoAPasso": ["O \\ce{H2SO4} tem 2 H ionizáveis: precisa de 2 \\ce{OH-}, ou seja, 2 NaOH.", "Os 2 \\ce{H+} e os 2 \\ce{OH-} formam 2 \\ce{H2O}.", "Sobram 2 \\ce{Na+} e 1 \\ce{SO4^{2-}}: 1 \\ce{Na2SO4}.", "Equação: \\ce{H2SO4 + 2NaOH -> Na2SO4 + 2H2O}."],
       "dica": "Cada \\ce{H+} do ácido reage com um \\ce{OH-} da base.",
       "errosComuns": [{ "descricao": "Deixou todos os coeficientes iguais a 1: sódio e hidrogênio não se conservam.", "resposta": [1, 1, 1, 1] }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "inorg-neutralizacao-q2", "temaId": "inorg-neutralizacao", "etapa": "em-1", "dificuldade": 3, "tipo": "balanceamento",
@@ -136,7 +136,7 @@
       "resolucaoPassoAPasso": ["O \\ce{Ca3(PO4)2} tem 3 Ca e 2 P: comece com 2 \\ce{H3PO4} e 3 \\ce{Ca(OH)2}.", "Hidrogênios ionizáveis: 2 × 3 = 6 \\ce{H+}; hidroxilas: 3 × 2 = 6 \\ce{OH-}.", "Eles formam 6 \\ce{H2O}.", "Equação: \\ce{2H3PO4 + 3Ca(OH)2 -> Ca3(PO4)2 + 6H2O}."],
       "dica": "Comece pelo sal: quantos Ca e quantos P ele tem?",
       "errosComuns": [{ "descricao": "Ajustou cálcio e fósforo, mas não a água: faltam hidrogênios e oxigênios nos produtos.", "resposta": [2, 3, 1, 3] }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "inorg-neutralizacao-q3", "temaId": "inorg-neutralizacao", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -146,7 +146,7 @@
       "resolucaoPassoAPasso": ["O bicarbonato é uma base fraca: neutraliza o ácido de forma controlada, liberando \\ce{CO2}.", "Uma base forte concentrada reage com violência e também é corrosiva.", "Água sanitária em contato com ácidos pode liberar gás tóxico.", "Sempre avise o professor ou o responsável pelo laboratório."],
       "dica": "Prefira uma base fraca, de reação controlada.",
       "errosComuns": [{ "descricao": "Base forte concentrada reage de forma violenta e também é corrosiva.", "resposta": "b" }, { "descricao": "Água sanitária com ácido pode liberar gás tóxico.", "resposta": "c" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "inorg-sais-q1", "temaId": "inorg-sais", "etapa": "em-1", "dificuldade": 2, "tipo": "nomenclatura", "direcao": "formula-para-nome",
@@ -155,7 +155,7 @@
       "resolucaoPassoAPasso": ["O ânion \\ce{SO4^{2-}} vem do ácido sulfúrico (-ico), e o sufixo -ico vira -ato.", "Nome: sulfato de sódio."],
       "dica": "Ácido -ídrico → sal -eto; -ico → -ato; -oso → -ito.",
       "errosComuns": [{ "descricao": "Sulfito é o \\ce{SO3^{2-}}, do ácido sulfuroso.", "resposta": "sulfito de sódio" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "inorg-sais-q2", "temaId": "inorg-sais", "etapa": "em-1", "dificuldade": 2, "tipo": "nomenclatura", "direcao": "nome-para-formula",
@@ -164,7 +164,7 @@
       "resolucaoPassoAPasso": ["Nitrato: \\ce{NO3-}. Potássio: \\ce{K+}.", "As cargas se anulam com um de cada: \\ce{KNO3}."],
       "dica": "Nitrato vem do ácido nítrico.",
       "errosComuns": [{ "descricao": "\\ce{KNO2} é o nitrito de potássio.", "resposta": "KNO2" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "inorg-sais-q3", "temaId": "inorg-sais", "etapa": "em-1", "dificuldade": 3, "tipo": "nomenclatura", "direcao": "nome-para-formula",
@@ -173,7 +173,7 @@
       "resolucaoPassoAPasso": ["Carbonato: \\ce{CO3^{2-}}. Cálcio: \\ce{Ca^{2+}}.", "Cargas +2 e −2 se anulam com um de cada: \\ce{CaCO3}."],
       "dica": "Compare as cargas do cátion e do ânion.",
       "errosComuns": [{ "descricao": "Com dois carbonatos, a carga total ficaria −2.", "resposta": "Ca(CO3)2" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "inorg-oxidos-q1", "temaId": "inorg-oxidos", "etapa": "em-1", "dificuldade": 1, "tipo": "nomenclatura", "direcao": "formula-para-nome",
@@ -182,7 +182,7 @@
       "resolucaoPassoAPasso": ["Óxidos moleculares usam prefixos para o número de átomos: mono, di, tri...", "\\ce{CO2}: dióxido de carbono, também chamado de gás carbônico."],
       "dica": "Quantos oxigênios há na fórmula?",
       "errosComuns": [{ "descricao": "Monóxido de carbono é o CO, gás tóxico formado na combustão incompleta.", "resposta": "monóxido de carbono" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "inorg-oxidos-q2", "temaId": "inorg-oxidos", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -192,7 +192,7 @@
       "resolucaoPassoAPasso": ["Óxidos de metais alcalinos e alcalinoterrosos reagem com água formando bases.", "\\ce{CaO + H2O -> Ca(OH)2}: forma uma base, então é um óxido básico."],
       "dica": "O que se forma quando ele reage com água?",
       "errosComuns": [{ "descricao": "Óxidos ácidos formam ácidos com a água, como o \\ce{CO2}.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "inorg-oxidos-q3", "temaId": "inorg-oxidos", "etapa": "em-1", "dificuldade": 3, "tipo": "associacao",
@@ -203,7 +203,7 @@
       "resolucaoPassoAPasso": ["\\ce{SO2}: óxido de ametal que forma ácido com água (ácido).", "\\ce{Na2O}: óxido de metal alcalino que forma base (básico).", "CO: não reage com água, ácidos nem bases (neutro).", "\\ce{Al2O3}: reage com ácidos e com bases (anfótero)."],
       "dica": "Óxidos neutros não reagem com água, ácidos nem bases.",
       "errosComuns": [{ "descricao": "Achar que todo óxido de ametal é ácido: o CO é neutro." }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "inorg-bronsted-lowry-q1", "temaId": "inorg-bronsted-lowry", "etapa": "em-2", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -213,7 +213,7 @@
       "resolucaoPassoAPasso": ["A água perde um \\ce{H+} e vira \\ce{OH-}.", "Quem doa próton é ácido de Brønsted-Lowry.", "A amônia recebe o próton e vira \\ce{NH4+}: é a base."],
       "dica": "Veja o que acontece com a água: ela ganha ou perde H?",
       "errosComuns": [{ "descricao": "Quem recebe o próton é a amônia; a água o doa.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "inorg-bronsted-lowry-q2", "temaId": "inorg-bronsted-lowry", "etapa": "em-2", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -223,7 +223,7 @@
       "resolucaoPassoAPasso": ["A base conjugada é o que sobra quando o ácido doa um próton.", "\\ce{HSO4- -> H+ + SO4^{2-}}: a base conjugada é \\ce{SO4^{2-}}."],
       "dica": "Retire um \\ce{H+} e ajuste a carga.",
       "errosComuns": [{ "descricao": "\\ce{H2SO4} é o ácido conjugado (com um próton a mais).", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "inorg-bronsted-lowry-q3", "temaId": "inorg-bronsted-lowry", "etapa": "em-2", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -233,7 +233,7 @@
       "resolucaoPassoAPasso": ["\\ce{HCO3-} pode doar um \\ce{H+} (virando \\ce{CO3^{2-}}) ou receber um (virando \\ce{H2CO3}).", "\\ce{CO3^{2-}} só recebe próton; \\ce{Cl-} é base muito fraca; \\ce{Na+} não troca próton."],
       "dica": "Precisa ter um H para doar e capacidade de receber outro.",
       "errosComuns": [{ "descricao": "O \\ce{CO3^{2-}} não tem hidrogênio para doar.", "resposta": "d" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "inorg-lewis-q1", "temaId": "inorg-lewis", "etapa": "em-2", "dificuldade": 4, "tipo": "multipla-escolha",
@@ -243,7 +243,7 @@
       "resolucaoPassoAPasso": ["O boro tem octeto incompleto e um orbital vazio.", "A amônia doa o par não ligante do nitrogênio ao boro.", "Quem recebe par de elétrons é ácido de Lewis: o \\ce{BF3}."],
       "dica": "Quem tem orbital vazio para receber elétrons?",
       "errosComuns": [{ "descricao": "Quem doa o par é a amônia, a base de Lewis.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "inorg-lewis-q2", "temaId": "inorg-lewis", "etapa": "em-2", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -253,7 +253,7 @@
       "resolucaoPassoAPasso": ["Na teoria de Lewis, base é quem doa um par de elétrons.", "O nitrogênio da amônia tem um par não ligante disponível."],
       "dica": "Base de Lewis = doadora de par de elétrons.",
       "errosComuns": [{ "descricao": "Ter hidrogênios não faz de uma espécie uma base; é o par não ligante que importa.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "inorg-lewis-q3", "temaId": "inorg-lewis", "etapa": "olimpiadas-quimica", "dificuldade": 4, "tipo": "multipla-escolha",
@@ -263,7 +263,7 @@
       "resolucaoPassoAPasso": ["Cada amônia doa um par de elétrons ao cobre.", "O \\ce{Cu^{2+}} recebe quatro pares: é ácido de Lewis.", "Não há transferência de prótons nem de elétrons isolados."],
       "dica": "Quem recebe os pares de elétrons das amônias?",
       "errosComuns": [{ "descricao": "Quem doa os pares são as moléculas de amônia (bases de Lewis).", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     }
   ]
 }

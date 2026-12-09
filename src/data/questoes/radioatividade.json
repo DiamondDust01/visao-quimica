@@ -10,7 +10,7 @@
       "resolucaoPassoAPasso": ["Alfa: partícula grande, barrada por uma folha de papel.", "Beta: elétron rápido, barrado por uma placa fina de metal.", "Gama: onda eletromagnética, exige chumbo ou concreto espesso."],
       "dica": "Quanto maior e mais carregada a partícula, mais fácil de barrar.",
       "errosComuns": [{ "descricao": "Achar que a alfa, por ser a mais “pesada”, é a mais penetrante: é o contrário." }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "rad-emissoes-q2", "temaId": "rad-emissoes", "etapa": "em-2", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -20,7 +20,7 @@
       "resolucaoPassoAPasso": ["A partícula alfa tem 2 prótons e 2 nêutrons (como um núcleo de hélio).", "O núcleo perde 2 prótons (Z diminui 2) e 4 partículas no total (A diminui 4)."],
       "dica": "A partícula alfa é um núcleo de hélio-4.",
       "errosComuns": [{ "descricao": "Aumentar Z em 1 sem mudar A é o efeito da emissão beta.", "resposta": "b" }, { "descricao": "Trocou os valores: Z diminui 2 e A diminui 4.", "resposta": "d" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "rad-emissoes-q3", "temaId": "rad-emissoes", "etapa": "em-2", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -30,7 +30,7 @@
       "resolucaoPassoAPasso": ["Gama é radiação eletromagnética de altíssima energia.", "Não tem carga nem massa, por isso não muda Z nem A do núcleo, e atravessa muita matéria."],
       "dica": "É parente da luz, só que com muito mais energia.",
       "errosComuns": [{ "descricao": "Elétrons rápidos são a radiação beta.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "rad-equacoes-nucleares-q1", "temaId": "rad-equacoes-nucleares", "etapa": "em-2", "dificuldade": 3, "tipo": "tabela-periodica",
@@ -39,7 +39,7 @@
       "resolucaoPassoAPasso": ["Emissão alfa: Z diminui 2 e A diminui 4.", "*Z* = 92 − 2 = 90, *A* = 238 − 4 = 234.", "O elemento de *Z* = 90 é o tório (Th)."],
       "dica": "Calcule o novo número atômico.",
       "errosComuns": [{ "descricao": "O protactínio (*Z* = 91) resultaria de uma emissão beta do tório, não de uma alfa do urânio.", "resposta": "Pa" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "rad-equacoes-nucleares-q2", "temaId": "rad-equacoes-nucleares", "etapa": "em-2", "dificuldade": 3, "tipo": "tabela-periodica",
@@ -48,7 +48,7 @@
       "resolucaoPassoAPasso": ["Na emissão beta, um nêutron vira próton e sai um elétron.", "*Z* aumenta 1 e *A* não muda: *Z* = 7, *A* = 14.", "*Z* = 7 é o nitrogênio."],
       "dica": "Na emissão beta, *Z* aumenta 1.",
       "errosComuns": [{ "descricao": "Diminuiu o número atômico; na emissão beta ele aumenta.", "resposta": "B" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "rad-equacoes-nucleares-q3", "temaId": "rad-equacoes-nucleares", "etapa": "em-2", "dificuldade": 3, "tipo": "numerica",
@@ -58,7 +58,7 @@
       "resolucaoPassoAPasso": ["Cada alfa reduz o número de massa em 4; beta e gama não o alteram.", "Variação: 232 − 208 = 24.", "Partículas alfa: 24 ÷ 4 = 6."],
       "dica": "Divida a variação do número de massa por 4.",
       "errosComuns": [{ "descricao": "Dividiu por 2, como se cada alfa reduzisse A em 2.", "resposta": { "valor": 12 } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "rad-meia-vida-q1", "temaId": "rad-meia-vida", "etapa": "em-2", "dificuldade": 2, "tipo": "numerica",
@@ -68,7 +68,7 @@
       "resolucaoPassoAPasso": ["24 dias = 3 meias-vidas.", "80 → 40 → 20 → 10 g."],
       "dica": "Quantas meias-vidas cabem em 24 dias?",
       "errosComuns": [{ "descricao": "Dividiu 80 por 3 em vez de reduzir à metade três vezes.", "resposta": { "valor": 26.7, "unidade": "g" } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "rad-meia-vida-q2", "temaId": "rad-meia-vida", "etapa": "em-2", "dificuldade": 3, "tipo": "numerica",
@@ -78,7 +78,7 @@
       "resolucaoPassoAPasso": ["100% → 50% → 25%: passaram 2 meias-vidas.", "Idade: 2 × 5730 = 11 460 anos."],
       "dica": "Quantas vezes 100% foi reduzido à metade até 25%?",
       "errosComuns": [{ "descricao": "Contou só uma meia-vida.", "resposta": { "valor": 5730, "unidade": "ano" } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "rad-meia-vida-q3", "temaId": "rad-meia-vida", "etapa": "em-2", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -88,7 +88,7 @@
       "resolucaoPassoAPasso": ["A meia-vida é característica de cada isótopo.", "Não depende da quantidade, da temperatura nem da pressão: é um processo nuclear."],
       "dica": "É uma propriedade do núcleo.",
       "errosComuns": [{ "descricao": "Em teoria, a amostra nunca acaba: a cada meia-vida, resta metade.", "resposta": "b" }, { "descricao": "Processos nucleares praticamente não dependem da temperatura.", "resposta": "c" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "rad-fissao-fusao-q1", "temaId": "rad-fissao-fusao", "etapa": "em-2", "dificuldade": 2, "tipo": "associacao",
@@ -99,7 +99,7 @@
       "resolucaoPassoAPasso": ["Fissão: divisão de núcleos pesados, como o urânio-235, usada em usinas nucleares.", "Fusão: união de núcleos leves, como os de hidrogênio, que ocorre nas estrelas."],
       "dica": "Fissão = dividir; fusão = juntar.",
       "errosComuns": [{ "descricao": "Inverter os dois processos." }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "rad-fissao-fusao-q2", "temaId": "rad-fissao-fusao", "etapa": "em-2", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -109,7 +109,7 @@
       "resolucaoPassoAPasso": ["Um nêutron atinge um núcleo de urânio-235, que se divide e libera 2 ou 3 nêutrons.", "Esses nêutrons podem provocar novas fissões.", "As barras de controle absorvem parte dos nêutrons para manter o ritmo estável."],
       "dica": "O que a fissão libera, além de energia?",
       "errosComuns": [{ "descricao": "A energia nuclear não vem de combustão química.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "rad-fissao-fusao-q3", "temaId": "rad-fissao-fusao", "etapa": "em-2", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -119,7 +119,7 @@
       "resolucaoPassoAPasso": ["No núcleo do Sol, a temperatura e a pressão são enormes.", "Nessas condições, núcleos de hidrogênio se fundem formando hélio e liberando muita energia."],
       "dica": "Núcleos leves se juntando.",
       "errosComuns": [{ "descricao": "A fissão de urânio é usada em usinas na Terra, não é a fonte do Sol.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "rad-aplicacoes-riscos-q1", "temaId": "rad-aplicacoes-riscos", "etapa": "ef-9", "dificuldade": 1, "tipo": "multipla-escolha",
@@ -129,7 +129,7 @@
       "resolucaoPassoAPasso": ["Na radioterapia, a radiação é dirigida às células doentes para destruí-las.", "Radioisótopos também são usados em exames de imagem (medicina nuclear)."],
       "dica": "Radiação pode destruir células.",
       "errosComuns": [{ "descricao": "Medir a pressão arterial não envolve radiação.", "resposta": "c" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "rad-aplicacoes-riscos-q2", "temaId": "rad-aplicacoes-riscos", "etapa": "em-2", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -139,7 +139,7 @@
       "resolucaoPassoAPasso": ["A irradiação usa radiação gama, que atravessa o alimento.", "Ela danifica o material genético de micro-organismos, mas não altera os núcleos dos átomos do alimento.", "Por isso o alimento não fica radioativo."],
       "dica": "Ser exposto à radiação é diferente de ficar contaminado com material radioativo.",
       "errosComuns": [{ "descricao": "Confundir irradiação (exposição) com contaminação (contato com material radioativo).", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "rad-aplicacoes-riscos-q3", "temaId": "rad-aplicacoes-riscos", "etapa": "em-2", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -149,7 +149,7 @@
       "resolucaoPassoAPasso": ["O pó brilhante de cloreto de césio-137 espalhou contaminação entre pessoas e locais.", "O acidente mostrou a importância da fiscalização e do descarte correto de fontes radioativas.", "Ao encontrar um objeto com o símbolo de radiação, não toque e avise as autoridades."],
       "dica": "Pense em controle, sinalização e descarte.",
       "errosComuns": [{ "descricao": "O césio-137 fora da blindagem foi justamente a causa da contaminação.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     }
   ]
 }

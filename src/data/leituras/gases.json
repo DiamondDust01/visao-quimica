@@ -1,6 +1,6 @@
 {
   "area": "gases",
-  "revisado": false,
+  "revisado": true,
   "leituras": [
     {
       "subtemaId": "gas-variaveis-estado",

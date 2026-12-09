@@ -9,7 +9,7 @@
       "resolucaoPassoAPasso": ["O ácido do vinagre reage com o bicarbonato e forma gás carbônico.", "A liberação de um gás que não estava lá antes é sinal de transformação química."],
       "dica": "De onde vêm as bolhas?",
       "errosComuns": [{ "descricao": "Dissolver não produz gás; as bolhas são um produto novo.", "resposta": "c" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "reac-evidencias-q2", "temaId": "reac-evidencias", "etapa": "ef-9", "dificuldade": 1, "tipo": "associacao",
@@ -20,7 +20,7 @@
       "resolucaoPassoAPasso": ["Mudança de cor por formação de novas substâncias e formação de precipitado indicam reação.", "Ferver e dissolver não formam substâncias novas: são transformações físicas."],
       "dica": "Pergunte se surgiu uma substância nova.",
       "errosComuns": [{ "descricao": "Achar que o sal “sumiu” por reação: ele só está dissolvido e reaparece se a água evaporar." }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "reac-evidencias-q3", "temaId": "reac-evidencias", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -30,7 +30,7 @@
       "resolucaoPassoAPasso": ["A parafina derretida e solidificada passa por transformações físicas.", "Na chama, a parafina reage com o oxigênio: há combustão, com formação de \\ce{CO2} e \\ce{H2O} e liberação de energia."],
       "dica": "Na vela acontecem transformações físicas e químicas ao mesmo tempo.",
       "errosComuns": [{ "descricao": "O derretimento da parafina é físico; a reação acontece na chama.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "reac-leis-ponderais-q1", "temaId": "reac-leis-ponderais", "etapa": "ef-9", "dificuldade": 1, "tipo": "numerica",
@@ -40,7 +40,7 @@
       "resolucaoPassoAPasso": ["Lei de Lavoisier: em sistema fechado, a massa dos produtos é igual à dos reagentes.", "12 g + 32 g = 44 g de gás carbônico."],
       "dica": "Num sistema fechado, nada se perde.",
       "errosComuns": [{ "descricao": "Subtraiu as massas em vez de somar.", "resposta": { "valor": 20, "unidade": "g" } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "reac-leis-ponderais-q2", "temaId": "reac-leis-ponderais", "etapa": "em-1", "dificuldade": 2, "tipo": "numerica",
@@ -50,7 +50,7 @@
       "resolucaoPassoAPasso": ["Lei de Proust: a proporção entre as massas é sempre a mesma (2 : 16, ou 1 : 8).", "10 g de hidrogênio é 5 vezes 2 g; o oxigênio também é multiplicado por 5: 16 × 5 = 80 g."],
       "dica": "Monte a proporção: 2 g está para 16 g assim como 10 g está para x.",
       "errosComuns": [{ "descricao": "Somou as massas em vez de manter a proporção.", "resposta": { "valor": 26, "unidade": "g" } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "reac-leis-ponderais-q3", "temaId": "reac-leis-ponderais", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -60,7 +60,7 @@
       "resolucaoPassoAPasso": ["O ferro reage com o oxigênio do ar e forma óxido de ferro.", "A massa do oxigênio incorporado não estava sendo pesada no começo.", "Contando ferro e oxigênio, a massa total se conserva."],
       "dica": "O sistema está aberto: algo entrou nele?",
       "errosComuns": [{ "descricao": "A lei vale; o que mudou foi a entrada de oxigênio do ar no sistema aberto.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "reac-balanceamento-q1", "temaId": "reac-balanceamento", "etapa": "ef-9", "dificuldade": 2, "tipo": "balanceamento",
@@ -70,7 +70,7 @@
       "resolucaoPassoAPasso": ["Nitrogênio: 2 à esquerda, então 2 \\ce{NH3} à direita.", "Hidrogênio: 2 × 3 = 6 à direita, então 3 \\ce{H2} à esquerda.", "Equação: \\ce{N2 + 3H2 -> 2NH3}."],
       "dica": "Comece pelo nitrogênio.",
       "errosComuns": [{ "descricao": "Ajustou só o nitrogênio; o hidrogênio ficou com 2 à esquerda e 6 à direita.", "resposta": [1, 1, 2] }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "reac-balanceamento-q2", "temaId": "reac-balanceamento", "etapa": "em-1", "dificuldade": 2, "tipo": "balanceamento",
@@ -80,7 +80,7 @@
       "resolucaoPassoAPasso": ["Carbono: 1 de cada lado.", "Hidrogênio: 4 à esquerda, então 2 \\ce{H2O}.", "Oxigênio à direita: 2 (do \\ce{CO2}) + 2 (das águas) = 4, então 2 \\ce{O2}.", "Equação: \\ce{CH4 + 2O2 -> CO2 + 2H2O}."],
       "dica": "Deixe o oxigênio por último: ele aparece em dois produtos.",
       "errosComuns": [{ "descricao": "Ajustou a água, mas não o oxigênio: há 4 átomos de O nos produtos.", "resposta": [1, 1, 1, 2] }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "reac-balanceamento-q3", "temaId": "reac-balanceamento", "etapa": "em-1", "dificuldade": 3, "tipo": "balanceamento",
@@ -90,7 +90,7 @@
       "resolucaoPassoAPasso": ["Carbono: 3, então 3 \\ce{CO2}.", "Hidrogênio: 8, então 4 \\ce{H2O}.", "Oxigênio à direita: 3 × 2 + 4 × 1 = 10 átomos, então 5 \\ce{O2}.", "Equação: \\ce{C3H8 + 5O2 -> 3CO2 + 4H2O}."],
       "dica": "Ordem prática: C, depois H, depois O.",
       "errosComuns": [{ "descricao": "Usou o número de átomos de oxigênio (10) como coeficiente do \\ce{O2}; cada molécula tem 2 átomos.", "resposta": [1, 10, 3, 4] }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "reac-tipos-q1", "temaId": "reac-tipos", "etapa": "em-1", "dificuldade": 2, "tipo": "associacao",
@@ -101,7 +101,7 @@
       "resolucaoPassoAPasso": ["Síntese: duas ou mais substâncias formam uma só.", "Decomposição: uma substância origina duas ou mais.", "Simples troca: uma substância simples desloca um elemento de uma composta (o zinco desloca o hidrogênio).", "Dupla troca: dois compostos trocam seus íons."],
       "dica": "Conte quantas substâncias há de cada lado e se há substância simples.",
       "errosComuns": [{ "descricao": "Confundir simples troca com dupla troca: na simples troca participa uma substância simples." }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "reac-tipos-q2", "temaId": "reac-tipos", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -111,7 +111,7 @@
       "resolucaoPassoAPasso": ["Numa simples troca, o metal livre só desloca outro metal se for mais reativo que ele.", "O ferro é mais reativo que o cobre: perde elétrons e passa para a solução, e o cobre se deposita."],
       "dica": "Na fila de reatividade, quem desloca quem?",
       "errosComuns": [{ "descricao": "Se o cobre fosse mais reativo, a reação não aconteceria nesse sentido.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "reac-tipos-q3", "temaId": "reac-tipos", "etapa": "em-1", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -121,7 +121,7 @@
       "resolucaoPassoAPasso": ["Uma dupla troca ocorre quando forma um produto que sai da solução: precipitado, gás ou eletrólito fraco.", "O \\ce{AgCl} é muito pouco solúvel e precipita como sólido branco."],
       "dica": "O que aparece no fundo do tubo?",
       "errosComuns": [{ "descricao": "Nesta reação não se forma gás; forma-se um sólido.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "reac-mol-avogadro-q1", "temaId": "reac-mol-avogadro", "etapa": "em-1", "dificuldade": 2, "tipo": "numerica",
@@ -131,7 +131,7 @@
       "resolucaoPassoAPasso": ["1 mol tem 6,0 × 10²³ entidades.", "2,0 mol × 6,0 × 10²³ = 1,2 × 10²⁴ moléculas."],
       "dica": "Multiplique a quantidade em mol pela constante de Avogadro.",
       "errosComuns": [{ "descricao": "Dividiu pela constante de Avogadro em vez de multiplicar.", "resposta": { "valor": 3.3e-24 } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "reac-mol-avogadro-q2", "temaId": "reac-mol-avogadro", "etapa": "em-1", "dificuldade": 2, "tipo": "numerica",
@@ -141,7 +141,7 @@
       "resolucaoPassoAPasso": ["*n* = número de átomos ÷ constante de Avogadro.", "*n* = 3,0 × 10²⁴ ÷ 6,0 × 10²³ = 5,0 mol."],
       "dica": "Quantos “pacotes” de 6,0 × 10²³ cabem nesse número?",
       "errosComuns": [{ "descricao": "Multiplicou em vez de dividir.", "resposta": { "valor": 1.8e48, "unidade": "mol" } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "reac-mol-avogadro-q3", "temaId": "reac-mol-avogadro", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -151,7 +151,7 @@
       "resolucaoPassoAPasso": ["1 mol de \\ce{CO2} são 6,0 × 10²³ moléculas.", "Cada molécula tem 2 átomos de O: 2 × 6,0 × 10²³ = 1,2 × 10²⁴ átomos de oxigênio.", "No total, são 3 mol de átomos (1,8 × 10²⁴ átomos)."],
       "dica": "Separe moléculas de átomos.",
       "errosComuns": [{ "descricao": "6,0 × 10²³ é o número de moléculas; os átomos são três vezes mais.", "resposta": "b" }, { "descricao": "44 é a massa molar em g/mol, não um número de moléculas.", "resposta": "d" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "reac-massa-molar-q1", "temaId": "reac-massa-molar", "etapa": "em-1", "dificuldade": 2, "tipo": "numerica",
@@ -161,7 +161,7 @@
       "resolucaoPassoAPasso": ["Multiplique a massa de cada elemento pelo seu índice: H: 2 × 1 = 2; S: 1 × 32 = 32; O: 4 × 16 = 64.", "Some: 2 + 32 + 64 = 98 g/mol."],
       "dica": "Cada índice multiplica a massa do elemento.",
       "errosComuns": [{ "descricao": "Somou as massas sem multiplicar pelos índices.", "resposta": { "valor": 49, "unidade": "g/mol" } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "reac-massa-molar-q2", "temaId": "reac-massa-molar", "etapa": "em-1", "dificuldade": 2, "tipo": "numerica",
@@ -171,7 +171,7 @@
       "resolucaoPassoAPasso": ["O índice 2 fora do parêntese multiplica tudo o que está dentro: 2 O e 2 H.", "40 + 2 × (16 + 1) = 40 + 34 = 74 g/mol."],
       "dica": "O índice fora do parêntese vale para todo o grupo.",
       "errosComuns": [{ "descricao": "Ignorou o índice 2 fora do parêntese.", "resposta": { "valor": 57, "unidade": "g/mol" } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "reac-massa-molar-q3", "temaId": "reac-massa-molar", "etapa": "em-1", "dificuldade": 3, "tipo": "numerica",
@@ -181,7 +181,7 @@
       "resolucaoPassoAPasso": ["Massa molar: 6 × 12 + 12 × 1 + 6 × 16 = 72 + 12 + 96 = 180 g/mol.", "*n* = *m* ÷ *M* = 90 g ÷ 180 g/mol = 0,5 mol."],
       "dica": "Primeiro calcule a massa molar.",
       "errosComuns": [{ "descricao": "Dividiu a massa molar pela massa (conta invertida).", "resposta": { "valor": 2, "unidade": "mol" } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "reac-formulas-q1", "temaId": "reac-formulas", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -191,7 +191,7 @@
       "resolucaoPassoAPasso": ["A fórmula mínima mostra a menor proporção inteira entre os átomos.", "Divida os índices 6, 12 e 6 pelo maior divisor comum, 6: 1, 2 e 1.", "Fórmula mínima: \\ce{CH2O}."],
       "dica": "Divida todos os índices pelo maior divisor comum.",
       "errosComuns": [{ "descricao": "Essa é a fórmula molecular; a mínima é a menor proporção.", "resposta": "b" }, { "descricao": "Dividiu por 3, mas a proporção ainda pode ser simplificada.", "resposta": "c" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "reac-formulas-q2", "temaId": "reac-formulas", "etapa": "em-1", "dificuldade": 3, "tipo": "numerica",
@@ -201,7 +201,7 @@
       "resolucaoPassoAPasso": ["Massa molar: 12 + 2 × 16 = 44 g/mol.", "Carbono: 12 ÷ 44 × 100 ≈ 27,3%."],
       "dica": "Porcentagem = massa do elemento ÷ massa molar × 100.",
       "errosComuns": [{ "descricao": "Contou átomos (1 de 3) em vez de massas.", "resposta": { "valor": 33.3, "unidade": "%" } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "reac-formulas-q3", "temaId": "reac-formulas", "etapa": "em-1", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -211,7 +211,7 @@
       "resolucaoPassoAPasso": ["Em 100 g: C = 40,0 ÷ 12 ≈ 3,33 mol; H = 6,7 ÷ 1 = 6,7 mol; O = 53,3 ÷ 16 ≈ 3,33 mol.", "Dividindo pelo menor (3,33): 1 : 2 : 1. Fórmula mínima \\ce{CH2O} (30 g/mol).", "60 ÷ 30 = 2: fórmula molecular \\ce{C2H4O2}."],
       "dica": "Ache a fórmula mínima e compare a massa dela com 60 g/mol.",
       "errosComuns": [{ "descricao": "\\ce{CH2O} é a fórmula mínima; a massa molar dada é o dobro dela.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "reac-calculo-estequiometrico-q1", "temaId": "reac-calculo-estequiometrico", "etapa": "em-1", "dificuldade": 2, "tipo": "numerica",
@@ -221,7 +221,7 @@
       "resolucaoPassoAPasso": ["Proporção: 1 mol de \\ce{O2} forma 2 mol de \\ce{H2O}.", "3 mol de \\ce{O2} formam 3 × 2 = 6 mol de água."],
       "dica": "Use os coeficientes da equação balanceada.",
       "errosComuns": [{ "descricao": "Usou proporção 1 : 1 entre \\ce{O2} e água.", "resposta": { "valor": 3, "unidade": "mol" } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "reac-calculo-estequiometrico-q2", "temaId": "reac-calculo-estequiometrico", "etapa": "em-1", "dificuldade": 3, "tipo": "numerica",
@@ -231,7 +231,7 @@
       "resolucaoPassoAPasso": ["\\ce{N2}: 28 g/mol; 56 g ÷ 28 g/mol = 2 mol.", "Proporção 1 : 2: formam-se 4 mol de \\ce{NH3}.", "\\ce{NH3}: 17 g/mol; 4 mol × 17 g/mol = 68 g."],
       "dica": "Massa → mol → proporção → mol → massa.",
       "errosComuns": [{ "descricao": "Esqueceu o coeficiente 2 da amônia.", "resposta": { "valor": 34, "unidade": "g" } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "reac-calculo-estequiometrico-q3", "temaId": "reac-calculo-estequiometrico", "etapa": "em-1", "dificuldade": 3, "tipo": "numerica",
@@ -241,7 +241,7 @@
       "resolucaoPassoAPasso": ["\\ce{CaCO3}: 100 g/mol; 200 g = 2 mol.", "Proporção 1 : 1: formam-se 2 mol de \\ce{CaO}.", "\\ce{CaO}: 56 g/mol; 2 × 56 = 112 g."],
       "dica": "A proporção entre \\ce{CaCO3} e \\ce{CaO} é 1 : 1.",
       "errosComuns": [{ "descricao": "Calculou a massa de \\ce{CO2}, não a de \\ce{CaO}.", "resposta": { "valor": 88, "unidade": "g" } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "reac-reagente-limitante-q1", "temaId": "reac-reagente-limitante", "etapa": "em-1", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -251,7 +251,7 @@
       "resolucaoPassoAPasso": ["4 mol de \\ce{H2} precisam de 4 ÷ 2 = 2 mol de \\ce{O2}.", "Há 3 mol de \\ce{O2}: sobra 1 mol.", "O \\ce{H2} acaba primeiro: é o limitante."],
       "dica": "Calcule quanto de \\ce{O2} os 4 mol de \\ce{H2} consomem.",
       "errosComuns": [{ "descricao": "Há mais \\ce{O2} (3 mol) do que o necessário (2 mol): ele está em excesso.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "reac-reagente-limitante-q2", "temaId": "reac-reagente-limitante", "etapa": "em-1", "dificuldade": 3, "tipo": "numerica",
@@ -261,7 +261,7 @@
       "resolucaoPassoAPasso": ["O \\ce{H2} é o limitante e consome 4 ÷ 2 = 2 mol de \\ce{O2}.", "Sobram 3 − 2 = 1 mol de \\ce{O2}."],
       "dica": "Excesso = quantidade inicial − quantidade consumida.",
       "errosComuns": [{ "descricao": "Supôs que todo o oxigênio reagiu.", "resposta": { "valor": 0, "unidade": "mol" } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "reac-reagente-limitante-q3", "temaId": "reac-reagente-limitante", "etapa": "em-1", "dificuldade": 3, "tipo": "numerica",
@@ -271,7 +271,7 @@
       "resolucaoPassoAPasso": ["Zinco: 13 ÷ 65 = 0,20 mol, que precisaria de 0,40 mol de HCl.", "Só há 0,30 mol de HCl: ele é o limitante.", "Proporção HCl : \\ce{H2} = 2 : 1, então 0,30 ÷ 2 = 0,15 mol de \\ce{H2}."],
       "dica": "Descubra o limitante antes de calcular o produto.",
       "errosComuns": [{ "descricao": "Usou o zinco como limitante, mas falta HCl para reagir com todo ele.", "resposta": { "valor": 0.2, "unidade": "mol" } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "reac-rendimento-pureza-q1", "temaId": "reac-rendimento-pureza", "etapa": "em-1", "dificuldade": 2, "tipo": "numerica",
@@ -281,7 +281,7 @@
       "resolucaoPassoAPasso": ["Rendimento = quantidade obtida ÷ quantidade teórica × 100.", "40 ÷ 50 × 100 = 80%."],
       "dica": "Compare o obtido com o esperado.",
       "errosComuns": [{ "descricao": "Inverteu a divisão: rendimento não passa de 100%.", "resposta": { "valor": 125, "unidade": "%" } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "reac-rendimento-pureza-q2", "temaId": "reac-rendimento-pureza", "etapa": "em-1", "dificuldade": 2, "tipo": "numerica",
@@ -291,7 +291,7 @@
       "resolucaoPassoAPasso": ["Massa pura = massa da amostra × pureza.", "500 g × 0,80 = 400 g de \\ce{CaCO3}."],
       "dica": "80% de 500.",
       "errosComuns": [{ "descricao": "Calculou a massa das impurezas (20%).", "resposta": { "valor": 100, "unidade": "g" } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "reac-rendimento-pureza-q3", "temaId": "reac-rendimento-pureza", "etapa": "em-1", "dificuldade": 3, "tipo": "numerica",
@@ -301,7 +301,7 @@
       "resolucaoPassoAPasso": ["100 g de \\ce{CaCO3} = 1 mol, que daria 1 mol de \\ce{CaO} = 56 g (teórico).", "Com 90% de rendimento: 56 × 0,90 = 50,4 g."],
       "dica": "Calcule o teórico e aplique o rendimento.",
       "errosComuns": [{ "descricao": "Esqueceu de aplicar o rendimento de 90%.", "resposta": { "valor": 56, "unidade": "g" } }],
-      "revisado": false
+      "revisado": true
     }
   ]
 }

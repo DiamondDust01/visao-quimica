@@ -1,6 +1,6 @@
 {
   "area": "radioatividade",
-  "revisado": false,
+  "revisado": true,
   "leituras": [
     {
       "subtemaId": "rad-emissoes",

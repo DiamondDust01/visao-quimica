@@ -5,7 +5,7 @@ seleção livre de temas. Roda na web, no Android (Capacitor) e no Windows (Elec
 partir do mesmo build, e funciona offline.
 
 > Estado atual (2026-11-25; versão 0.7.0): Início (o que fazer agora), Trilha (plano por etapa), Prática (477 questões originais, revisadas
-> por IA e ainda sem revisão de professor), Laboratório do Mentor (regras fixas, sem IA
+> pelo Prof. Marcio Harrison dos Santos Ferreira (IFPI, Campus Paulistana)), Laboratório do Mentor (regras fixas, sem IA
 > generativa), Ferramentas (tabela periódica e massa molar com dados da IUPAC, estruturas a partir
 > de SMILES), backup local do progresso, créditos do projeto e controle de tamanho da fonte. A
 > versão usa 90% como padrão em telas móveis e 100% em telas maiores; a preferência pode ser
@@ -24,9 +24,9 @@ partir do mesmo build, e funciona offline.
   mantém os pacotes anteriores.
 - Como as branches se organizam: [BRANCHES.md](BRANCHES.md).
 
-Nenhum pacote tem assinatura digital; o APK usa a chave de depuração. As questões ainda não
-passaram por revisão de um professor de Química (`"revisado": false`); a revisão feita por IA está
-em [REVISAO_QUESTOES.md](REVISAO_QUESTOES.md).
+Nenhum pacote tem assinatura digital; o APK usa a chave de depuração. As questões, o material de leitura e o
+glossário foram revisados pelo Prof. Marcio Harrison dos Santos Ferreira (IFPI, Campus Paulistana); o registro está em
+`src/data/revisao.json` e o histórico das revisões em [REVISAO_QUESTOES.md](REVISAO_QUESTOES.md).
 
 ## Requisitos
 
@@ -131,8 +131,8 @@ cujos pré-requisitos já estão ao alcance. Acerto de 80% ou mais conta como co
 ## Banco de questões
 
 Um arquivo por área em `src/data/questoes/<area>.json`, registrado em
-`src/data/questoes/index.js`. Todas as questões são originais e começam com
-`"revisado": false` até a revisão de um professor de Química. Campos comuns: `id`, `temaId`
+`src/data/questoes/index.js`. Todas as questões são originais; `"revisado": true` indica revisão de
+professor (revisor em `src/data/revisao.json`). Campos comuns: `id`, `temaId`
 (um subtema), `etapa`, `dificuldade`, `tipo`, `enunciado`, `gabarito`, `resolucaoPassoAPasso`,
 `dica`, `errosComuns` e `revisado`.
 

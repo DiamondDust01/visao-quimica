@@ -10,7 +10,7 @@
       "resolucaoPassoAPasso": ["A queima libera calor: exotérmica.", "Derreter gelo exige calor: endotérmico.", "A fotossíntese absorve energia da luz: endotérmica.", "Condensar o vapor libera o calor que foi usado para vaporizar: exotérmico."],
       "dica": "Pergunte se o processo precisa receber energia ou se a libera.",
       "errosComuns": [{ "descricao": "Achar que condensação absorve calor: ela libera a energia da vaporização." }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "termo-processos-q2", "temaId": "termo-processos", "etapa": "ef-9", "dificuldade": 1, "tipo": "multipla-escolha",
@@ -20,7 +20,7 @@
       "resolucaoPassoAPasso": ["A bolsa esfria porque a dissolução retira calor do ambiente e da pele.", "Processos que absorvem calor são endotérmicos."],
       "dica": "Se esfria, o processo está tirando ou dando calor?",
       "errosComuns": [{ "descricao": "Um processo exotérmico aqueceria a bolsa.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "termo-processos-q3", "temaId": "termo-processos", "etapa": "em-2", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -30,7 +30,7 @@
       "resolucaoPassoAPasso": ["Para evaporar, a água do suor precisa de energia.", "Essa energia é retirada da pele, que esfria."],
       "dica": "Vaporizar exige energia: de onde ela vem?",
       "errosComuns": [{ "descricao": "Evaporar exige energia: é endotérmico.", "resposta": "c" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "termo-entalpia-diagramas-q1", "temaId": "termo-entalpia-diagramas", "etapa": "em-2", "dificuldade": 1, "tipo": "multipla-escolha",
@@ -40,7 +40,7 @@
       "resolucaoPassoAPasso": ["Δ*H* = *H*(produtos) − *H*(reagentes).", "Na reação exotérmica, os produtos têm menos entalpia que os reagentes, porque energia foi liberada.", "Logo, Δ*H* < 0."],
       "dica": "Δ*H* = final − inicial.",
       "errosComuns": [{ "descricao": "Δ*H* positivo indica reação endotérmica.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "termo-entalpia-diagramas-q2", "temaId": "termo-entalpia-diagramas", "etapa": "em-2", "dificuldade": 2, "tipo": "numerica",
@@ -50,7 +50,7 @@
       "resolucaoPassoAPasso": ["Δ*H* = *H*(produtos) − *H*(reagentes).", "Δ*H* = 100 − 250 = −150 kJ (reação exotérmica)."],
       "dica": "Produtos menos reagentes.",
       "errosComuns": [{ "descricao": "Subtraiu na ordem inversa (reagentes − produtos).", "resposta": { "valor": 150, "unidade": "kJ" } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "termo-entalpia-diagramas-q3", "temaId": "termo-entalpia-diagramas", "etapa": "em-2", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -60,7 +60,7 @@
       "resolucaoPassoAPasso": ["Δ*H* = 80 − 50 = +30 kJ (endotérmica).", "*Ea* = complexo ativado − reagentes = 120 − 50 = 70 kJ."],
       "dica": "A energia de ativação é medida a partir dos reagentes.",
       "errosComuns": [{ "descricao": "Os produtos estão acima dos reagentes: Δ*H* é positivo.", "resposta": "b" }, { "descricao": "120 kJ é a energia do complexo ativado; a *Ea* é a diferença em relação aos reagentes.", "resposta": "c" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "termo-equacoes-termoquimicas-q1", "temaId": "termo-equacoes-termoquimicas", "etapa": "em-2", "dificuldade": 2, "tipo": "numerica",
@@ -70,7 +70,7 @@
       "resolucaoPassoAPasso": ["32 g ÷ 16 g/mol = 2 mol de metano.", "Cada mol libera 890 kJ: 2 × 890 = 1780 kJ."],
       "dica": "Quantos mols de metano há em 32 g?",
       "errosComuns": [{ "descricao": "Usou o Δ*H* de 1 mol sem considerar a quantidade queimada.", "resposta": { "valor": 890, "unidade": "kJ" } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "termo-equacoes-termoquimicas-q2", "temaId": "termo-equacoes-termoquimicas", "etapa": "em-2", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -80,7 +80,7 @@
       "resolucaoPassoAPasso": ["Inverter a equação troca o sinal do Δ*H*: +572 kJ para 2 mol de água.", "Dividir os coeficientes por 2 divide o Δ*H* por 2: +286 kJ."],
       "dica": "Inverteu? Troque o sinal. Dividiu? Divida o Δ*H*.",
       "errosComuns": [{ "descricao": "Dividiu por 2, mas esqueceu de trocar o sinal ao inverter a equação.", "resposta": "b" }, { "descricao": "Inverteu o sinal, mas não dividiu por 2.", "resposta": "c" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "termo-equacoes-termoquimicas-q3", "temaId": "termo-equacoes-termoquimicas", "etapa": "em-2", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -90,7 +90,7 @@
       "resolucaoPassoAPasso": ["Substâncias simples na forma mais estável, no estado padrão, têm entalpia de formação zero.", "Para o oxigênio, a forma mais estável é \\ce{O2(g)}.", "\\ce{O3} é outra forma alotrópica, menos estável."],
       "dica": "Precisa ser substância simples, na forma mais estável.",
       "errosComuns": [{ "descricao": "O ozônio é substância simples, mas não é a forma mais estável do oxigênio.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "termo-lei-hess-q1", "temaId": "termo-lei-hess", "etapa": "em-2", "dificuldade": 3, "tipo": "numerica",
@@ -100,7 +100,7 @@
       "resolucaoPassoAPasso": ["Mantenha a equação (1), que tem C nos reagentes.", "Inverta a (2), para CO ficar nos produtos: \\ce{CO2 -> CO + 1/2O2}, Δ*H* = +283 kJ.", "Somando: \\ce{C + 1/2O2 -> CO}, Δ*H* = −394 + 283 = −111 kJ."],
       "dica": "Arrume as equações para que, somadas, deem a equação pedida.",
       "errosComuns": [{ "descricao": "Somou as duas equações sem inverter a segunda.", "resposta": { "valor": -677, "unidade": "kJ" } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "termo-lei-hess-q2", "temaId": "termo-lei-hess", "etapa": "em-2", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -110,7 +110,7 @@
       "resolucaoPassoAPasso": ["A entalpia é uma função de estado.", "Por isso o Δ*H* total é o mesmo, seja a reação feita numa etapa ou em várias.", "Isso permite somar equações conhecidas para obter Δ*H* desconhecidos."],
       "dica": "Pense numa subida: a diferença de altura não depende do caminho.",
       "errosComuns": [{ "descricao": "O Δ*H* é o mesmo qualquer que seja o número de etapas.", "resposta": "c" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "termo-lei-hess-q3", "temaId": "termo-lei-hess", "etapa": "em-2", "dificuldade": 3, "tipo": "numerica",
@@ -120,7 +120,7 @@
       "resolucaoPassoAPasso": ["Mantenha a (1): forma 1 \\ce{SO2}.", "Divida a (2) por 2: \\ce{SO2 + 1/2O2 -> SO3}, Δ*H* = −99 kJ.", "Some: Δ*H* = −297 + (−99) = −396 kJ."],
       "dica": "Você precisa de 1 \\ce{SO3}, não de 2.",
       "errosComuns": [{ "descricao": "Somou sem dividir a segunda equação por 2.", "resposta": { "valor": -495, "unidade": "kJ" } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "termo-energia-ligacao-q1", "temaId": "termo-energia-ligacao", "etapa": "em-2", "dificuldade": 3, "tipo": "numerica",
@@ -130,7 +130,7 @@
       "resolucaoPassoAPasso": ["Ligações rompidas (absorvem energia): 436 + 243 = 679 kJ.", "Ligações formadas (liberam energia): 2 × 432 = 864 kJ.", "Δ*H* = 679 − 864 = −185 kJ."],
       "dica": "Δ*H* = energia das ligações rompidas − energia das ligações formadas.",
       "errosComuns": [{ "descricao": "Inverteu a ordem da subtração e obteve o sinal trocado.", "resposta": { "valor": 185, "unidade": "kJ" } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "termo-energia-ligacao-q2", "temaId": "termo-energia-ligacao", "etapa": "em-2", "dificuldade": 1, "tipo": "multipla-escolha",
@@ -140,7 +140,7 @@
       "resolucaoPassoAPasso": ["Os átomos ligados estão numa situação de menor energia.", "Para separá-los, é preciso fornecer energia: sempre endotérmico.", "Formar ligações, ao contrário, libera energia."],
       "dica": "É preciso fornecer ou retirar energia para separar dois átomos ligados?",
       "errosComuns": [{ "descricao": "Quem libera energia é a formação de ligações.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "termo-energia-ligacao-q3", "temaId": "termo-energia-ligacao", "etapa": "em-2", "dificuldade": 4, "tipo": "numerica",
@@ -150,7 +150,7 @@
       "resolucaoPassoAPasso": ["Rompidas: 4 C–H + 2 O=O = 4 × 413 + 2 × 498 = 2648 kJ.", "Formadas: 2 C=O + 4 O–H = 2 × 799 + 4 × 463 = 3450 kJ.", "Δ*H* = 2648 − 3450 = −802 kJ."],
       "dica": "Conte as ligações de cada tipo, multiplicando pelos coeficientes.",
       "errosComuns": [{ "descricao": "Inverteu a ordem da subtração.", "resposta": { "valor": 802, "unidade": "kJ" } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "termo-entropia-q1", "temaId": "termo-entropia", "etapa": "em-2", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -160,7 +160,7 @@
       "resolucaoPassoAPasso": ["A entropia aumenta quando a matéria e a energia ficam mais dispersas.", "No líquido, as moléculas têm mais liberdade que no sólido: a entropia aumenta ao derreter.", "Condensar, congelar e comprimir diminuem a dispersão."],
       "dica": "Em qual caso as moléculas ganham liberdade de movimento?",
       "errosComuns": [{ "descricao": "Na condensação as moléculas ficam mais organizadas: a entropia diminui.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "termo-entropia-q2", "temaId": "termo-entropia", "etapa": "em-2", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -170,7 +170,7 @@
       "resolucaoPassoAPasso": ["Gases têm entropia muito maior que líquidos.", "A reação parte de 3 mol de gás e termina em 2 mol de líquido.", "A dispersão diminui: Δ*S* < 0."],
       "dica": "Compare a quantidade de gás antes e depois.",
       "errosComuns": [{ "descricao": "Liberar calor afeta o entorno; a entropia do sistema diminui porque os gases viram líquido.", "resposta": "d" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "termo-entropia-q3", "temaId": "termo-entropia", "etapa": "olimpiadas-quimica", "dificuldade": 4, "tipo": "multipla-escolha",
@@ -180,7 +180,7 @@
       "resolucaoPassoAPasso": ["O critério geral de espontaneidade é Δ*S*(universo) > 0.", "A entropia do sistema pode diminuir, como no congelamento da água abaixo de 0 °C, desde que a da vizinhança aumente mais."],
       "dica": "O critério envolve sistema e vizinhança.",
       "errosComuns": [{ "descricao": "A entropia do sistema pode diminuir num processo espontâneo; o que sempre aumenta é a do universo.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "termo-gibbs-q1", "temaId": "termo-gibbs", "etapa": "em-2", "dificuldade": 3, "tipo": "numerica",
@@ -190,7 +190,7 @@
       "resolucaoPassoAPasso": ["*T*Δ*S* = 300 × (−0,2) = −60 kJ.", "Δ*G* = −100 − (−60) = −40 kJ.", "Δ*G* < 0: espontânea a 300 K."],
       "dica": "Cuidado com o sinal: menos vezes menos.",
       "errosComuns": [{ "descricao": "Errou o sinal ao subtrair *T*Δ*S*, que é negativo.", "resposta": { "valor": -160, "unidade": "kJ" } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "termo-gibbs-q2", "temaId": "termo-gibbs", "etapa": "em-2", "dificuldade": 4, "tipo": "multipla-escolha",
@@ -200,7 +200,7 @@
       "resolucaoPassoAPasso": ["Δ*G* = Δ*H* − *T*Δ*S*. Com Δ*H* positivo, o termo −*T*Δ*S* (negativo) precisa superá-lo.", "Isso acontece quando T é grande o suficiente."],
       "dica": "Qual termo da equação cresce com a temperatura?",
       "errosComuns": [{ "descricao": "Em temperaturas baixas, Δ*H* positivo domina e Δ*G* fica positivo.", "resposta": "d" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "termo-gibbs-q3", "temaId": "termo-gibbs", "etapa": "olimpiadas-quimica", "dificuldade": 4, "tipo": "numerica",
@@ -210,7 +210,7 @@
       "resolucaoPassoAPasso": ["No limite, Δ*G* = 0: Δ*H* = *T*Δ*S*.", "*T* = Δ*H* ÷ Δ*S* = 178 ÷ 0,16 ≈ 1112 K.", "Acima dessa temperatura, Δ*G* fica negativo."],
       "dica": "Iguale Δ*G* a zero.",
       "errosComuns": [{ "descricao": "Dividiu Δ*S* por Δ*H* (conta invertida).", "resposta": { "valor": 0.000899, "unidade": "K" } }],
-      "revisado": false
+      "revisado": true
     }
   ]
 }
