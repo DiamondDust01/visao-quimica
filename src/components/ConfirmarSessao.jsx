@@ -1,6 +1,7 @@
 import React, { useEffect, useId, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { BookOpen, Play, TriangleAlert, X } from 'lucide-react';
+import { BookOpen, Play, X } from 'lucide-react';
+import { TriangleAlert } from './icones';
 import { buttonPrimary, buttonSecondary } from './ui.jsx';
 import { Difficulty } from './SubtemaItem.jsx';
 import { unstudiedPrerequisites } from '../domain/recomendador.js';
