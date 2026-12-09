@@ -9,7 +9,7 @@
       "resolucaoPassoAPasso": ["O carbono tem 4 elétrons de valência.", "Para completar o octeto, compartilha 4 pares: é tetravalente."],
       "dica": "Quantos elétrons de valência tem o carbono?",
       "errosComuns": [{ "descricao": "O carbono é tetravalente; 2 ligações seriam típicas do oxigênio.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-carbono-propriedades-q2", "temaId": "org-carbono-propriedades", "etapa": "em-3", "dificuldade": 2, "tipo": "numerica",
@@ -20,7 +20,7 @@
       "resolucaoPassoAPasso": ["Os três grupos CH₃ estão ligados a um carbono só: primários.", "O CH está ligado a três carbonos: terciário.", "O CH₂ está ligado a dois carbonos: é o único secundário."],
       "dica": "Conte, para cada carbono, quantos carbonos estão ligados a ele.",
       "errosComuns": [{ "descricao": "Contou o carbono do CH como secundário, mas ele se liga a três carbonos (terciário).", "resposta": { "valor": 2 } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-carbono-propriedades-q3", "temaId": "org-carbono-propriedades", "etapa": "em-3", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -30,7 +30,7 @@
       "resolucaoPassoAPasso": ["O carbono faz 4 ligações e se liga fortemente a outros carbonos.", "Isso permite cadeias longas, ramificadas e em anel, com muitas combinações possíveis."],
       "dica": "Pense em encadeamento.",
       "errosComuns": [{ "descricao": "O elemento mais abundante do universo é o hidrogênio.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-cadeias-q1", "temaId": "org-cadeias", "etapa": "em-3", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -41,7 +41,7 @@
       "resolucaoPassoAPasso": ["Aberta: não forma anel. Normal: só tem duas extremidades.", "Insaturada: há uma ligação dupla entre carbonos.", "Homogênea: só carbonos na cadeia."],
       "dica": "A ligação dupla entre carbonos define a insaturação.",
       "errosComuns": [{ "descricao": "Há uma ligação dupla entre carbonos: a cadeia é insaturada.", "resposta": "d" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-cadeias-q2", "temaId": "org-cadeias", "etapa": "em-3", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -51,7 +51,7 @@
       "resolucaoPassoAPasso": ["Heteroátomo é um átomo diferente de carbono que fica entre dois carbonos da cadeia.", "O oxigênio entre os dois CH₃ torna a cadeia heterogênea."],
       "dica": "O que está entre os carbonos?",
       "errosComuns": [{ "descricao": "Hidrogênios não fazem parte da cadeia e não a tornam heterogênea.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-cadeias-q3", "temaId": "org-cadeias", "etapa": "em-3", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -62,7 +62,7 @@
       "resolucaoPassoAPasso": ["Os 6 carbonos formam um anel: cadeia fechada.", "O anel tem ligações duplas alternadas, com elétrons distribuídos por todo ele: é aromático."],
       "dica": "É o anel aromático mais conhecido.",
       "errosComuns": [{ "descricao": "O anel do benzeno tem ligações duplas: não é saturado.", "resposta": "d" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-representacao-q1", "temaId": "org-representacao", "etapa": "em-3", "dificuldade": 1, "tipo": "nomenclatura", "direcao": "nome-para-formula",
@@ -71,7 +71,7 @@
       "resolucaoPassoAPasso": ["Conte os carbonos: 3.", "Conte os hidrogênios: 3 + 2 + 3 = 8.", "Fórmula molecular: \\ce{C3H8}."],
       "dica": "Some os carbonos e os hidrogênios de cada grupo.",
       "errosComuns": [{ "descricao": "Contou só os hidrogênios das pontas.", "resposta": "C3H6" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-representacao-q2", "temaId": "org-representacao", "etapa": "em-3", "dificuldade": 2, "tipo": "numerica",
@@ -81,7 +81,7 @@
       "resolucaoPassoAPasso": ["(CH₂)₄ significa quatro grupos CH₂ seguidos.", "Total: 1 + 4 + 1 = 6 carbonos (é o hexano)."],
       "dica": "O índice fora do parêntese repete o grupo.",
       "errosComuns": [{ "descricao": "Contou o grupo entre parênteses uma vez só.", "resposta": { "valor": 3 } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-representacao-q3", "temaId": "org-representacao", "etapa": "em-3", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -92,7 +92,7 @@
       "resolucaoPassoAPasso": ["Na fórmula de linha, cada vértice e cada extremidade é um carbono.", "Os hidrogênios ligados a carbono ficam implícitos: são os que faltam para completar 4 ligações.", "Heteroátomos e os H ligados a eles (como em –OH) são escritos."],
       "dica": "Cada carbono sempre tem 4 ligações no total.",
       "errosComuns": [{ "descricao": "Os hidrogênios existem; só ficam subentendidos no desenho.", "resposta": "d" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-hidrocarbonetos-q1", "temaId": "org-hidrocarbonetos", "etapa": "em-3", "dificuldade": 2, "tipo": "associacao",
@@ -103,7 +103,7 @@
       "resolucaoPassoAPasso": ["Alcanos: \\ce{C_nH_{2n+2}}, só ligações simples (\\ce{CH4}).", "Alcenos: \\ce{C_nH_{2n}}, uma dupla (\\ce{C2H4}).", "Alcinos: \\ce{C_nH_{2n-2}}, uma tripla (\\ce{C2H2}).", "Benzeno: anel aromático."],
       "dica": "Use as fórmulas gerais.",
       "errosComuns": [{ "descricao": "Confundir alceno (dupla) com alcino (tripla)." }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-hidrocarbonetos-q2", "temaId": "org-hidrocarbonetos", "etapa": "em-3", "dificuldade": 1, "tipo": "multipla-escolha",
@@ -113,7 +113,7 @@
       "resolucaoPassoAPasso": ["Nos alcanos, todas as ligações são simples e o número de hidrogênios é o máximo possível.", "Ex.: metano \\ce{CH4} (*n* = 1, 2 × 1 + 2 = 4)."],
       "dica": "Teste com o metano.",
       "errosComuns": [{ "descricao": "CₙH₂ₙ é a fórmula dos alcenos e dos ciclanos.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-hidrocarbonetos-q3", "temaId": "org-hidrocarbonetos", "etapa": "em-3", "dificuldade": 2, "tipo": "nomenclatura", "direcao": "nome-para-formula",
@@ -122,7 +122,7 @@
       "resolucaoPassoAPasso": ["Alcano: CₙH₂ₙ₊₂.", "*n* = 5: *H* = 2 × 5 + 2 = 12.", "Fórmula: \\ce{C5H12}."],
       "dica": "Use a fórmula geral dos alcanos.",
       "errosComuns": [{ "descricao": "\\ce{C5H10} é a fórmula de um alceno (ou ciclano) com 5 carbonos.", "resposta": "C5H10" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-oxigenadas-q1", "temaId": "org-oxigenadas", "etapa": "em-3", "dificuldade": 3, "tipo": "associacao",
@@ -133,7 +133,7 @@
       "resolucaoPassoAPasso": ["–OH em carbono saturado: álcool.", "–CHO (carbonila na ponta da cadeia): aldeído.", "C=O entre dois carbonos: cetona.", "–COOH: ácido carboxílico. –COO– entre carbonos: éster."],
       "dica": "Olhe onde está o oxigênio e o que está ligado a ele.",
       "errosComuns": [{ "descricao": "Confundir aldeído (carbonila na ponta) com cetona (carbonila no meio)." }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-oxigenadas-q2", "temaId": "org-oxigenadas", "etapa": "em-3", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -143,7 +143,7 @@
       "resolucaoPassoAPasso": ["Álcool: –OH ligado a carbono saturado.", "Fenol: –OH ligado a carbono do anel aromático.", "Essa diferença torna os fenóis mais ácidos que os álcoois."],
       "dica": "Onde o –OH está ligado?",
       "errosComuns": [{ "descricao": "O fenol tem –OH; o que muda é o carbono ao qual ele está ligado.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-oxigenadas-q3", "temaId": "org-oxigenadas", "etapa": "em-3", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -154,7 +154,7 @@
       "resolucaoPassoAPasso": ["A carbonila (C=O) está entre dois carbonos.", "Carbonila no meio da cadeia caracteriza cetona."],
       "dica": "A carbonila está na ponta ou no meio?",
       "errosComuns": [{ "descricao": "Nos aldeídos a carbonila fica na ponta da cadeia, ligada a um H.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-nitrogenadas-halogenadas-q1", "temaId": "org-nitrogenadas-halogenadas", "etapa": "em-3", "dificuldade": 2, "tipo": "associacao",
@@ -165,7 +165,7 @@
       "resolucaoPassoAPasso": ["Amina: nitrogênio ligado a carbono, sem carbonila.", "Amida: nitrogênio ligado a carbonila (–CO–NH₂).", "Nitrila: –C≡N. Haleto: halogênio ligado a carbono."],
       "dica": "Amida = amina + carbonila.",
       "errosComuns": [{ "descricao": "Confundir amina e amida: a amida tem carbonila ligada ao nitrogênio." }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-nitrogenadas-halogenadas-q2", "temaId": "org-nitrogenadas-halogenadas", "etapa": "em-3", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -176,7 +176,7 @@
       "resolucaoPassoAPasso": ["A ureia tem uma carbonila ligada a dois grupos –NH₂.", "Nitrogênio ligado a carbonila caracteriza amida."],
       "dica": "Há carbonila ligada ao nitrogênio?",
       "errosComuns": [{ "descricao": "Nas aminas não há carbonila ligada ao nitrogênio.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-nitrogenadas-halogenadas-q3", "temaId": "org-nitrogenadas-halogenadas", "etapa": "em-3", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -187,7 +187,7 @@
       "resolucaoPassoAPasso": ["A classificação conta quantos carbonos estão ligados ao nitrogênio.", "Três grupos metil ligados ao N: amina terciária."],
       "dica": "Conte os carbonos ligados ao nitrogênio.",
       "errosComuns": [{ "descricao": "Amina primária tem só um carbono ligado ao nitrogênio.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-propriedades-fisicas-q1", "temaId": "org-propriedades-fisicas", "etapa": "em-3", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -197,7 +197,7 @@
       "resolucaoPassoAPasso": ["As massas são quase iguais, então a massa não explica 120 °C de diferença.", "O etanol tem –OH e forma ligações de hidrogênio; o propano, apolar, só tem forças de dispersão."],
       "dica": "Compare os tipos de interação entre as moléculas.",
       "errosComuns": [{ "descricao": "A diferença de massa é de só 2 g/mol; ela não explica a grande diferença de ebulição.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-propriedades-fisicas-q2", "temaId": "org-propriedades-fisicas", "etapa": "em-3", "dificuldade": 3, "tipo": "ordenacao",
@@ -208,7 +208,7 @@
       "resolucaoPassoAPasso": ["Propano: apolar, só dispersão (cerca de −42 °C).", "Etanal: polar, dipolo-dipolo (cerca de 20 °C).", "Etanol: ligação de hidrogênio (78 °C).", "Ácido acético: ligações de hidrogênio mais intensas, formando pares (118 °C)."],
       "dica": "Classifique as interações de cada um.",
       "errosComuns": [{ "descricao": "Pôr o etanal depois do etanol: aldeídos não fazem ligação de hidrogênio entre si." }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-propriedades-fisicas-q3", "temaId": "org-propriedades-fisicas", "etapa": "em-3", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -218,7 +218,7 @@
       "resolucaoPassoAPasso": ["O –OH é a parte polar, que interage com a água.", "A cadeia carbônica é apolar.", "Quanto maior a cadeia, maior a parte apolar e menor a solubilidade em água."],
       "dica": "Compare o tamanho da parte apolar.",
       "errosComuns": [{ "descricao": "O metanol é o mais solúvel: tem a menor parte apolar.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-nomenclatura-hidrocarbonetos-q1", "temaId": "org-nomenclatura-hidrocarbonetos", "etapa": "em-3", "dificuldade": 2, "tipo": "nomenclatura", "direcao": "formula-para-nome",
@@ -227,7 +227,7 @@
       "resolucaoPassoAPasso": ["4 carbonos: prefixo but-.", "Só ligações simples: infixo -an-.", "Hidrocarboneto: sufixo -o. Nome: butano."],
       "dica": "Prefixo (nº de C) + infixo (tipo de ligação) + sufixo (função).",
       "errosComuns": [{ "descricao": "Prop- é o prefixo para 3 carbonos.", "resposta": "propano" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-nomenclatura-hidrocarbonetos-q2", "temaId": "org-nomenclatura-hidrocarbonetos", "etapa": "em-3", "dificuldade": 3, "tipo": "nomenclatura", "direcao": "formula-para-nome",
@@ -237,7 +237,7 @@
       "resolucaoPassoAPasso": ["Cadeia principal: a maior sequência de carbonos, com 4 C (butano).", "Numere pela ponta mais próxima da ramificação: o metil fica no carbono 2.", "Nome: 2-metilbutano."],
       "dica": "Numere a partir da ponta mais próxima da ramificação.",
       "errosComuns": [{ "descricao": "Numerou pela ponta errada: a ramificação deve ter o menor número possível.", "resposta": "3-metilbutano" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-nomenclatura-hidrocarbonetos-q3", "temaId": "org-nomenclatura-hidrocarbonetos", "etapa": "em-3", "dificuldade": 3, "tipo": "nomenclatura", "direcao": "formula-para-nome",
@@ -247,7 +247,7 @@
       "resolucaoPassoAPasso": ["4 carbonos: but-. Uma ligação dupla: -en-.", "Numere pela ponta mais próxima da dupla: ela começa no carbono 1.", "Nome: but-1-eno."],
       "dica": "A ligação dupla deve receber o menor número possível.",
       "errosComuns": [{ "descricao": "Numerou pela ponta errada: a dupla deve ter o menor número.", "resposta": "but-3-eno" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-nomenclatura-funcoes-q1", "temaId": "org-nomenclatura-funcoes", "etapa": "em-3", "dificuldade": 2, "tipo": "nomenclatura", "direcao": "formula-para-nome",
@@ -257,7 +257,7 @@
       "resolucaoPassoAPasso": ["2 carbonos: et-. Só ligações simples: -an-.", "Álcool: sufixo -ol. Nome: etanol."],
       "dica": "Álcoois terminam em -ol.",
       "errosComuns": [{ "descricao": "Etanal é o aldeído (sufixo -al), não o álcool.", "resposta": "etanal" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-nomenclatura-funcoes-q2", "temaId": "org-nomenclatura-funcoes", "etapa": "em-3", "dificuldade": 3, "tipo": "nomenclatura", "direcao": "formula-para-nome",
@@ -267,7 +267,7 @@
       "resolucaoPassoAPasso": ["3 carbonos: prop-. Ligações simples: -an-.", "Cetona: sufixo -ona. Nome: propanona (ou propan-2-ona)."],
       "dica": "Cetonas terminam em -ona.",
       "errosComuns": [{ "descricao": "Propanal é o aldeído (carbonila na ponta).", "resposta": "propanal" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-nomenclatura-funcoes-q3", "temaId": "org-nomenclatura-funcoes", "etapa": "em-3", "dificuldade": 3, "tipo": "nomenclatura", "direcao": "formula-para-nome",
@@ -277,7 +277,7 @@
       "resolucaoPassoAPasso": ["A parte que vem do ácido é CH₃–COO–: ácido etanoico → etanoato.", "A parte que vem do álcool é –CH₂–CH₃: etila.", "Nome: etanoato de etila."],
       "dica": "Nome do éster: [ácido com -ato] de [grupo do álcool com -ila].",
       "errosComuns": [{ "descricao": "Trocou as partes do ácido e do álcool: propanoato de metila é um isômero.", "resposta": "propanoato de metila" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-isomeria-plana-q1", "temaId": "org-isomeria-plana", "etapa": "em-3", "dificuldade": 3, "tipo": "associacao",
@@ -288,7 +288,7 @@
       "resolucaoPassoAPasso": ["Butano e metilpropano: cadeia normal × ramificada.", "Propan-1-ol e propan-2-ol: mesmo grupo –OH em posições diferentes.", "Etanol (álcool) e metoximetano (éter): funções diferentes.", "Os dois éteres diferem na posição do heteroátomo: compensação."],
       "dica": "O que muda entre os dois compostos de cada par?",
       "errosComuns": [{ "descricao": "Confundir isomeria de posição com a de compensação, que é a posição do heteroátomo." }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-isomeria-plana-q2", "temaId": "org-isomeria-plana", "etapa": "em-3", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -298,7 +298,7 @@
       "resolucaoPassoAPasso": ["Os dois têm a mesma fórmula molecular.", "Um é aldeído e o outro é cetona: funções diferentes."],
       "dica": "Eles pertencem à mesma função orgânica?",
       "errosComuns": [{ "descricao": "Mudar a carbonila de lugar aqui muda a função (aldeído × cetona), não só a posição.", "resposta": "c" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-isomeria-plana-q3", "temaId": "org-isomeria-plana", "etapa": "em-3", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -308,7 +308,7 @@
       "resolucaoPassoAPasso": ["Na tautomeria, um hidrogênio migra e a ligação dupla muda de lugar.", "Os dois tautômeros coexistem em equilíbrio, como o etanal e seu enol."],
       "dica": "Os dois isômeros se interconvertem.",
       "errosComuns": [{ "descricao": "Atividade óptica é característica da isomeria óptica.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-isomeria-geometrica-q1", "temaId": "org-isomeria-geometrica", "etapa": "em-3", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -318,7 +318,7 @@
       "resolucaoPassoAPasso": ["Cada carbono da dupla precisa ter dois ligantes diferentes entre si.", "No but-2-eno, cada carbono da dupla tem H e CH₃: há isômeros *cis* e *trans*.", "Nos outros, um carbono da dupla tem dois H."],
       "dica": "Algum carbono da dupla tem dois ligantes iguais?",
       "errosComuns": [{ "descricao": "No but-1-eno, o carbono 1 tem dois hidrogênios: não há *cis*-*trans*.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-isomeria-geometrica-q2", "temaId": "org-isomeria-geometrica", "etapa": "em-3", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -328,7 +328,7 @@
       "resolucaoPassoAPasso": ["A ligação dupla impede a rotação.", "Se cada carbono da dupla tiver ligantes diferentes, há dois arranjos espaciais distintos: *cis* e *trans*."],
       "dica": "A dupla trava a rotação; o que mais é necessário?",
       "errosComuns": [{ "descricao": "Carbono quiral é condição da isomeria óptica.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-isomeria-geometrica-q3", "temaId": "org-isomeria-geometrica", "etapa": "em-3", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -338,7 +338,7 @@
       "resolucaoPassoAPasso": ["Cis: ligantes iguais do mesmo lado da dupla.", "Trans: em lados opostos."],
       "dica": "*Cis* = mesmo lado; *trans* = lados opostos.",
       "errosComuns": [{ "descricao": "Lados opostos caracterizam o isômero *trans*.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-isomeria-optica-q1", "temaId": "org-isomeria-optica", "etapa": "em-3", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -348,7 +348,7 @@
       "resolucaoPassoAPasso": ["Com quatro ligantes diferentes, o carbono tem duas formas espaciais que são imagens no espelho uma da outra.", "Essas formas não se sobrepõem, como as mãos direita e esquerda."],
       "dica": "Pense nas suas mãos.",
       "errosComuns": [{ "descricao": "Um carbono com dois hidrogênios tem dois ligantes iguais: não é quiral.", "resposta": "d" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-isomeria-optica-q2", "temaId": "org-isomeria-optica", "etapa": "em-3", "dificuldade": 4, "tipo": "numerica",
@@ -359,7 +359,7 @@
       "resolucaoPassoAPasso": ["CH₃: três H iguais, não é quiral. COOH: tem ligação dupla, não é quiral.", "O carbono central está ligado a H, OH, CH₃ e COOH: quatro grupos diferentes.", "Há 1 carbono quiral."],
       "dica": "Verifique os ligantes de cada carbono.",
       "errosComuns": [{ "descricao": "O carbono do –COOH tem ligação dupla e não pode ser quiral.", "resposta": { "valor": 2 } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-isomeria-optica-q3", "temaId": "org-isomeria-optica", "etapa": "em-3", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -369,7 +369,7 @@
       "resolucaoPassoAPasso": ["Cada enantiômero desvia a luz polarizada num sentido, com o mesmo ângulo.", "Em quantidades iguais, os desvios se anulam: a mistura é opticamente inativa."],
       "dica": "Os desvios dos dois enantiômeros se cancelam.",
       "errosComuns": [{ "descricao": "Isso descreve um enantiômero isolado, não a mistura racêmica.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-substituicao-q1", "temaId": "org-substituicao", "etapa": "em-3", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -379,7 +379,7 @@
       "resolucaoPassoAPasso": ["Um hidrogênio do metano é trocado por um cloro.", "Troca de um átomo por outro: substituição (halogenação)."],
       "dica": "Algum átomo foi trocado?",
       "errosComuns": [{ "descricao": "O metano não tem ligação dupla para sofrer adição.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-substituicao-q2", "temaId": "org-substituicao", "etapa": "em-3", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -389,7 +389,7 @@
       "resolucaoPassoAPasso": ["O anel aromático é muito estável e tende a manter suas duplas.", "Por isso o benzeno faz substituição: um H é trocado pelo grupo \\ce{-NO2}."],
       "dica": "O benzeno prefere preservar o anel aromático.",
       "errosComuns": [{ "descricao": "Aromáticos preferem substituição a adição, para manter a estabilidade do anel.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-substituicao-q3", "temaId": "org-substituicao", "etapa": "em-3", "dificuldade": 4, "tipo": "multipla-escolha",
@@ -399,7 +399,7 @@
       "resolucaoPassoAPasso": ["O –OH doa densidade eletrônica ao anel, principalmente nas posições orto e para.", "Grupos assim (ativantes) são orientadores orto/para.", "Grupos como \\ce{-NO2}, que retiram elétrons, orientam para meta."],
       "dica": "Grupos que doam elétrons ao anel orientam para orto e para.",
       "errosComuns": [{ "descricao": "A orientação meta é típica de grupos que retiram elétrons, como o \\ce{-NO2}.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-adicao-q1", "temaId": "org-adicao", "etapa": "em-3", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -409,7 +409,7 @@
       "resolucaoPassoAPasso": ["A ligação dupla se rompe e cada carbono recebe um hidrogênio.", "Duas moléculas se juntam numa só: adição."],
       "dica": "O que aconteceu com a ligação dupla?",
       "errosComuns": [{ "descricao": "Na substituição um átomo é trocado; aqui átomos foram acrescentados.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-adicao-q2", "temaId": "org-adicao", "etapa": "em-3", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -420,7 +420,7 @@
       "resolucaoPassoAPasso": ["Markovnikov: o H entra no carbono da dupla que já tem mais hidrogênios.", "O H vai para o carbono 1 (CH₂) e o Br para o carbono 2.", "Produto principal: 2-bromopropano."],
       "dica": "O hidrogênio vai para o carbono mais hidrogenado.",
       "errosComuns": [{ "descricao": "Esse é o produto minoritário (anti-Markovnikov).", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-adicao-q3", "temaId": "org-adicao", "etapa": "em-3", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -430,7 +430,7 @@
       "resolucaoPassoAPasso": ["Óleos vegetais têm muitas ligações duplas (insaturados) e são líquidos.", "A hidrogenação adiciona H a parte dessas duplas.", "Com menos duplas, as cadeias se empacotam melhor, e a gordura fica sólida à temperatura ambiente."],
       "dica": "Hidrogenar é adicionar hidrogênio.",
       "errosComuns": [{ "descricao": "Transformar gordura em sabão é a saponificação, com base forte.", "resposta": "d" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-eliminacao-q1", "temaId": "org-eliminacao", "etapa": "em-3", "dificuldade": 4, "tipo": "multipla-escolha",
@@ -440,7 +440,7 @@
       "resolucaoPassoAPasso": ["Intramolecular: a mesma molécula perde um H e um OH de carbonos vizinhos.", "Sai água e forma-se uma ligação dupla: eteno.", "O éter se forma na desidratação intermolecular, a temperaturas menores."],
       "dica": "Uma molécula só perdendo água forma uma ligação dupla.",
       "errosComuns": [{ "descricao": "O éter vem da desidratação intermolecular (entre duas moléculas), a temperatura mais baixa.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-eliminacao-q2", "temaId": "org-eliminacao", "etapa": "superior", "dificuldade": 4, "tipo": "multipla-escolha",
@@ -450,7 +450,7 @@
       "resolucaoPassoAPasso": ["O H é retirado do carbono vizinho que tem menos hidrogênios.", "Isso gera a dupla com mais grupos alquila ligados: o alceno mais substituído, que é mais estável."],
       "dica": "O produto mais estável é o favorecido.",
       "errosComuns": [{ "descricao": "O alceno menos substituído é o produto minoritário na eliminação comum.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-eliminacao-q3", "temaId": "org-eliminacao", "etapa": "em-3", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -460,7 +460,7 @@
       "resolucaoPassoAPasso": ["Na eliminação, saem átomos ou grupos de carbonos vizinhos (como H e OH, ou H e Br).", "A ligação dupla aparece entre esses carbonos. É o inverso da adição."],
       "dica": "É o caminho inverso da adição.",
       "errosComuns": [{ "descricao": "Na adição a dupla é consumida, não formada.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-oxidacao-q1", "temaId": "org-oxidacao", "etapa": "em-3", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -470,7 +470,7 @@
       "resolucaoPassoAPasso": ["O carbono do –OH num álcool primário fica na ponta da cadeia.", "A oxidação forma uma carbonila nessa ponta: aldeído.", "Continuando a oxidação, o aldeído vira ácido carboxílico (é o que acontece quando o vinho vira vinagre)."],
       "dica": "Onde fica o carbono com –OH num álcool primário?",
       "errosComuns": [{ "descricao": "Cetonas vêm da oxidação de álcoois secundários.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-oxidacao-q2", "temaId": "org-oxidacao", "etapa": "em-3", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -480,7 +480,7 @@
       "resolucaoPassoAPasso": ["Para oxidar, o carbono do –OH precisa ter pelo menos um hidrogênio.", "No álcool terciário, esse carbono não tem hidrogênio: não há oxidação branda."],
       "dica": "O carbono do –OH tem algum hidrogênio?",
       "errosComuns": [{ "descricao": "Cetona é o produto dos álcoois secundários.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-oxidacao-q3", "temaId": "org-oxidacao", "etapa": "em-3", "dificuldade": 3, "tipo": "balanceamento",
@@ -490,7 +490,7 @@
       "resolucaoPassoAPasso": ["C: 2, então 2 \\ce{CO2}. H: 6, então 3 \\ce{H2O}.", "O nos produtos: 4 + 3 = 7. O etanol já tem 1, então faltam 6 átomos: 3 \\ce{O2}.", "Equação: \\ce{C2H6O + 3O2 -> 2CO2 + 3H2O}."],
       "dica": "Não esqueça o oxigênio que já está no etanol.",
       "errosComuns": [{ "descricao": "Esqueceu o átomo de oxigênio do próprio etanol.", "resposta": [2, 7, 4, 6] }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-esterificacao-saponificacao-q1", "temaId": "org-esterificacao-saponificacao", "etapa": "em-3", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -500,7 +500,7 @@
       "resolucaoPassoAPasso": ["Ácido carboxílico + álcool → éster + água (esterificação).", "Ácido acético (etanoico) + etanol → etanoato de etila (acetato de etila)."],
       "dica": "Ácido + álcool forma qual função?",
       "errosComuns": [{ "descricao": "Éteres não se formam a partir de ácido e álcool.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-esterificacao-saponificacao-q2", "temaId": "org-esterificacao-saponificacao", "etapa": "em-3", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -510,7 +510,7 @@
       "resolucaoPassoAPasso": ["O triglicerídeo é um éster de glicerol com ácidos graxos.", "A base hidrolisa o éster, liberando glicerol e os sais de sódio dos ácidos graxos: o sabão.", "Na produção artesanal, a soda cáustica exige luvas e óculos, porque é muito corrosiva."],
       "dica": "É a hidrólise de um éster em meio básico.",
       "errosComuns": [{ "descricao": "Margarina vem da hidrogenação de óleos, não da saponificação.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-esterificacao-saponificacao-q3", "temaId": "org-esterificacao-saponificacao", "etapa": "em-3", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -520,7 +520,7 @@
       "resolucaoPassoAPasso": ["A cadeia longa (apolar) se mistura à gordura.", "A ponta iônica (polar) fica voltada para a água.", "Formam-se micelas com a gordura no centro, que a água leva embora."],
       "dica": "A molécula de sabão tem duas partes com afinidades diferentes.",
       "errosComuns": [{ "descricao": "A gordura é apolar e não se dissolve em água sozinha; o sabão faz a ponte.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-polimeros-adicao-q1", "temaId": "org-polimeros-adicao", "etapa": "em-3", "dificuldade": 2, "tipo": "associacao",
@@ -531,7 +531,7 @@
       "resolucaoPassoAPasso": ["O nome do polímero costuma ser “poli” + nome do monômero.", "Eteno → polietileno; propeno → polipropileno; estireno → poliestireno.", "Cloreto de vinila → policloreto de vinila (PVC)."],
       "dica": "Poli + nome do monômero.",
       "errosComuns": [{ "descricao": "Confundir polietileno e polipropileno: o propeno tem um carbono a mais." }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-polimeros-adicao-q2", "temaId": "org-polimeros-adicao", "etapa": "em-3", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -541,7 +541,7 @@
       "resolucaoPassoAPasso": ["As duplas se abrem e os monômeros se ligam em sequência.", "Todos os átomos dos monômeros ficam no polímero."],
       "dica": "Adição: nada sai.",
       "errosComuns": [{ "descricao": "A eliminação de moléculas pequenas caracteriza os polímeros de condensação.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-polimeros-adicao-q3", "temaId": "org-polimeros-adicao", "etapa": "em-3", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -551,7 +551,7 @@
       "resolucaoPassoAPasso": ["PTFE significa politetrafluoretileno.", "O monômero é o tetrafluoreteno, \\ce{CF2=CF2}, com a dupla necessária para a adição."],
       "dica": "Tetra-flúor-eteno.",
       "errosComuns": [{ "descricao": "Sem ligação dupla, a molécula não faz polimerização por adição.", "resposta": "d" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-polimeros-condensacao-q1", "temaId": "org-polimeros-condensacao", "etapa": "em-3", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -561,7 +561,7 @@
       "resolucaoPassoAPasso": ["Os monômeros têm dois grupos funcionais que reagem entre si.", "A cada ligação formada sai uma molécula pequena, como água."],
       "dica": "Condensação: algo sai.",
       "errosComuns": [{ "descricao": "Sem perda de átomos é característica da polimerização por adição.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-polimeros-condensacao-q2", "temaId": "org-polimeros-condensacao", "etapa": "em-3", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -571,7 +571,7 @@
       "resolucaoPassoAPasso": ["PET significa poli(tereftalato de etileno).", "Ele se forma pela reação entre um diácido e um diálcool, com ligações éster: é um poliéster de condensação."],
       "dica": "O nome tem “tereftalato”, um sal ou éster de ácido.",
       "errosComuns": [{ "descricao": "Apesar do “etileno” no nome, o PET não é polietileno: é um poliéster.", "resposta": "c" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-polimeros-condensacao-q3", "temaId": "org-polimeros-condensacao", "etapa": "em-3", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -581,7 +581,7 @@
       "resolucaoPassoAPasso": ["A ligação amida se forma entre um grupo ácido e um grupo amina, com saída de água.", "Com dois grupos em cada monômero, a cadeia cresce nos dois sentidos."],
       "dica": "Ligação amida = ácido + amina.",
       "errosComuns": [{ "descricao": "Alcenos formam polímeros de adição, não poliamidas.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-polimeros-reciclagem-q1", "temaId": "org-polimeros-reciclagem", "etapa": "em-3", "dificuldade": 1, "tipo": "multipla-escolha",
@@ -591,7 +591,7 @@
       "resolucaoPassoAPasso": ["Nos termoplásticos, as cadeias não estão ligadas entre si por ligações fortes.", "Com calor elas deslizam e o material pode ser remoldado, o que facilita a reciclagem.", "Termofixos têm cadeias interligadas e não amolecem."],
       "dica": "Termo = calor; plástico = moldável.",
       "errosComuns": [{ "descricao": "Termofixos têm cadeias interligadas e não amolecem com o calor.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-polimeros-reciclagem-q2", "temaId": "org-polimeros-reciclagem", "etapa": "em-3", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -601,7 +601,7 @@
       "resolucaoPassoAPasso": ["Plásticos se fragmentam com o sol e o atrito, mas demoram muito para se degradar.", "Os pedaços pequenos chegam a rios, oceanos e cadeias alimentares."],
       "dica": "Micro = pequeno.",
       "errosComuns": [{ "descricao": "Os microplásticos persistem por muito tempo no ambiente.", "resposta": "c" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "org-polimeros-reciclagem-q3", "temaId": "org-polimeros-reciclagem", "etapa": "em-3", "dificuldade": 1, "tipo": "multipla-escolha",
@@ -611,7 +611,7 @@
       "resolucaoPassoAPasso": ["O número identifica a resina: 1 é PET, 2 é PEAD, 3 é PVC e assim por diante.", "Plásticos diferentes precisam ser separados, porque misturados perdem qualidade."],
       "dica": "Cada número corresponde a um tipo de resina.",
       "errosComuns": [{ "descricao": "O símbolo não garante biodegradação; só identifica o tipo de plástico.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     }
   ]
 }

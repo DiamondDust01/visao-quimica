@@ -10,7 +10,7 @@
       "resolucaoPassoAPasso": ["Béquer: recipiente de uso geral; a graduação é só aproximada.", "Proveta: mede volumes com precisão razoável.", "Balão volumétrico: tem um traço de aferição para um volume exato.", "Bureta: tubo graduado com torneira, usado em titulações."],
       "dica": "Algumas vidrarias medem; outras só contêm.",
       "errosComuns": [{ "descricao": "Usar o béquer para medir volumes precisos: a escala dele é aproximada." }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lab-vidrarias-q2", "temaId": "lab-vidrarias", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -20,7 +20,7 @@
       "resolucaoPassoAPasso": ["O erlenmeyer tem base larga e boca estreita.", "Assim, dá para girar o frasco e misturar sem derramar ou espirrar."],
       "dica": "Pense no formato do frasco.",
       "errosComuns": [{ "descricao": "A graduação do erlenmeyer também é aproximada.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lab-vidrarias-q3", "temaId": "lab-vidrarias", "etapa": "tecnico", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -30,7 +30,7 @@
       "resolucaoPassoAPasso": ["O vidro se dilata e pode não voltar exatamente ao volume original.", "A vidraria perde a calibração e passa a medir errado.", "Por isso ela seca à temperatura ambiente ou é enxaguada com um pouco do próprio líquido a medir (ambientação)."],
       "dica": "O que o calor faz com o vidro?",
       "errosComuns": [{ "descricao": "O vidro de laboratório não derrete a temperaturas tão baixas.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lab-medidas-q1", "temaId": "lab-medidas", "etapa": "ef-6", "dificuldade": 1, "tipo": "multipla-escolha",
@@ -40,7 +40,7 @@
       "resolucaoPassoAPasso": ["A água forma uma curva côncava (menisco) na superfície.", "Lê-se o ponto mais baixo da curva, com os olhos na mesma altura, para evitar o erro de paralaxe."],
       "dica": "Olhos na altura do líquido.",
       "errosComuns": [{ "descricao": "Olhar de cima causa erro de paralaxe.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lab-medidas-q2", "temaId": "lab-medidas", "etapa": "em-1", "dificuldade": 2, "tipo": "numerica",
@@ -50,7 +50,7 @@
       "resolucaoPassoAPasso": ["Massa da amostra = massa do conjunto − massa do recipiente (tara).", "64,85 − 52,30 = 12,55 g.", "Na prática, a função “tara” da balança zera o peso do béquer."],
       "dica": "Desconte o recipiente.",
       "errosComuns": [{ "descricao": "Somou as massas em vez de descontar o béquer.", "resposta": { "valor": 117.15, "unidade": "g" } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lab-medidas-q3", "temaId": "lab-medidas", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -60,7 +60,7 @@
       "resolucaoPassoAPasso": ["O balão volumétrico tem um traço de aferição que marca um volume exato.", "Dissolve-se o soluto e completa-se com água até o traço."],
       "dica": "Precisa de um volume exato, não aproximado.",
       "errosComuns": [{ "descricao": "A graduação do béquer é aproximada.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lab-epis-normas-q1", "temaId": "lab-epis-normas", "etapa": "ef-6", "dificuldade": 1, "tipo": "multipla-escolha",
@@ -70,7 +70,7 @@
       "resolucaoPassoAPasso": ["EPI é usado pela própria pessoa: óculos, jaleco, luvas.", "Capela, chuveiro e extintor protegem o grupo todo: são equipamentos de proteção coletiva (EPC)."],
       "dica": "Individual = vestido ou usado pela pessoa.",
       "errosComuns": [{ "descricao": "A capela protege todos que estão no laboratório: é um EPC.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lab-epis-normas-q2", "temaId": "lab-epis-normas", "etapa": "ef-6", "dificuldade": 1, "tipo": "multipla-escolha",
@@ -80,7 +80,7 @@
       "resolucaoPassoAPasso": ["Cabelo solto pode encostar em chamas e reagentes; calçado aberto deixa os pés expostos.", "Nunca se come, bebe, prova ou cheira diretamente substâncias no laboratório."],
       "dica": "Pense no que pode encostar em chamas e reagentes.",
       "errosComuns": [{ "descricao": "Nunca se prova uma substância no laboratório.", "resposta": "d" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lab-epis-normas-q3", "temaId": "lab-epis-normas", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -90,7 +90,7 @@
       "resolucaoPassoAPasso": ["A diluição rápida com muita água é a medida mais importante.", "Não se tenta neutralizar no olho, porque a reação pode piorar a lesão.", "Depois da lavagem, o responsável encaminha para atendimento médico."],
       "dica": "Água em abundância, imediatamente.",
       "errosComuns": [{ "descricao": "Tentar neutralizar no olho pode causar uma lesão ainda maior.", "resposta": "c" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lab-rotulagem-ghs-q1", "temaId": "lab-rotulagem-ghs", "etapa": "ef-9", "dificuldade": 1, "tipo": "associacao",
@@ -101,7 +101,7 @@
       "resolucaoPassoAPasso": ["O GHS usa pictogramas padronizados no mundo todo, em losangos de borda vermelha.", "Chama: inflamável. Gotas corroendo: corrosivo. Caveira: tóxico. Árvore e peixe: perigoso ao ambiente aquático."],
       "dica": "Cada desenho representa o efeito do perigo.",
       "errosComuns": [{ "descricao": "Confundir corrosivo com tóxico: o pictograma de corrosão mostra gotas danificando a mão e a superfície." }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lab-rotulagem-ghs-q2", "temaId": "lab-rotulagem-ghs", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -111,7 +111,7 @@
       "resolucaoPassoAPasso": ["A FDS reúne identificação, perigos, primeiros socorros, combate a incêndio, armazenamento, EPIs e descarte.", "O rótulo traz um resumo; a FDS traz os detalhes."],
       "dica": "É um documento de segurança do fabricante.",
       "errosComuns": [{ "descricao": "Nunca se cheira um reagente para identificá-lo.", "resposta": "d" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lab-rotulagem-ghs-q3", "temaId": "lab-rotulagem-ghs", "etapa": "tecnico", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -121,7 +121,7 @@
       "resolucaoPassoAPasso": ["O GHS usa duas palavras de advertência para indicar a gravidade.", "“Perigo” é para as categorias mais severas; “Atenção”, para as menos severas."],
       "dica": "Uma é mais forte que a outra.",
       "errosComuns": [{ "descricao": "A hierarquia é a inversa: “Perigo” é a mais grave.", "resposta": "c" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lab-residuos-q1", "temaId": "lab-residuos", "etapa": "em-1", "dificuldade": 1, "tipo": "multipla-escolha",
@@ -131,7 +131,7 @@
       "resolucaoPassoAPasso": ["Metais pesados não são removidos no tratamento comum de esgoto e contaminam o ambiente.", "Os resíduos devem ser separados, rotulados e encaminhados para tratamento adequado."],
       "dica": "Diluir não elimina o metal.",
       "errosComuns": [{ "descricao": "Diluir na pia não elimina o metal pesado; ele chega aos rios.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lab-residuos-q2", "temaId": "lab-residuos", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -141,7 +141,7 @@
       "resolucaoPassoAPasso": ["Ácidos com bases, oxidantes com orgânicos e outros pares incompatíveis podem reagir de forma perigosa.", "Além disso, misturas complexas são mais difíceis e caras de tratar."],
       "dica": "Pense em reações inesperadas dentro do frasco.",
       "errosComuns": [{ "descricao": "Misturar resíduos incompatíveis pode causar reações perigosas.", "resposta": "d" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lab-residuos-q3", "temaId": "lab-residuos", "etapa": "tecnico", "dificuldade": 2, "tipo": "ordenacao",
@@ -152,7 +152,7 @@
       "resolucaoPassoAPasso": ["A prioridade é gerar menos resíduo, ainda no planejamento.", "O que for gerado deve ser separado por compatibilidade.", "Em seguida, rotulado e armazenado com segurança.", "Por fim, encaminhado para tratamento adequado."],
       "dica": "Prevenir vem antes de tratar.",
       "errosComuns": [{ "descricao": "Deixar a redução para o fim: ela é a primeira etapa, ainda no planejamento." }],
-      "revisado": false
+      "revisado": true
     }
   ]
 }

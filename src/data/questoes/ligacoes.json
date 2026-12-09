@@ -9,7 +9,7 @@
       "resolucaoPassoAPasso": ["Os gases nobres, com 8 elétrons na última camada (o hélio tem 2), são muito estáveis.", "Os outros átomos ganham, perdem ou compartilham elétrons até chegar a essa configuração."],
       "dica": "Pense nos gases nobres, que quase não reagem.",
       "errosComuns": [{ "descricao": "Nas ligações químicas mudam os elétrons; o núcleo não se altera.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lig-regra-octeto-q2", "temaId": "lig-regra-octeto", "etapa": "ef-9", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -19,7 +19,7 @@
       "resolucaoPassoAPasso": ["Faltam 2 elétrons para o oxigênio chegar a 8.", "Ele pode receber 2 elétrons (formando \\ce{O^{2-}}) ou compartilhar 2 pares, como na água."],
       "dica": "Quantos elétrons faltam para 8?",
       "errosComuns": [{ "descricao": "Perder 6 elétrons exigiria muita energia; é mais fácil ganhar 2.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lig-regra-octeto-q3", "temaId": "lig-regra-octeto", "etapa": "em-1", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -29,7 +29,7 @@
       "resolucaoPassoAPasso": ["O boro tem 3 elétrons de valência e faz 3 ligações com o flúor.", "Ele fica com só 6 elétrons ao redor: octeto incompleto.", "Em \\ce{CH4}, \\ce{H2O} e \\ce{NH3}, o átomo central tem 8 elétrons; o hidrogênio fica com 2, como o hélio."],
       "dica": "Conte os elétrons ao redor do átomo central.",
       "errosComuns": [{ "descricao": "No \\ce{CH4} o carbono tem 8 elétrons; o hidrogênio segue a regra do dueto (2 elétrons).", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lig-ionica-q1", "temaId": "lig-ionica", "etapa": "ef-9", "dificuldade": 2, "tipo": "nomenclatura", "direcao": "nome-para-formula",
@@ -38,7 +38,7 @@
       "resolucaoPassoAPasso": ["O composto é neutro: a carga total dos íons deve dar zero.", "Um \\ce{Ca^{2+}} (+2) precisa de dois \\ce{Cl-} (−1 cada).", "Fórmula: \\ce{CaCl2}."],
       "dica": "Quantos \\ce{Cl-} equilibram a carga de um \\ce{Ca^{2+}}?",
       "errosComuns": [{ "descricao": "Uniu um íon de cada: a carga total ficaria +1.", "resposta": "CaCl" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lig-ionica-q2", "temaId": "lig-ionica", "etapa": "em-1", "dificuldade": 2, "tipo": "nomenclatura", "direcao": "nome-para-formula",
@@ -47,7 +47,7 @@
       "resolucaoPassoAPasso": ["As cargas precisam se anular: o menor múltiplo comum de 3 e 2 é 6.", "Dois \\ce{Al^{3+}} dão +6; três \\ce{O^{2-}} dão −6.", "Fórmula: \\ce{Al2O3}."],
       "dica": "Cruze as cargas: a carga de um íon vira o índice do outro.",
       "errosComuns": [{ "descricao": "Uniu um íon de cada: as cargas (+3 e −2) não se anulam.", "resposta": "AlO" }, { "descricao": "Trocou os índices: \\ce{Al3O2} teria carga +5.", "resposta": "Al3O2" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lig-ionica-q3", "temaId": "lig-ionica", "etapa": "ef-9", "dificuldade": 1, "tipo": "multipla-escolha",
@@ -57,7 +57,7 @@
       "resolucaoPassoAPasso": ["Metais perdem elétrons com facilidade e ametais os recebem.", "Formam-se cátions e ânions, que se atraem: ligação iônica."],
       "dica": "Quem tende a perder e quem tende a ganhar elétrons?",
       "errosComuns": [{ "descricao": "Compartilhamento entre ametais é a ligação covalente.", "resposta": "b" }, { "descricao": "Entre metais ocorre a ligação metálica.", "resposta": "c" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lig-covalente-q1", "temaId": "lig-covalente", "etapa": "ef-9", "dificuldade": 1, "tipo": "multipla-escolha",
@@ -67,7 +67,7 @@
       "resolucaoPassoAPasso": ["Os dois átomos são iguais e têm 7 elétrons de valência; a nenhum interessa perder elétrons.", "Cada um compartilha um elétron, e o par compartilhado completa o octeto dos dois: ligação covalente simples."],
       "dica": "Dois átomos iguais: nenhum consegue tirar o elétron do outro.",
       "errosComuns": [{ "descricao": "Transferência de elétrons forma íons, o que é a ligação iônica.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lig-covalente-q2", "temaId": "lig-covalente", "etapa": "em-1", "dificuldade": 2, "tipo": "numerica",
@@ -77,7 +77,7 @@
       "resolucaoPassoAPasso": ["Cada nitrogênio tem 5 elétrons de valência e precisa de 3 para chegar a 8.", "Os dois átomos compartilham 3 pares: ligação tripla (N≡N)."],
       "dica": "Quantos elétrons faltam a cada nitrogênio?",
       "errosComuns": [{ "descricao": "Uma ligação simples deixaria cada nitrogênio com só 6 elétrons.", "resposta": { "valor": 1 } }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lig-covalente-q3", "temaId": "lig-covalente", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -87,7 +87,7 @@
       "resolucaoPassoAPasso": ["O carbono faz uma ligação dupla com cada oxigênio.", "Duas ligações duplas equivalem a 4 ligações (4 pares compartilhados).", "Isso completa o octeto do carbono, que é tetravalente."],
       "dica": "Cada traço da fórmula estrutural é uma ligação.",
       "errosComuns": [{ "descricao": "Contou os átomos ligados ao carbono, não as ligações.", "resposta": "a" }, { "descricao": "Contou os elétrons compartilhados em vez das ligações.", "resposta": "d" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lig-metalica-q1", "temaId": "lig-metalica", "etapa": "em-1", "dificuldade": 1, "tipo": "multipla-escolha",
@@ -97,7 +97,7 @@
       "resolucaoPassoAPasso": ["Os metais perdem facilmente os elétrons de valência.", "Esses elétrons ficam livres e se movem entre os cátions, mantendo-os unidos."],
       "dica": "De onde vem o nome mar de elétrons?",
       "errosComuns": [{ "descricao": "Cátions e ânions alternados descrevem um composto iônico.", "resposta": "c" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lig-metalica-q2", "temaId": "lig-metalica", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -107,7 +107,7 @@
       "resolucaoPassoAPasso": ["Corrente elétrica é movimento de cargas.", "Nos metais, os elétrons livres se deslocam quando há uma diferença de potencial."],
       "dica": "Corrente elétrica precisa de cargas que possam se mover.",
       "errosComuns": [{ "descricao": "Íons livres explicam a condução em soluções e sais fundidos, não nos metais sólidos.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lig-metalica-q3", "temaId": "lig-metalica", "etapa": "em-1", "dificuldade": 2, "tipo": "associacao",
@@ -118,7 +118,7 @@
       "resolucaoPassoAPasso": ["Bronze: cobre com estanho.", "Latão: cobre com zinco.", "Aço: ferro com pequena quantidade de carbono."],
       "dica": "Bronze e latão têm cobre; o aço tem ferro.",
       "errosComuns": [{ "descricao": "Trocar bronze e latão: o latão é o que tem zinco." }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lig-propriedades-compostos-q1", "temaId": "lig-propriedades-compostos", "etapa": "em-1", "dificuldade": 2, "tipo": "associacao",
@@ -129,7 +129,7 @@
       "resolucaoPassoAPasso": ["\\ce{NaCl}: metal e ametal, íons. Água: moléculas com ligações covalentes.", "Ferro: ligação metálica.", "Diamante: cada carbono ligado covalentemente a outros quatro, numa rede gigante, sem moléculas separadas."],
       "dica": "O diamante não é formado por moléculas pequenas.",
       "errosComuns": [{ "descricao": "Classificar o diamante como molecular: ele é uma rede covalente contínua." }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lig-propriedades-compostos-q2", "temaId": "lig-propriedades-compostos", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -139,7 +139,7 @@
       "resolucaoPassoAPasso": ["Ponto de fusão alto indica atrações fortes.", "Conduzir só quando fundido ou dissolvido indica íons que ficam livres nessas condições.", "É o comportamento típico de um composto iônico."],
       "dica": "Quando os íons ficam livres para se mover?",
       "errosComuns": [{ "descricao": "Metais conduzem também no estado sólido.", "resposta": "c" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lig-propriedades-compostos-q3", "temaId": "lig-propriedades-compostos", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -149,7 +149,7 @@
       "resolucaoPassoAPasso": ["Conduzir exige cargas em movimento.", "No retículo cristalino, os íons só vibram em suas posições.", "Na água, os íons se separam e passam a se mover."],
       "dica": "Onde os íons conseguem se movimentar?",
       "errosComuns": [{ "descricao": "A água pura conduz muito pouco; quem conduz são os íons dissolvidos.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lig-vsepr-q1", "temaId": "lig-vsepr", "etapa": "em-1", "dificuldade": 3, "tipo": "associacao",
@@ -160,7 +160,7 @@
       "resolucaoPassoAPasso": ["Conte as regiões de elétrons ao redor do átomo central (ligações e pares não ligantes).", "\\ce{CO2}: 2 regiões, linear. \\ce{BF3}: 3 regiões sem par livre, trigonal plana. \\ce{CH4}: 4 regiões sem par livre, tetraédrica.", "\\ce{NH3}: 4 regiões com 1 par livre, piramidal. \\ce{H2O}: 4 regiões com 2 pares livres, angular."],
       "dica": "Pares não ligantes no átomo central também ocupam espaço.",
       "errosComuns": [{ "descricao": "Achar a água linear por ter só dois hidrogênios: os pares livres do oxigênio dobram a molécula." }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lig-vsepr-q2", "temaId": "lig-vsepr", "etapa": "em-1", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -170,7 +170,7 @@
       "resolucaoPassoAPasso": ["O oxigênio tem 4 regiões de elétrons: 2 ligações e 2 pares não ligantes.", "As 4 regiões se afastam ao máximo (arranjo tetraédrico).", "Vendo só os átomos, a molécula fica angular, com cerca de 104,5°."],
       "dica": "Conte os pares de elétrons do oxigênio que não fazem ligação.",
       "errosComuns": [{ "descricao": "As ligações O–H são covalentes polares, não iônicas.", "resposta": "c" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lig-vsepr-q3", "temaId": "lig-vsepr", "etapa": "em-1", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -180,7 +180,7 @@
       "resolucaoPassoAPasso": ["O enxofre está ligado a 3 oxigênios e não tem par livre: 3 regiões de elétrons.", "Três regiões se afastam ao máximo num plano, a 120°: trigonal plana."],
       "dica": "Três regiões sem par livre.",
       "errosComuns": [{ "descricao": "A geometria piramidal exige um par não ligante no átomo central, como no \\ce{NH3}.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lig-polaridade-q1", "temaId": "lig-polaridade", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -190,7 +190,7 @@
       "resolucaoPassoAPasso": ["As ligações C=O são polares, porque o oxigênio é mais eletronegativo.", "Como o \\ce{CO2} é linear, os dois polos se cancelam e a molécula é apolar.", "Na água e na amônia, a geometria não cancela os polos."],
       "dica": "A geometria pode fazer as polaridades se cancelarem.",
       "errosComuns": [{ "descricao": "A água é angular: os polos não se cancelam e ela é polar.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lig-polaridade-q2", "temaId": "lig-polaridade", "etapa": "em-1", "dificuldade": 2, "tipo": "associacao",
@@ -201,7 +201,7 @@
       "resolucaoPassoAPasso": ["\\ce{H2}: átomos iguais, ligação apolar.", "\\ce{HCl}: o cloro é mais eletronegativo, molécula polar.", "\\ce{CH4}: tetraédrica e simétrica, apolar.", "\\ce{H2O}: angular, polar."],
       "dica": "Veja a diferença de eletronegatividade e a simetria da molécula.",
       "errosComuns": [{ "descricao": "Achar que o metano é polar: as ligações C–H são pouco polares e a molécula é simétrica." }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lig-polaridade-q3", "temaId": "lig-polaridade", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -211,7 +211,7 @@
       "resolucaoPassoAPasso": ["O átomo mais eletronegativo atrai mais o par compartilhado.", "O cloro é bem mais eletronegativo que o hidrogênio: fica com δ−, e o hidrogênio com δ+."],
       "dica": "Quem puxa mais o par de elétrons?",
       "errosComuns": [{ "descricao": "Divisão igual só ocorre entre átomos de mesma eletronegatividade.", "resposta": "c" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lig-hibridizacao-q1", "temaId": "lig-hibridizacao", "etapa": "em-3", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -221,7 +221,7 @@
       "resolucaoPassoAPasso": ["O carbono faz 4 ligações simples, iguais, apontando para os vértices de um tetraedro.", "Para isso, combina 1 orbital s e 3 orbitais p em 4 orbitais híbridos sp³."],
       "dica": "Quatro ligações simples iguais.",
       "errosComuns": [{ "descricao": "sp² aparece em carbonos com uma ligação dupla.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lig-hibridizacao-q2", "temaId": "lig-hibridizacao", "etapa": "em-3", "dificuldade": 4, "tipo": "multipla-escolha",
@@ -231,7 +231,7 @@
       "resolucaoPassoAPasso": ["Cada carbono faz 3 ligações sigma (2 com H e 1 com C) e 1 ligação pi.", "As 3 sigma usam orbitais híbridos sp²; o orbital p que sobra forma a ligação pi.", "Geometria trigonal plana em torno de cada carbono."],
       "dica": "Conte as ligações sigma de cada carbono.",
       "errosComuns": [{ "descricao": "sp³ é para carbonos só com ligações simples.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lig-hibridizacao-q3", "temaId": "lig-hibridizacao", "etapa": "olimpiadas-quimica", "dificuldade": 4, "tipo": "multipla-escolha",
@@ -241,7 +241,7 @@
       "resolucaoPassoAPasso": ["Toda ligação simples é sigma: as duas C–H somam 2 σ.", "A ligação tripla tem 1 σ e 2 π.", "Total: 3 σ e 2 π."],
       "dica": "Numa ligação múltipla, só uma das ligações é sigma.",
       "errosComuns": [{ "descricao": "Contou a tripla como três ligações pi; uma delas é sigma.", "resposta": "c" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lig-forcas-intermoleculares-q1", "temaId": "lig-forcas-intermoleculares", "etapa": "em-1", "dificuldade": 3, "tipo": "associacao",
@@ -252,7 +252,7 @@
       "resolucaoPassoAPasso": ["\\ce{CH4} é apolar: só dispersão.", "\\ce{HCl} é polar, mas o H está ligado ao Cl, que não é F, O nem N: dipolo-dipolo.", "Em \\ce{H2O} e \\ce{NH3}, o H está ligado a O e N: ligação de hidrogênio."],
       "dica": "Ligação de hidrogênio exige H ligado a F, O ou N.",
       "errosComuns": [{ "descricao": "Achar que o HCl faz ligação de hidrogênio: o cloro não está entre F, O e N." }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lig-forcas-intermoleculares-q2", "temaId": "lig-forcas-intermoleculares", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -262,7 +262,7 @@
       "resolucaoPassoAPasso": ["F, O e N são muito eletronegativos e pequenos.", "Eles deixam o H com carga parcial positiva intensa, que é atraída pelo par de elétrons de outra molécula."],
       "dica": "Precisa ser um átomo pequeno e muito eletronegativo.",
       "errosComuns": [{ "descricao": "A ligação C–H é pouco polar e não forma ligações de hidrogênio.", "resposta": "b" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lig-forcas-intermoleculares-q3", "temaId": "lig-forcas-intermoleculares", "etapa": "em-1", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -272,7 +272,7 @@
       "resolucaoPassoAPasso": ["No sólido, cada molécula faz ligações de hidrogênio em direções fixas.", "Isso forma uma estrutura com espaços vazios, que ocupa mais volume que o líquido.", "Mesma massa, mais volume: densidade menor, e o gelo flutua."],
       "dica": "Densidade = massa ÷ volume. O que muda ao congelar?",
       "errosComuns": [{ "descricao": "A massa das moléculas não muda; o que muda é o espaço entre elas.", "resposta": "c" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lig-solubilidade-ebulicao-q1", "temaId": "lig-solubilidade-ebulicao", "etapa": "em-1", "dificuldade": 2, "tipo": "multipla-escolha",
@@ -282,7 +282,7 @@
       "resolucaoPassoAPasso": ["Semelhante dissolve semelhante: substâncias polares se dissolvem em solventes polares.", "O etanol tem o grupo –OH e faz ligações de hidrogênio com a água.", "Óleo, gasolina e iodo são apolares."],
       "dica": "Água é polar e faz ligações de hidrogênio.",
       "errosComuns": [{ "descricao": "O iodo é apolar e se dissolve pouco em água.", "resposta": "d" }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lig-solubilidade-ebulicao-q2", "temaId": "lig-solubilidade-ebulicao", "etapa": "em-1", "dificuldade": 3, "tipo": "ordenacao",
@@ -293,7 +293,7 @@
       "resolucaoPassoAPasso": ["\\ce{CH4}: apolar, só dispersão: a menor (cerca de −162 °C).", "\\ce{H2S}: polar, dipolo-dipolo (cerca de −60 °C).", "\\ce{NH3}: ligações de hidrogênio (cerca de −33 °C).", "\\ce{H2O}: ligações de hidrogênio mais numerosas e intensas (100 °C)."],
       "dica": "Classifique primeiro o tipo de interação de cada uma.",
       "errosComuns": [{ "descricao": "Ordenar pela massa molar: aqui o tipo de interação pesa mais que a massa." }],
-      "revisado": false
+      "revisado": true
     },
     {
       "id": "lig-solubilidade-ebulicao-q3", "temaId": "lig-solubilidade-ebulicao", "etapa": "em-1", "dificuldade": 3, "tipo": "multipla-escolha",
@@ -303,7 +303,7 @@
       "resolucaoPassoAPasso": ["Pela massa, esperaríamos o \\ce{H2S} fervendo a temperatura mais alta.", "Mas a água forma ligações de hidrogênio, bem mais fortes que as interações dipolo-dipolo do \\ce{H2S}.", "É preciso mais energia para separar as moléculas de água."],
       "dica": "Compare o tipo de interação, não só a massa.",
       "errosComuns": [{ "descricao": "Massa molar maior aumentaria a ebulição se as interações fossem do mesmo tipo; aqui não são.", "resposta": "b" }, { "descricao": "O \\ce{H2S} é angular e polar.", "resposta": "d" }],
-      "revisado": false
+      "revisado": true
     }
   ]
 }
