@@ -1,6 +1,7 @@
 import React, { useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
-import { ArchiveRestore, Atom, BookOpenText, Calculator, CircleHelp, Hexagon, Info, Moon, Sun, Trash2, UserRound, X } from 'lucide-react';
+import { ArchiveRestore, Atom, Calculator, Sun, Trash2, X } from 'lucide-react';
+import { BookOpenText, CircleHelp, Hexagon, Info, Moon, UserRound } from './icones';
 import { MENU_MAIS } from '../app/navigation.js';
 import { useTheme } from '../app/ThemeToggle.jsx';
 import { toggleTheme } from '../app/theme.js';

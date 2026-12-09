@@ -1,5 +1,6 @@
 import React, { useSyncExternalStore } from 'react';
-import { Sun, Moon } from 'lucide-react';
+import { Sun } from 'lucide-react';
+import { Moon } from '../components/icones';
 import { getTheme, subscribeTheme, toggleTheme } from './theme.js';
 
 export const useTheme = () => useSyncExternalStore(subscribeTheme, getTheme, getTheme);
