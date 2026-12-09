@@ -110,7 +110,7 @@
       "enunciado": "Qual é a fórmula geral dos alcanos?",
       "alternativas": [{ "id": "a", "texto": "CₙH₂ₙ₊₂" }, { "id": "b", "texto": "CₙH₂ₙ" }, { "id": "c", "texto": "CₙH₂ₙ₋₂" }, { "id": "d", "texto": "CₙHₙ" }],
       "gabarito": "a",
-      "resolucaoPassoAPasso": ["Nos alcanos, todas as ligações são simples e o número de hidrogênios é o máximo possível.", "Ex.: metano \\ce{CH4} (n = 1, 2 × 1 + 2 = 4)."],
+      "resolucaoPassoAPasso": ["Nos alcanos, todas as ligações são simples e o número de hidrogênios é o máximo possível.", "Ex.: metano \\ce{CH4} (*n* = 1, 2 × 1 + 2 = 4)."],
       "dica": "Teste com o metano.",
       "errosComuns": [{ "descricao": "CₙH₂ₙ é a fórmula dos alcenos e dos ciclanos.", "resposta": "b" }],
       "revisado": false
@@ -119,7 +119,7 @@
       "id": "org-hidrocarbonetos-q3", "temaId": "org-hidrocarbonetos", "etapa": "em-3", "dificuldade": 2, "tipo": "nomenclatura", "direcao": "nome-para-formula",
       "enunciado": "Escreva a fórmula molecular do pentano, alcano de cadeia normal com 5 carbonos.",
       "gabarito": { "formula": "C5H12", "nomes": ["pentano"] },
-      "resolucaoPassoAPasso": ["Alcano: CₙH₂ₙ₊₂.", "n = 5: H = 2 × 5 + 2 = 12.", "Fórmula: \\ce{C5H12}."],
+      "resolucaoPassoAPasso": ["Alcano: CₙH₂ₙ₊₂.", "*n* = 5: *H* = 2 × 5 + 2 = 12.", "Fórmula: \\ce{C5H12}."],
       "dica": "Use a fórmula geral dos alcanos.",
       "errosComuns": [{ "descricao": "\\ce{C5H10} é a fórmula de um alceno (ou ciclano) com 5 carbonos.", "resposta": "C5H10" }],
       "revisado": false
@@ -293,7 +293,7 @@
     {
       "id": "org-isomeria-plana-q2", "temaId": "org-isomeria-plana", "etapa": "em-3", "dificuldade": 3, "tipo": "multipla-escolha",
       "enunciado": "O propanal e a propanona, ambos \\ce{C3H6O}, são isômeros de:",
-      "alternativas": [{ "id": "a", "texto": "Função" }, { "id": "b", "texto": "Cadeia" }, { "id": "c", "texto": "Posição" }, { "id": "d", "texto": "Geometria (cis-trans)" }],
+      "alternativas": [{ "id": "a", "texto": "Função" }, { "id": "b", "texto": "Cadeia" }, { "id": "c", "texto": "Posição" }, { "id": "d", "texto": "Geometria (*cis*-*trans*)" }],
       "gabarito": "a",
       "resolucaoPassoAPasso": ["Os dois têm a mesma fórmula molecular.", "Um é aldeído e o outro é cetona: funções diferentes."],
       "dica": "Eles pertencem à mesma função orgânica?",
@@ -312,32 +312,32 @@
     },
     {
       "id": "org-isomeria-geometrica-q1", "temaId": "org-isomeria-geometrica", "etapa": "em-3", "dificuldade": 3, "tipo": "multipla-escolha",
-      "enunciado": "Qual destes compostos apresenta isomeria geométrica (cis-trans)?",
+      "enunciado": "Qual destes compostos apresenta isomeria geométrica (*cis*-*trans*)?",
       "alternativas": [{ "id": "a", "texto": "But-2-eno (CH₃–CH=CH–CH₃)" }, { "id": "b", "texto": "But-1-eno (CH₂=CH–CH₂–CH₃)" }, { "id": "c", "texto": "Propeno (CH₂=CH–CH₃)" }, { "id": "d", "texto": "Eteno (CH₂=CH₂)" }],
       "gabarito": "a",
-      "resolucaoPassoAPasso": ["Cada carbono da dupla precisa ter dois ligantes diferentes entre si.", "No but-2-eno, cada carbono da dupla tem H e CH₃: há isômeros cis e trans.", "Nos outros, um carbono da dupla tem dois H."],
+      "resolucaoPassoAPasso": ["Cada carbono da dupla precisa ter dois ligantes diferentes entre si.", "No but-2-eno, cada carbono da dupla tem H e CH₃: há isômeros *cis* e *trans*.", "Nos outros, um carbono da dupla tem dois H."],
       "dica": "Algum carbono da dupla tem dois ligantes iguais?",
-      "errosComuns": [{ "descricao": "No but-1-eno, o carbono 1 tem dois hidrogênios: não há cis-trans.", "resposta": "b" }],
+      "errosComuns": [{ "descricao": "No but-1-eno, o carbono 1 tem dois hidrogênios: não há *cis*-*trans*.", "resposta": "b" }],
       "revisado": false
     },
     {
       "id": "org-isomeria-geometrica-q2", "temaId": "org-isomeria-geometrica", "etapa": "em-3", "dificuldade": 3, "tipo": "multipla-escolha",
-      "enunciado": "Para um alceno ter isomeria cis-trans, é preciso que:",
+      "enunciado": "Para um alceno ter isomeria *cis*-*trans*, é preciso que:",
       "alternativas": [{ "id": "a", "texto": "Cada carbono da ligação dupla tenha dois ligantes diferentes entre si" }, { "id": "b", "texto": "A molécula tenha um carbono quiral" }, { "id": "c", "texto": "A cadeia seja ramificada" }, { "id": "d", "texto": "Haja um anel aromático" }],
       "gabarito": "a",
-      "resolucaoPassoAPasso": ["A ligação dupla impede a rotação.", "Se cada carbono da dupla tiver ligantes diferentes, há dois arranjos espaciais distintos: cis e trans."],
+      "resolucaoPassoAPasso": ["A ligação dupla impede a rotação.", "Se cada carbono da dupla tiver ligantes diferentes, há dois arranjos espaciais distintos: *cis* e *trans*."],
       "dica": "A dupla trava a rotação; o que mais é necessário?",
       "errosComuns": [{ "descricao": "Carbono quiral é condição da isomeria óptica.", "resposta": "b" }],
       "revisado": false
     },
     {
       "id": "org-isomeria-geometrica-q3", "temaId": "org-isomeria-geometrica", "etapa": "em-3", "dificuldade": 2, "tipo": "multipla-escolha",
-      "enunciado": "No cis-but-2-eno, os grupos metil (CH₃) estão:",
+      "enunciado": "No *cis*-but-2-eno, os grupos metil (CH₃) estão:",
       "alternativas": [{ "id": "a", "texto": "Do mesmo lado da ligação dupla" }, { "id": "b", "texto": "Em lados opostos da ligação dupla" }, { "id": "c", "texto": "No mesmo carbono" }, { "id": "d", "texto": "Fora da molécula" }],
       "gabarito": "a",
       "resolucaoPassoAPasso": ["Cis: ligantes iguais do mesmo lado da dupla.", "Trans: em lados opostos."],
-      "dica": "Cis = mesmo lado; trans = lados opostos.",
-      "errosComuns": [{ "descricao": "Lados opostos caracterizam o isômero trans.", "resposta": "b" }],
+      "dica": "*Cis* = mesmo lado; *trans* = lados opostos.",
+      "errosComuns": [{ "descricao": "Lados opostos caracterizam o isômero *trans*.", "resposta": "b" }],
       "revisado": false
     },
     {
@@ -364,7 +364,7 @@
     {
       "id": "org-isomeria-optica-q3", "temaId": "org-isomeria-optica", "etapa": "em-3", "dificuldade": 3, "tipo": "multipla-escolha",
       "enunciado": "Uma mistura racêmica é:",
-      "alternativas": [{ "id": "a", "texto": "Uma mistura com quantidades iguais de dois enantiômeros, sem atividade óptica" }, { "id": "b", "texto": "Um isômero que desvia a luz para a direita" }, { "id": "c", "texto": "Uma mistura de isômeros cis e trans" }, { "id": "d", "texto": "Um composto sem carbono quiral" }],
+      "alternativas": [{ "id": "a", "texto": "Uma mistura com quantidades iguais de dois enantiômeros, sem atividade óptica" }, { "id": "b", "texto": "Um isômero que desvia a luz para a direita" }, { "id": "c", "texto": "Uma mistura de isômeros *cis* e *trans*" }, { "id": "d", "texto": "Um composto sem carbono quiral" }],
       "gabarito": "a",
       "resolucaoPassoAPasso": ["Cada enantiômero desvia a luz polarizada num sentido, com o mesmo ângulo.", "Em quantidades iguais, os desvios se anulam: a mistura é opticamente inativa."],
       "dica": "Os desvios dos dois enantiômeros se cancelam.",
@@ -528,7 +528,7 @@
       "itens": [{ "id": "eteno", "texto": "Eteno" }, { "id": "vinila", "texto": "Cloreto de vinila" }, { "id": "estireno", "texto": "Estireno" }, { "id": "propeno", "texto": "Propeno" }],
       "opcoes": [{ "id": "pe", "texto": "Polietileno" }, { "id": "pvc", "texto": "PVC" }, { "id": "ps", "texto": "Poliestireno" }, { "id": "pp", "texto": "Polipropileno" }],
       "gabarito": { "eteno": "pe", "vinila": "pvc", "estireno": "ps", "propeno": "pp" },
-      "resolucaoPassoAPasso": ["O nome do polímero costuma ser 'poli' + nome do monômero.", "Eteno → polietileno; propeno → polipropileno; estireno → poliestireno.", "Cloreto de vinila → policloreto de vinila (PVC)."],
+      "resolucaoPassoAPasso": ["O nome do polímero costuma ser “poli” + nome do monômero.", "Eteno → polietileno; propeno → polipropileno; estireno → poliestireno.", "Cloreto de vinila → policloreto de vinila (PVC)."],
       "dica": "Poli + nome do monômero.",
       "errosComuns": [{ "descricao": "Confundir polietileno e polipropileno: o propeno tem um carbono a mais." }],
       "revisado": false
@@ -569,8 +569,8 @@
       "alternativas": [{ "id": "a", "texto": "Poliéster" }, { "id": "b", "texto": "Poliamida" }, { "id": "c", "texto": "Polietileno" }, { "id": "d", "texto": "Polissacarídeo" }],
       "gabarito": "a",
       "resolucaoPassoAPasso": ["PET significa poli(tereftalato de etileno).", "Ele se forma pela reação entre um diácido e um diálcool, com ligações éster: é um poliéster de condensação."],
-      "dica": "O nome tem 'tereftalato', um sal ou éster de ácido.",
-      "errosComuns": [{ "descricao": "Apesar do 'etileno' no nome, o PET não é polietileno: é um poliéster.", "resposta": "c" }],
+      "dica": "O nome tem “tereftalato”, um sal ou éster de ácido.",
+      "errosComuns": [{ "descricao": "Apesar do “etileno” no nome, o PET não é polietileno: é um poliéster.", "resposta": "c" }],
       "revisado": false
     },
     {

@@ -98,7 +98,7 @@
       "enunciado": "Um átomo tem 17 prótons e 18 nêutrons. Qual é o seu número de massa?",
       "gabarito": { "valor": 35, "unidade": null, "tolerancia": { "absoluta": 0 } },
       "verificacao": "17 + 18",
-      "resolucaoPassoAPasso": ["O número de massa (A) é a soma de prótons e nêutrons, as partículas do núcleo.", "A = 17 + 18 = 35."],
+      "resolucaoPassoAPasso": ["O número de massa (A) é a soma de prótons e nêutrons, as partículas do núcleo.", "*A* = 17 + 18 = 35."],
       "dica": "O número de massa conta as partículas do núcleo.",
       "errosComuns": [{ "descricao": "Subtraiu em vez de somar.", "resposta": { "valor": 1 } }],
       "revisado": false
@@ -108,9 +108,9 @@
       "enunciado": "Quantos nêutrons tem o átomo de ferro-56 (número atômico 26)?",
       "gabarito": { "valor": 30, "unidade": null, "tolerancia": { "absoluta": 0 } },
       "verificacao": "56 - 26",
-      "resolucaoPassoAPasso": ["Ferro-56 significa número de massa A = 56.", "Nêutrons = A − Z = 56 − 26 = 30."],
+      "resolucaoPassoAPasso": ["Ferro-56 significa número de massa *A* = 56.", "Nêutrons = *A* − *Z* = 56 − 26 = 30."],
       "dica": "Nêutrons = número de massa − número atômico.",
-      "errosComuns": [{ "descricao": "Somou A e Z em vez de subtrair.", "resposta": { "valor": 82 } }],
+      "errosComuns": [{ "descricao": "Somou *A* e *Z* em vez de subtrair.", "resposta": { "valor": 82 } }],
       "revisado": false
     },
     {
@@ -129,8 +129,8 @@
       "enunciado": "Prótio, deutério e trítio têm 1 próton cada e números de massa 1, 2 e 3. Eles são:",
       "alternativas": [{ "id": "a", "texto": "Isótopos" }, { "id": "b", "texto": "Isóbaros" }, { "id": "c", "texto": "Isótonos" }, { "id": "d", "texto": "Alótropos" }],
       "gabarito": "a",
-      "resolucaoPassoAPasso": ["Mesmo número de prótons (Z) significa mesmo elemento.", "Átomos do mesmo elemento com números de massa diferentes são isótopos."],
-      "dica": "IsóTOPOS: mesmo lugar (topos) na tabela, ou seja, mesmo Z.",
+      "resolucaoPassoAPasso": ["Mesmo número de prótons (*Z*) significa mesmo elemento.", "Átomos do mesmo elemento com números de massa diferentes são isótopos."],
+      "dica": "IsóTOPOS: mesmo lugar (topos) na tabela, ou seja, mesmo *Z*.",
       "errosComuns": [{ "descricao": "Alótropos são substâncias simples diferentes do mesmo elemento, não átomos.", "resposta": "d" }],
       "revisado": false
     },
@@ -140,8 +140,8 @@
       "alternativas": [{ "id": "a", "texto": "Isótopos" }, { "id": "b", "texto": "Isóbaros" }, { "id": "c", "texto": "Isótonos" }, { "id": "d", "texto": "Isoeletrônicos" }],
       "gabarito": "b",
       "resolucaoPassoAPasso": ["Os dois têm número de massa 40 e números atômicos diferentes.", "Mesmo número de massa e elementos diferentes: isóbaros."],
-      "dica": "Compare Z e A dos dois átomos.",
-      "errosComuns": [{ "descricao": "Isótopos têm o mesmo Z, e aqui os números atômicos são diferentes.", "resposta": "a" }, { "descricao": "Isótonos têm o mesmo número de nêutrons: aqui são 21 e 20.", "resposta": "c" }],
+      "dica": "Compare *Z* e *A* dos dois átomos.",
+      "errosComuns": [{ "descricao": "Isótopos têm o mesmo *Z*, e aqui os números atômicos são diferentes.", "resposta": "a" }, { "descricao": "Isótonos têm o mesmo número de nêutrons: aqui são 21 e 20.", "resposta": "c" }],
       "revisado": false
     },
     {
@@ -149,7 +149,7 @@
       "enunciado": "O átomo X tem número atômico 20 e número de massa 42. O átomo Y é isótono de X e tem número atômico 21. Qual é o número de massa de Y?",
       "gabarito": { "valor": 43, "unidade": null, "tolerancia": { "absoluta": 0 } },
       "verificacao": "21 + (42 - 20)",
-      "resolucaoPassoAPasso": ["Isótonos têm o mesmo número de nêutrons.", "Nêutrons de X: 42 − 20 = 22.", "Y tem 21 prótons e 22 nêutrons: A = 21 + 22 = 43."],
+      "resolucaoPassoAPasso": ["Isótonos têm o mesmo número de nêutrons.", "Nêutrons de X: 42 − 20 = 22.", "Y tem 21 prótons e 22 nêutrons: *A* = 21 + 22 = 43."],
       "dica": "Comece calculando os nêutrons de X.",
       "errosComuns": [{ "descricao": "Manteve o mesmo número de massa, como se fossem isóbaros.", "resposta": { "valor": 42 } }],
       "revisado": false
@@ -270,38 +270,38 @@
       "alternativas": [{ "id": "a", "texto": "4s² 4p⁵, com 7 elétrons" }, { "id": "b", "texto": "3d¹⁰ 4p⁵, com 15 elétrons" }, { "id": "c", "texto": "4p⁵, com 5 elétrons" }, { "id": "d", "texto": "3d¹⁰, com 10 elétrons" }],
       "gabarito": "a",
       "resolucaoPassoAPasso": ["Distribuição: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p⁵.", "A camada mais externa é a 4: 4s² 4p⁵.", "O 3d pertence à camada 3, que não é a de valência. Total: 7 elétrons."],
-      "dica": "A camada de valência é a de maior número (n), não o último subnível preenchido.",
+      "dica": "A camada de valência é a de maior número (*n*), não o último subnível preenchido.",
       "errosComuns": [{ "descricao": "O 4s também pertence à camada 4 e entra na conta.", "resposta": "c" }, { "descricao": "O 3d é da camada 3, não da camada de valência.", "resposta": "b" }],
       "revisado": false
     },
     {
       "id": "atom-numeros-quanticos-q1", "temaId": "atom-numeros-quanticos", "etapa": "em-1", "dificuldade": 3, "tipo": "multipla-escolha",
-      "enunciado": "O número quântico secundário (azimutal) l = 2 corresponde a qual subnível?",
+      "enunciado": "O número quântico secundário (azimutal) *l* = 2 corresponde a qual subnível?",
       "alternativas": [{ "id": "a", "texto": "s" }, { "id": "b", "texto": "p" }, { "id": "c", "texto": "d" }, { "id": "d", "texto": "f" }],
       "gabarito": "c",
-      "resolucaoPassoAPasso": ["A correspondência é: l = 0 → s; l = 1 → p; l = 2 → d; l = 3 → f.", "Logo, l = 2 é o subnível d."],
+      "resolucaoPassoAPasso": ["A correspondência é: *l* = 0 → s; *l* = 1 → p; *l* = 2 → d; *l* = 3 → f.", "Logo, *l* = 2 é o subnível d."],
       "dica": "Comece a contar do zero: s, p, d, f.",
-      "errosComuns": [{ "descricao": "Começou a contar do 1; o subnível s tem l = 0.", "resposta": "b" }],
+      "errosComuns": [{ "descricao": "Começou a contar do 1; o subnível s tem *l* = 0.", "resposta": "b" }],
       "revisado": false
     },
     {
       "id": "atom-numeros-quanticos-q2", "temaId": "atom-numeros-quanticos", "etapa": "olimpiadas-quimica", "dificuldade": 3, "tipo": "numerica",
-      "enunciado": "Quantos orbitais existem num subnível com número quântico secundário l = 3?",
+      "enunciado": "Quantos orbitais existem num subnível com número quântico secundário *l* = 3?",
       "gabarito": { "valor": 7, "unidade": null, "tolerancia": { "absoluta": 0 } },
       "verificacao": "2 * 3 + 1",
-      "resolucaoPassoAPasso": ["O número quântico magnético m vai de −l a +l.", "Para l = 3: m = −3, −2, −1, 0, +1, +2, +3.", "São 2l + 1 = 7 orbitais (o subnível f)."],
-      "dica": "Conte os valores possíveis de m.",
-      "errosComuns": [{ "descricao": "Usou 2l e esqueceu o valor m = 0.", "resposta": { "valor": 6 } }],
+      "resolucaoPassoAPasso": ["O número quântico magnético *m* vai de −*l* a +*l*.", "Para *l* = 3: *m* = −3, −2, −1, 0, +1, +2, +3.", "São 2l + 1 = 7 orbitais (o subnível f)."],
+      "dica": "Conte os valores possíveis de *m*.",
+      "errosComuns": [{ "descricao": "Usou 2*l* e esqueceu o valor *m* = 0.", "resposta": { "valor": 6 } }],
       "revisado": false
     },
     {
       "id": "atom-numeros-quanticos-q3", "temaId": "atom-numeros-quanticos", "etapa": "em-1", "dificuldade": 3, "tipo": "multipla-escolha",
-      "enunciado": "Qual destes conjuntos de números quânticos (n, l, m) é impossível?",
+      "enunciado": "Qual destes conjuntos de números quânticos (*n*, *l*, *m*) é impossível?",
       "alternativas": [{ "id": "a", "texto": "(2, 1, 0)" }, { "id": "b", "texto": "(3, 2, −2)" }, { "id": "c", "texto": "(2, 2, 1)" }, { "id": "d", "texto": "(1, 0, 0)" }],
       "gabarito": "c",
-      "resolucaoPassoAPasso": ["Regras: l vai de 0 até n − 1; m vai de −l até +l.", "Em (2, 2, 1), l = 2 não é permitido para n = 2 (o máximo é l = 1).", "Os outros conjuntos obedecem às regras."],
-      "dica": "Qual é o maior l permitido para cada n?",
-      "errosComuns": [{ "descricao": "Para l = 2, m pode ir de −2 a +2; o conjunto (3, 2, −2) é possível.", "resposta": "b" }],
+      "resolucaoPassoAPasso": ["Regras: *l* vai de 0 até *n* − 1; *m* vai de −*l* até +*l*.", "Em (2, 2, 1), *l* = 2 não é permitido para *n* = 2 (o máximo é *l* = 1).", "Os outros conjuntos obedecem às regras."],
+      "dica": "Qual é o maior *l* permitido para cada *n*?",
+      "errosComuns": [{ "descricao": "Para *l* = 2, *m* pode ir de −2 a +2; o conjunto (3, 2, −2) é possível.", "resposta": "b" }],
       "revisado": false
     }
   ]

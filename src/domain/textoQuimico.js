@@ -116,3 +116,88 @@ export const extractCe = (text) => splitCe(text).filter((part) => part.tipo === 
 
 // Versão em texto puro (para leitores de tela e buscas): índices e expoentes viram texto comum.
 export const chemPlainText = (text) => parseChemText(text).map((segment) => segment.valor).join('');
+
+// Texto de estudo com marcação leve (guia de ênfase no README, "Banco de questões"):
+//   \ce{...}   fórmula ou equação química (mhchem)
+//   \(...\)    expressão matemática: grandezas, potências, frações (KaTeX)
+//   **termo**  negrito: termo-chave onde é definido e negação no enunciado ("**não**")
+//   *termo*    itálico: grandeza ou variável no texto, termo estrangeiro, nome científico
+//   \*         asterisco literal (ex.: carbono quiral C\*)
+const lerRico = (text) => {
+  const parts = [];
+  const source = String(text ?? '');
+  let forte = false;
+  let enfase = false;
+  let mathAberto = false;
+  let buffer = '';
+  const add = (tipo, valor) => parts.push({ tipo, valor, ...(forte && { forte: true }), ...(enfase && { enfase: true }) });
+  const flush = () => {
+    if (buffer) add('texto', buffer);
+    buffer = '';
+  };
+  let index = 0;
+  while (index < source.length) {
+    if (source.startsWith('\\ce{', index)) {
+      const end = closingBrace(source, index + 3);
+      if (end !== -1) {
+        flush();
+        add('ce', source.slice(index + 4, end));
+        index = end + 1;
+        continue;
+      }
+    }
+    if (source.startsWith('\\(', index)) {
+      const end = source.indexOf('\\)', index + 2);
+      if (end !== -1) {
+        flush();
+        add('math', source.slice(index + 2, end));
+        index = end + 2;
+        continue;
+      }
+      mathAberto = true;
+    }
+    if (source.startsWith('\\*', index)) {
+      buffer += '*';
+      index += 2;
+      continue;
+    }
+    if (source.startsWith('**', index)) {
+      flush();
+      forte = !forte;
+      index += 2;
+      continue;
+    }
+    if (source[index] === '*') {
+      flush();
+      enfase = !enfase;
+      index += 1;
+      continue;
+    }
+    buffer += source[index];
+    index += 1;
+  }
+  flush();
+  return { parts, forte, enfase, mathAberto };
+};
+
+// Pedaços { tipo: 'texto' | 'ce' | 'math', valor, forte?, enfase? }. Negrito e itálico
+// podem envolver fórmulas ("**\ce{H2O}**").
+export const splitRico = (text) => lerRico(text).parts;
+
+// Problemas de marcação de um texto: negrito ou itálico sem fechar, \( sem \).
+export const problemasDeMarcacao = (text) => {
+  const { forte, enfase, mathAberto } = lerRico(text);
+  return [
+    mathAberto && '\\( sem \\) de fechamento',
+    forte && 'negrito (**) sem fechar',
+    enfase && 'itálico (*) sem fechar'
+  ].filter(Boolean);
+};
+
+const LETRAS_GREGAS = { Delta: 'Δ', alpha: 'α', beta: 'β', gamma: 'γ', lambda: 'λ', mu: 'μ', pi: 'π', times: '×', cdot: '·' };
+
+// Versão sem marcação, para onde o texto não pode ter formatação (opções de <select>,
+// rótulos para leitores de tela): fórmulas ficam como escritas, sem \ce{} nem \(\).
+export const textoSimples = (text) => splitRico(text).map((parte) => (
+  parte.tipo === 'math' ? parte.valor.replace(/\\([a-zA-Z]+)\s?/g, (_, nome) => LETRAS_GREGAS[nome] ?? '').replace(/[{}]/g, '') : parte.valor
+)).join('');

@@ -57,7 +57,7 @@
       "enunciado": "O sulfato de uma amostra foi totalmente precipitado como sulfato de bário, e obtiveram-se 2,33 g de \\ce{BaSO4} (233 g/mol) após secagem. Quantos mols de sulfato havia na amostra?",
       "gabarito": { "valor": 0.01, "unidade": "mol" },
       "verificacao": "2.33 / 233",
-      "resolucaoPassoAPasso": ["Cada \\ce{BaSO4} contém um íon sulfato: n(\\ce{SO4^{2-}}) = n(\\ce{BaSO4}).", "n = 2,33 g ÷ 233 g/mol = 0,010 mol."],
+      "resolucaoPassoAPasso": ["Cada \\ce{BaSO4} contém um íon sulfato: *n*(\\ce{SO4^{2-}}) = *n*(\\ce{BaSO4}).", "*n* = 2,33 g ÷ 233 g/mol = 0,010 mol."],
       "dica": "Proporção 1 : 1 entre o precipitado e o sulfato.",
       "errosComuns": [{ "descricao": "Multiplicou a massa pela massa molar em vez de dividir.", "resposta": { "valor": 542.9, "unidade": "mol" } }],
       "revisado": false
@@ -74,11 +74,11 @@
     },
     {
       "id": "anal-espectrofotometria-q1", "temaId": "anal-espectrofotometria", "etapa": "tecnico", "dificuldade": 4, "tipo": "numerica",
-      "enunciado": "Pela lei de Beer, A = ε × b × c. Uma solução tem absorbância 0,60 numa cubeta de 1,0 cm, e a absortividade molar é 1,2 × 10⁴ L/(mol·cm). Qual é a concentração?",
+      "enunciado": "Pela lei de Beer, *A* = *ε* × *b* × *c*. Uma solução tem absorbância 0,60 numa cubeta de 1,0 cm, e a absortividade molar é 1,2 × 10⁴ L/(mol·cm). Qual é a concentração?",
       "gabarito": { "valor": 5e-5, "unidade": "mol/L" },
       "verificacao": "0.60 / (1.2e4 * 1.0)",
-      "resolucaoPassoAPasso": ["c = A ÷ (ε × b).", "c = 0,60 ÷ (1,2 × 10⁴ × 1,0) = 5,0 × 10⁻⁵ mol/L."],
-      "dica": "Isole c na lei de Beer.",
+      "resolucaoPassoAPasso": ["*c* = *A* ÷ (*ε* × *b*).", "*c* = 0,60 ÷ (1,2 × 10⁴ × 1,0) = 5,0 × 10⁻⁵ mol/L."],
+      "dica": "Isole *c* na lei de Beer.",
       "errosComuns": [{ "descricao": "Multiplicou a absorbância pela absortividade em vez de dividir.", "resposta": { "valor": 7200, "unidade": "mol/L" } }],
       "revisado": false
     },

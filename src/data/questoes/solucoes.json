@@ -36,7 +36,7 @@
       "enunciado": "Dissolvem-se 20 g de açúcar em água suficiente para formar 500 mL de solução. Qual é a concentração em g/L?",
       "gabarito": { "valor": 40, "unidade": "g/L" },
       "verificacao": "20 / 0.5",
-      "resolucaoPassoAPasso": ["Concentração comum = massa de soluto ÷ volume da solução em litros.", "500 mL = 0,5 L; C = 20 ÷ 0,5 = 40 g/L."],
+      "resolucaoPassoAPasso": ["Concentração comum = massa de soluto ÷ volume da solução em litros.", "500 mL = 0,5 L; *C* = 20 ÷ 0,5 = 40 g/L."],
       "dica": "Passe o volume para litros.",
       "errosComuns": [{ "descricao": "Usou o volume em mL sem converter para litros.", "resposta": { "valor": 0.04, "unidade": "g/L" } }],
       "revisado": false
@@ -46,7 +46,7 @@
       "enunciado": "O soro fisiológico tem 9 g/L de cloreto de sódio. Qual é a massa de cloreto de sódio em 250 mL de soro?",
       "gabarito": { "valor": 2.25, "unidade": "g" },
       "verificacao": "9 * 0.250",
-      "resolucaoPassoAPasso": ["m = C × V, com V em litros.", "m = 9 g/L × 0,250 L = 2,25 g."],
+      "resolucaoPassoAPasso": ["*m* = *C* × *V*, com *V* em litros.", "*m* = 9 g/L × 0,250 L = 2,25 g."],
       "dica": "250 mL é um quarto de litro.",
       "errosComuns": [{ "descricao": "Multiplicou pelo volume em mL.", "resposta": { "valor": 2250, "unidade": "g" } }],
       "revisado": false
@@ -66,7 +66,7 @@
       "enunciado": "Dissolvem-se 0,5 mol de NaOH em água até completar 250 mL de solução. Qual é a concentração em mol/L?",
       "gabarito": { "valor": 2, "unidade": "mol/L" },
       "verificacao": "0.5 / 0.250",
-      "resolucaoPassoAPasso": ["Concentração em quantidade de matéria = n ÷ V(L).", "0,5 mol ÷ 0,250 L = 2 mol/L."],
+      "resolucaoPassoAPasso": ["Concentração em quantidade de matéria = *n* ÷ *V*(L).", "0,5 mol ÷ 0,250 L = 2 mol/L."],
       "dica": "Converta 250 mL para litros.",
       "errosComuns": [{ "descricao": "Usou o volume em mL.", "resposta": { "valor": 0.002, "unidade": "mol/L" } }],
       "revisado": false
@@ -76,7 +76,7 @@
       "enunciado": "Qual massa de NaCl (58,5 g/mol) é necessária para preparar 2 L de solução 0,1 mol/L?",
       "gabarito": { "valor": 11.7, "unidade": "g" },
       "verificacao": "0.1 * 2 * 58.5",
-      "resolucaoPassoAPasso": ["n = C × V = 0,1 × 2 = 0,2 mol.", "m = n × M = 0,2 × 58,5 = 11,7 g."],
+      "resolucaoPassoAPasso": ["*n* = *C* × *V* = 0,1 × 2 = 0,2 mol.", "*m* = *n* × *M* = 0,2 × 58,5 = 11,7 g."],
       "dica": "Calcule primeiro quantos mols são necessários.",
       "errosComuns": [{ "descricao": "Calculou para 1 litro e esqueceu que são 2 L.", "resposta": { "valor": 5.85, "unidade": "g" } }],
       "revisado": false
@@ -113,7 +113,7 @@
     },
     {
       "id": "sol-titulo-ppm-q3", "temaId": "sol-titulo-ppm", "etapa": "em-2", "dificuldade": 1, "tipo": "multipla-escolha",
-      "enunciado": "Um rótulo diz 'álcool 70% (em volume)'. Isso significa:",
+      "enunciado": "Um rótulo diz “álcool 70% (em volume)”. Isso significa:",
       "alternativas": [{ "id": "a", "texto": "70 mL de etanol em cada 100 mL de solução" }, { "id": "b", "texto": "70 g de etanol em cada 100 g de solução" }, { "id": "c", "texto": "70 mL de água em cada 100 mL de solução" }, { "id": "d", "texto": "70 mL de etanol misturados com 100 mL de água" }],
       "gabarito": "a",
       "resolucaoPassoAPasso": ["Porcentagem em volume: volume de soluto em 100 volumes de solução.", "70% em volume: 70 mL de etanol em cada 100 mL de solução."],
@@ -126,7 +126,7 @@
       "enunciado": "100 mL de uma solução 2 mol/L são diluídos com água até 500 mL. Qual é a nova concentração?",
       "gabarito": { "valor": 0.4, "unidade": "mol/L" },
       "verificacao": "2 * 100 / 500",
-      "resolucaoPassoAPasso": ["Na diluição, a quantidade de soluto não muda: C₁V₁ = C₂V₂.", "2 × 100 = C₂ × 500, então C₂ = 0,4 mol/L."],
+      "resolucaoPassoAPasso": ["Na diluição, a quantidade de soluto não muda: *C₁V₁* = *C₂V₂*.", "2 × 100 = *C₂* × 500, então *C₂* = 0,4 mol/L."],
       "dica": "A quantidade de soluto antes e depois é a mesma.",
       "errosComuns": [{ "descricao": "Inverteu a proporção: diluir diminui a concentração.", "resposta": { "valor": 10, "unidade": "mol/L" } }],
       "revisado": false
@@ -136,7 +136,7 @@
       "enunciado": "Quanta água deve ser adicionada a 200 mL de uma solução 1,0 mol/L para obter uma solução 0,25 mol/L?",
       "gabarito": { "valor": 600, "unidade": "mL" },
       "verificacao": "200 * 1.0 / 0.25 - 200",
-      "resolucaoPassoAPasso": ["C₁V₁ = C₂V₂: 1,0 × 200 = 0,25 × V₂, então V₂ = 800 mL.", "Já há 200 mL; a água a adicionar é 800 − 200 = 600 mL."],
+      "resolucaoPassoAPasso": ["*C₁V₁* = *C₂V₂*: 1,0 × 200 = 0,25 × *V₂*, então *V₂* = 800 mL.", "Já há 200 mL; a água a adicionar é 800 − 200 = 600 mL."],
       "dica": "Calcule o volume final e desconte o volume inicial.",
       "errosComuns": [{ "descricao": "Deu o volume final, não o volume de água adicionada.", "resposta": { "valor": 800, "unidade": "mL" } }],
       "revisado": false
@@ -156,7 +156,7 @@
       "enunciado": "Misturam-se 200 mL de NaCl 0,1 mol/L com 300 mL de NaCl 0,6 mol/L. Qual é a concentração final?",
       "gabarito": { "valor": 0.4, "unidade": "mol/L" },
       "verificacao": "(0.200 * 0.1 + 0.300 * 0.6) / 0.500",
-      "resolucaoPassoAPasso": ["Quantidade de soluto: 0,2 × 0,1 + 0,3 × 0,6 = 0,02 + 0,18 = 0,20 mol.", "Volume final: 0,5 L.", "C = 0,20 ÷ 0,5 = 0,4 mol/L."],
+      "resolucaoPassoAPasso": ["Quantidade de soluto: 0,2 × 0,1 + 0,3 × 0,6 = 0,02 + 0,18 = 0,20 mol.", "Volume final: 0,5 L.", "*C* = 0,20 ÷ 0,5 = 0,4 mol/L."],
       "dica": "Some as quantidades de soluto e os volumes.",
       "errosComuns": [{ "descricao": "Fez a média simples das concentrações, ignorando os volumes.", "resposta": { "valor": 0.35, "unidade": "mol/L" } }],
       "revisado": false
@@ -166,7 +166,7 @@
       "enunciado": "Misturam-se 50 mL de HCl 0,2 mol/L com 50 mL de NaOH 0,1 mol/L. Qual é a concentração de HCl que sobra na solução final?",
       "gabarito": { "valor": 0.05, "unidade": "mol/L" },
       "verificacao": "(0.050 * 0.2 - 0.050 * 0.1) / 0.100",
-      "resolucaoPassoAPasso": ["HCl: 0,05 × 0,2 = 0,010 mol. NaOH: 0,05 × 0,1 = 0,005 mol.", "Reagem 1 : 1: sobram 0,005 mol de HCl.", "Volume final: 100 mL = 0,1 L; C = 0,005 ÷ 0,1 = 0,05 mol/L."],
+      "resolucaoPassoAPasso": ["HCl: 0,05 × 0,2 = 0,010 mol. NaOH: 0,05 × 0,1 = 0,005 mol.", "Reagem 1 : 1: sobram 0,005 mol de HCl.", "Volume final: 100 mL = 0,1 L; *C* = 0,005 ÷ 0,1 = 0,05 mol/L."],
       "dica": "Depois da reação, divida pelo volume total.",
       "errosComuns": [{ "descricao": "Dividiu pelo volume de uma só das soluções.", "resposta": { "valor": 0.1, "unidade": "mol/L" } }],
       "revisado": false
@@ -186,7 +186,7 @@
       "enunciado": "25 mL de uma solução de HCl foram titulados com NaOH 0,1 mol/L, e o ponto de equivalência foi atingido com 20 mL da base. Qual é a concentração do HCl?",
       "gabarito": { "valor": 0.08, "unidade": "mol/L" },
       "verificacao": "0.1 * 20 / 25",
-      "resolucaoPassoAPasso": ["No ponto de equivalência, n(HCl) = n(NaOH), pois a proporção é 1 : 1.", "n(NaOH) = 0,1 × 0,020 = 0,002 mol.", "C(HCl) = 0,002 ÷ 0,025 = 0,08 mol/L."],
+      "resolucaoPassoAPasso": ["No ponto de equivalência, *n*(HCl) = *n*(NaOH), pois a proporção é 1 : 1.", "*n*(NaOH) = 0,1 × 0,020 = 0,002 mol.", "*C*(HCl) = 0,002 ÷ 0,025 = 0,08 mol/L."],
       "dica": "No ponto de equivalência, as quantidades em mol se igualam (proporção 1 : 1).",
       "errosComuns": [{ "descricao": "Inverteu os volumes na conta.", "resposta": { "valor": 0.125, "unidade": "mol/L" } }],
       "revisado": false
@@ -196,7 +196,7 @@
       "enunciado": "20 mL de ácido sulfúrico foram titulados com 40 mL de NaOH 0,5 mol/L até o ponto de equivalência. Qual é a concentração do ácido? (\\ce{H2SO4 + 2NaOH -> Na2SO4 + 2H2O})",
       "gabarito": { "valor": 0.5, "unidade": "mol/L" },
       "verificacao": "0.5 * 0.040 / 2 / 0.020",
-      "resolucaoPassoAPasso": ["n(NaOH) = 0,5 × 0,040 = 0,020 mol.", "Proporção 1 : 2: n(\\ce{H2SO4}) = 0,020 ÷ 2 = 0,010 mol.", "C = 0,010 ÷ 0,020 = 0,5 mol/L."],
+      "resolucaoPassoAPasso": ["*n*(NaOH) = 0,5 × 0,040 = 0,020 mol.", "Proporção 1 : 2: *n*(\\ce{H2SO4}) = 0,020 ÷ 2 = 0,010 mol.", "*C* = 0,010 ÷ 0,020 = 0,5 mol/L."],
       "dica": "Cada \\ce{H2SO4} consome dois NaOH.",
       "errosComuns": [{ "descricao": "Usou proporção 1 : 1, esquecendo que o ácido tem dois H ionizáveis.", "resposta": { "valor": 1, "unidade": "mol/L" } }],
       "revisado": false
@@ -264,12 +264,12 @@
     },
     {
       "id": "sol-ebulioscopia-crioscopia-q3", "temaId": "sol-ebulioscopia-crioscopia", "etapa": "em-2", "dificuldade": 3, "tipo": "numerica",
-      "enunciado": "A elevação da temperatura de ebulição é ΔT = Ke × W, em que Ke da água é 0,52 °C·kg/mol e W é a molalidade. Qual é a temperatura de ebulição de uma solução de glicose com W = 0,5 mol/kg, ao nível do mar?",
+      "enunciado": "A elevação da temperatura de ebulição é Δ*T* = *Ke* × *W*, em que *Ke* da água é 0,52 °C·kg/mol e *W* é a molalidade. Qual é a temperatura de ebulição de uma solução de glicose com *W* = 0,5 mol/kg, ao nível do mar?",
       "gabarito": { "valor": 100.26, "unidade": "°C", "tolerancia": { "absoluta": 0.02 } },
       "verificacao": "100 + 0.52 * 0.5",
-      "resolucaoPassoAPasso": ["A glicose não se dissocia, então o número de partículas é o da própria molalidade.", "ΔT = 0,52 × 0,5 = 0,26 °C.", "Temperatura de ebulição: 100 + 0,26 = 100,26 °C."],
+      "resolucaoPassoAPasso": ["A glicose não se dissocia, então o número de partículas é o da própria molalidade.", "Δ*T* = 0,52 × 0,5 = 0,26 °C.", "Temperatura de ebulição: 100 + 0,26 = 100,26 °C."],
       "dica": "Calcule a elevação e some aos 100 °C.",
-      "errosComuns": [{ "descricao": "Somou Ke sem multiplicar pela molalidade.", "resposta": { "valor": 100.52, "unidade": "°C" } }],
+      "errosComuns": [{ "descricao": "Somou *Ke* sem multiplicar pela molalidade.", "resposta": { "valor": 100.52, "unidade": "°C" } }],
       "revisado": false
     },
     {
@@ -294,10 +294,10 @@
     },
     {
       "id": "sol-osmose-q3", "temaId": "sol-osmose", "etapa": "em-2", "dificuldade": 3, "tipo": "numerica",
-      "enunciado": "A pressão osmótica é π = M × R × T. Qual é a pressão osmótica de uma solução de glicose 0,1 mol/L a 27 °C? Use R = 0,082 atm·L/(mol·K).",
+      "enunciado": "A pressão osmótica é *π* = *M* × *R* × *T*. Qual é a pressão osmótica de uma solução de glicose 0,1 mol/L a 27 °C? Use *R* = 0,082 atm·L/(mol·K).",
       "gabarito": { "valor": 2.46, "unidade": "atm" },
       "verificacao": "0.1 * 0.082 * (27 + 273)",
-      "resolucaoPassoAPasso": ["T = 27 + 273 = 300 K.", "π = 0,1 × 0,082 × 300 = 2,46 atm."],
+      "resolucaoPassoAPasso": ["*T* = 27 + 273 = 300 K.", "*π* = 0,1 × 0,082 × 300 = 2,46 atm."],
       "dica": "Use a temperatura em kelvin.",
       "errosComuns": [{ "descricao": "Usou a temperatura em °C.", "resposta": { "valor": 0.2214, "unidade": "atm" } }],
       "revisado": false
