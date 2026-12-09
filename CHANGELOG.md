@@ -12,6 +12,8 @@ Formato inspirado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/)
   Aplicado às 477 questões, às 171 leituras e ao glossário.
 - Revisão de professor: questões, leituras e glossário revisados pelo Prof. Marcio Harrison dos Santos Ferreira (IFPI, Campus Paulistana), com o nome no
   material de leitura e em "Sobre e créditos".
+- Créditos do projeto em "Sobre e créditos": Maria do Carmo Sá da Silva (idealização do projeto e
+  teste com estudantes), DiamondDust01 (desenvolvimento) e o professor revisor do conteúdo.
 
 ### Alterado
 - Notas pequenas e o nome da área com mais contraste (WCAG AA) nos temas claro e escuro.
