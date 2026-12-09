@@ -6,7 +6,7 @@ import { LIMITE_DOMINADO, LIMITE_REVISAR, MIN_RESPOSTAS } from '../domain/progre
 import useSectionFocus from '../app/useSectionFocus.js';
 import { corDe } from '../app/cores.js';
 import { TABS } from '../app/navigation.js';
-import { REVISOR_TEXTO } from '../data/index.js';
+import { CREDITOS, REVISOR_TEXTO } from '../data/index.js';
 
 // Filete com a cor da área no topo do cartão de título.
 const HERO = `border-t-4 ${corDe('como-funciona').borda}`;
@@ -85,7 +85,14 @@ export default function ComoFunciona({ onOpenTab, studyAvailable, onStartGuide, 
       <Card id="ajuda-creditos" tabIndex={-1} className="scroll-mt-24 outline-none">
         <h2 className="text-lg font-bold text-white">Projeto e créditos</h2>
         <p className="mt-2 text-sm text-slate-300">Informações sobre o desenvolvimento, a instituição e as trilhas de Química.</p>
-        <p className="mt-2 text-sm text-slate-300">Revisão do conteúdo de Química: {REVISOR_TEXTO}.</p>
+        <dl data-creditos="" className="mt-3 space-y-2 text-sm">
+          {CREDITOS.map(({ papel, nome }) => (
+            <div key={papel}>
+              <dt className="text-xs font-semibold uppercase tracking-wide text-slate-400">{papel}</dt>
+              <dd className="font-semibold text-white">{nome}</dd>
+            </div>
+          ))}
+        </dl>
         {!studyAvailable && <p className="mt-2 text-sm text-slate-400">Escolha sua etapa escolar para acessar os conteúdos de Química.</p>}
         <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm">
           <li>
