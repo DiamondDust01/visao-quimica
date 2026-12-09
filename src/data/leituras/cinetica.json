@@ -1,6 +1,6 @@
 {
   "area": "cinetica",
-  "revisado": false,
+  "revisado": true,
   "leituras": [
     {
       "subtemaId": "cin-velocidade-media",

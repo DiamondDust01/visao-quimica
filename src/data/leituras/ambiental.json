@@ -1,6 +1,6 @@
 {
   "area": "ambiental",
-  "revisado": false,
+  "revisado": true,
   "leituras": [
     {
       "subtemaId": "amb-atmosfera",

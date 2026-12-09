@@ -1,6 +1,6 @@
 // Banco de questões: um arquivo por área da taxonomia ({ area, questoes: [...] }).
-// Todas as questões são originais e começam com "revisado": false até a revisão de um
-// professor de Química.
+// Todas as questões são originais; "revisado": true marca a questão revisada por professor
+// (ver src/data/revisao.json).
 import fundamentos from './fundamentos.json' with { type: 'json' };
 import estruturaAtomica from './estrutura-atomica.json' with { type: 'json' };
 import tabelaPeriodica from './tabela-periodica.json' with { type: 'json' };
