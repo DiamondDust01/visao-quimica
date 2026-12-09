@@ -54,11 +54,11 @@ export default function SubtemaItem({ node, areaNome, status, prerequisitos = []
           </h3>
           <StatusBadge status={status} />
         </div>
-        <p className="mt-0.5 text-xs font-semibold uppercase tracking-wide text-teal-300/80">{areaNome}</p>
+        <p className="mt-0.5 text-xs font-semibold uppercase tracking-wide text-teal-300">{areaNome}</p>
         <p className="mt-1 text-sm text-slate-400">{node.descricao}</p>
         <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1">
           <Difficulty value={node.dificuldade} />
-          {prerequisitos.length > 0 && <span className="text-xs text-slate-500">Depende de: {prerequisitos.join(', ')}</span>}
+          {prerequisitos.length > 0 && <span className="text-xs text-slate-400">Depende de: {prerequisitos.join(', ')}</span>}
           {onLer && (
             <button type="button" onClick={onLer} aria-label={`Ler sobre ${node.nome}`} className={`ml-auto rounded-lg border border-sky-500/50 px-3 py-1 text-xs font-bold text-sky-200 transition hover:bg-sky-500/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-sky-300`}>
               Ler

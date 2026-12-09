@@ -19,7 +19,7 @@
       "gabarito": { "camarao": "sim", "precipitado": "sim", "fervura": "nao", "sal": "nao" },
       "resolucaoPassoAPasso": ["Mudança de cor por formação de novas substâncias e formação de precipitado indicam reação.", "Ferver e dissolver não formam substâncias novas: são transformações físicas."],
       "dica": "Pergunte se surgiu uma substância nova.",
-      "errosComuns": [{ "descricao": "Achar que o sal 'sumiu' por reação: ele só está dissolvido e reaparece se a água evaporar." }],
+      "errosComuns": [{ "descricao": "Achar que o sal “sumiu” por reação: ele só está dissolvido e reaparece se a água evaporar." }],
       "revisado": false
     },
     {
@@ -138,8 +138,8 @@
       "enunciado": "Quantos mols de ferro correspondem a 3,0 × 10²⁴ átomos de ferro? Use 6,0 × 10²³ por mol.",
       "gabarito": { "valor": 5, "unidade": "mol" },
       "verificacao": "3e24 / 6e23",
-      "resolucaoPassoAPasso": ["n = número de átomos ÷ constante de Avogadro.", "n = 3,0 × 10²⁴ ÷ 6,0 × 10²³ = 5,0 mol."],
-      "dica": "Quantos 'pacotes' de 6,0 × 10²³ cabem nesse número?",
+      "resolucaoPassoAPasso": ["*n* = número de átomos ÷ constante de Avogadro.", "*n* = 3,0 × 10²⁴ ÷ 6,0 × 10²³ = 5,0 mol."],
+      "dica": "Quantos “pacotes” de 6,0 × 10²³ cabem nesse número?",
       "errosComuns": [{ "descricao": "Multiplicou em vez de dividir.", "resposta": { "valor": 1.8e48, "unidade": "mol" } }],
       "revisado": false
     },
@@ -178,7 +178,7 @@
       "enunciado": "Quantos mols de glicose, \\ce{C6H12O6}, há em 90 g de glicose? Massas atômicas: C = 12, H = 1, O = 16.",
       "gabarito": { "valor": 0.5, "unidade": "mol" },
       "verificacao": "90 / (6*12 + 12*1 + 6*16)",
-      "resolucaoPassoAPasso": ["Massa molar: 6 × 12 + 12 × 1 + 6 × 16 = 72 + 12 + 96 = 180 g/mol.", "n = m ÷ M = 90 g ÷ 180 g/mol = 0,5 mol."],
+      "resolucaoPassoAPasso": ["Massa molar: 6 × 12 + 12 × 1 + 6 × 16 = 72 + 12 + 96 = 180 g/mol.", "*n* = *m* ÷ *M* = 90 g ÷ 180 g/mol = 0,5 mol."],
       "dica": "Primeiro calcule a massa molar.",
       "errosComuns": [{ "descricao": "Dividiu a massa molar pela massa (conta invertida).", "resposta": { "valor": 2, "unidade": "mol" } }],
       "revisado": false

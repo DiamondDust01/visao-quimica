@@ -2,6 +2,7 @@ import React, { useEffect, useId, useRef } from 'react';
 import { createPortal } from 'react-dom';
 import { BookOpen, Lightbulb, X } from 'lucide-react';
 import ChemText from './ChemText.jsx';
+import { GlossarioProvider } from './Glossario.jsx';
 import { buttonPrimary } from './ui.jsx';
 
 // Material de leitura de um subtema, aberto quando o estudante diz que não sabe o conteúdo
@@ -18,6 +19,8 @@ export default function LeituraPainel({ leitura, node, areaNome, voltarLabel = '
     painelRef.current?.focus({ preventScroll: true });
     const teclas = (event) => {
       if (event.key !== 'Escape') return;
+      // Com o foco no balão do glossário, Esc fecha só o balão.
+      if (event.target?.closest?.('[data-glossario-balao]')) return;
       event.preventDefault();
       event.stopPropagation();
       fechar();
@@ -49,13 +52,16 @@ export default function LeituraPainel({ leitura, node, areaNome, voltarLabel = '
               <BookOpen className="h-4 w-4" aria-hidden="true" /> Material de leitura
             </p>
             <h2 id={tituloId} className="mt-1 text-xl font-black text-white">{node?.nome}</h2>
-            {areaNome && <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">{areaNome}</p>}
+            {areaNome && <p className="text-xs font-semibold uppercase tracking-wide text-slate-400">{areaNome}</p>}
           </div>
           <button type="button" onClick={fechar} aria-label={voltarLabel} className="-m-1 rounded-lg p-1.5 text-slate-400 hover:bg-slate-800 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-300">
             <X className="h-5 w-5" aria-hidden="true" />
           </button>
         </header>
 
+        {/* O glossário vale aqui de qualquer lugar que abra a leitura (questão, sessão ou
+            Trilha). Sem termos bloqueados: o material já explica o próprio assunto. */}
+        <GlossarioProvider temaId={leitura.subtemaId} respondida>
         <div className="space-y-4 overflow-y-auto p-5 text-slate-200">
           <p className="leading-relaxed"><ChemText text={leitura.introducao} /></p>
           {leitura.secoes.map((secao) => (
@@ -76,8 +82,9 @@ export default function LeituraPainel({ leitura, node, areaNome, voltarLabel = '
               {leitura.pontosChave.map((ponto) => <li key={ponto}><ChemText text={ponto} /></li>)}
             </ul>
           </section>
-          <p className="text-xs text-slate-500">Texto original do app, ainda sem revisão de professor. Ler o material não desconta pontos.</p>
+          <p className="text-xs text-slate-400">Texto original do app, ainda sem revisão de professor. Ler o material não desconta pontos.</p>
         </div>
+        </GlossarioProvider>
 
         <footer className="flex justify-end border-t border-slate-800 p-4">
           <button type="button" onClick={fechar} className={buttonPrimary}>{voltarLabel}</button>

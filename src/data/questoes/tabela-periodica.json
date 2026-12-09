@@ -63,7 +63,7 @@
       "id": "tab-localizacao-configuracao-q1", "temaId": "tab-localizacao-configuracao", "etapa": "em-1", "dificuldade": 2, "tipo": "tabela-periodica",
       "enunciado": "Indique o elemento cuja distribuição eletrônica é 1s² 2s² 2p⁶ 3s² 3p³.",
       "gabarito": { "simbolos": ["P"] },
-      "resolucaoPassoAPasso": ["Some os elétrons: 2 + 2 + 6 + 2 + 3 = 15. Átomo neutro: Z = 15.", "Camada de valência 3s² 3p³: 3º período, grupo 15.", "É o fósforo (P)."],
+      "resolucaoPassoAPasso": ["Some os elétrons: 2 + 2 + 6 + 2 + 3 = 15. Átomo neutro: *Z* = 15.", "Camada de valência 3s² 3p³: 3º período, grupo 15.", "É o fósforo (P)."],
       "dica": "Some os expoentes para achar o número atômico.",
       "errosComuns": [{ "descricao": "O nitrogênio tem a mesma valência (s² p³), mas na camada 2.", "resposta": "N" }],
       "revisado": false
@@ -173,7 +173,7 @@
       "enunciado": "Os lantanídeos e os actinídeos, que costumam aparecer em duas linhas abaixo da tabela, pertencem a qual bloco?",
       "alternativas": [{ "id": "a", "texto": "f" }, { "id": "b", "texto": "d" }, { "id": "c", "texto": "p" }, { "id": "d", "texto": "s" }],
       "gabarito": "a",
-      "resolucaoPassoAPasso": ["Nesses elementos, os elétrons mais energéticos ocupam subníveis f (4f nos lantanídeos e 5f nos actinídeos).", "Por isso são chamados de elementos de transição interna, do bloco f."],
+      "resolucaoPassoAPasso": ["Nesses elementos, os elétrons mais energéticos ocupam subníveis f (4f nos lantanídeos e 5f nos actinídeos).", "Por isso são chamados de **elementos de transição interna**, do bloco *f*."],
       "dica": "Eles preenchem o subnível com capacidade para 14 elétrons.",
       "errosComuns": [{ "descricao": "O bloco d é o dos metais de transição externa.", "resposta": "b" }],
       "revisado": false

@@ -16,7 +16,7 @@
       "enunciado": "Na reação \\ce{2NO2 -> 2NO + O2}, o \\ce{NO2} é consumido a 0,04 mol/(L·s). Qual é a velocidade de formação do \\ce{O2}?",
       "gabarito": { "valor": 0.02, "unidade": "mol/(L·s)" },
       "verificacao": "0.04 / 2",
-      "resolucaoPassoAPasso": ["As velocidades seguem os coeficientes: para cada 2 \\ce{NO2} consumidos, forma-se 1 \\ce{O2}.", "v(\\ce{O2}) = 0,04 ÷ 2 = 0,02 mol/(L·s)."],
+      "resolucaoPassoAPasso": ["As velocidades seguem os coeficientes: para cada 2 \\ce{NO2} consumidos, forma-se 1 \\ce{O2}.", "*v*(\\ce{O2}) = 0,04 ÷ 2 = 0,02 mol/(L·s)."],
       "dica": "Use a proporção entre os coeficientes.",
       "errosComuns": [{ "descricao": "Multiplicou pela razão dos coeficientes em vez de dividir.", "resposta": { "valor": 0.08, "unidade": "mol/(L·s)" } }],
       "revisado": false
@@ -124,7 +124,7 @@
     },
     {
       "id": "cin-lei-velocidade-q1", "temaId": "cin-lei-velocidade", "etapa": "em-2", "dificuldade": 2, "tipo": "multipla-escolha",
-      "enunciado": "Uma reação tem lei de velocidade v = k[A]²[B]. Qual é a ordem global da reação?",
+      "enunciado": "Uma reação tem lei de velocidade *v* = *k*[A]²[B]. Qual é a ordem global da reação?",
       "alternativas": [{ "id": "a", "texto": "3" }, { "id": "b", "texto": "2" }, { "id": "c", "texto": "1" }, { "id": "d", "texto": "4" }],
       "gabarito": "a",
       "resolucaoPassoAPasso": ["A ordem global é a soma dos expoentes da lei de velocidade.", "2 (em A) + 1 (em B) = 3."],
@@ -137,18 +137,18 @@
       "enunciado": "Em experimentos com a concentração de B constante, quando a concentração de A dobra, a velocidade da reação fica 4 vezes maior. Qual é a ordem da reação em relação a A?",
       "gabarito": { "valor": 2, "unidade": null, "tolerancia": { "absoluta": 0 } },
       "verificacao": "log(4) / log(2)",
-      "resolucaoPassoAPasso": ["Se v = k[A]ⁿ, dobrar [A] multiplica v por 2ⁿ.", "2ⁿ = 4, então n = 2."],
+      "resolucaoPassoAPasso": ["Se *v* = *k*[A]ⁿ, dobrar [A] multiplica *v* por 2ⁿ.", "2ⁿ = 4, então *n* = 2."],
       "dica": "Por quanto a velocidade é multiplicada quando [A] dobra?",
       "errosComuns": [{ "descricao": "Usou o fator de aumento da velocidade (4) como se fosse a ordem.", "resposta": { "valor": 4 } }],
       "revisado": false
     },
     {
       "id": "cin-lei-velocidade-q3", "temaId": "cin-lei-velocidade", "etapa": "em-2", "dificuldade": 3, "tipo": "numerica",
-      "enunciado": "Para a lei v = k[A][B], com k = 0,5 L/(mol·s), [A] = 0,2 mol/L e [B] = 0,4 mol/L, qual é a velocidade?",
+      "enunciado": "Para a lei *v* = *k*[A][B], com *k* = 0,5 L/(mol·s), [A] = 0,2 mol/L e [B] = 0,4 mol/L, qual é a velocidade?",
       "gabarito": { "valor": 0.04, "unidade": "mol/(L·s)" },
       "verificacao": "0.5 * 0.2 * 0.4",
-      "resolucaoPassoAPasso": ["Substitua os valores: v = 0,5 × 0,2 × 0,4.", "v = 0,04 mol/(L·s)."],
-      "dica": "Multiplique k pelas duas concentrações.",
+      "resolucaoPassoAPasso": ["Substitua os valores: *v* = 0,5 × 0,2 × 0,4.", "*v* = 0,04 mol/(L·s)."],
+      "dica": "Multiplique *k* pelas duas concentrações.",
       "errosComuns": [{ "descricao": "Esqueceu de multiplicar pela concentração de B.", "resposta": { "valor": 0.1, "unidade": "mol/(L·s)" } }],
       "revisado": false
     },
@@ -165,9 +165,9 @@
     {
       "id": "cin-mecanismos-q2", "temaId": "cin-mecanismos", "etapa": "olimpiadas-quimica", "dificuldade": 4, "tipo": "multipla-escolha",
       "enunciado": "Mecanismo proposto: etapa 1 (lenta) \\ce{NO2 + NO2 -> NO3 + NO}; etapa 2 (rápida) \\ce{NO3 + CO -> NO2 + CO2}. Qual é a lei de velocidade?",
-      "alternativas": [{ "id": "a", "texto": "v = k[NO₂]²" }, { "id": "b", "texto": "v = k[NO₂][CO]" }, { "id": "c", "texto": "v = k[NO₃][CO]" }, { "id": "d", "texto": "v = k[CO]" }],
+      "alternativas": [{ "id": "a", "texto": "*v* = *k*[NO₂]²" }, { "id": "b", "texto": "*v* = *k*[NO₂][CO]" }, { "id": "c", "texto": "*v* = *k*[NO₃][CO]" }, { "id": "d", "texto": "*v* = *k*[CO]" }],
       "gabarito": "a",
-      "resolucaoPassoAPasso": ["A lei de velocidade vem da etapa lenta.", "Na etapa 1, reagem duas moléculas de \\ce{NO2}: v = k[NO₂]².", "O CO só entra na etapa rápida e não aparece na lei."],
+      "resolucaoPassoAPasso": ["A lei de velocidade vem da etapa lenta.", "Na etapa 1, reagem duas moléculas de \\ce{NO2}: *v* = *k*[NO₂]².", "O CO só entra na etapa rápida e não aparece na lei."],
       "dica": "Olhe só a etapa lenta.",
       "errosComuns": [{ "descricao": "Escreveu a lei a partir da equação global; ela deve vir da etapa lenta.", "resposta": "b" }],
       "revisado": false

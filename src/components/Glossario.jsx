@@ -64,7 +64,9 @@ function TermoGlossario({ texto, entrada, contexto }) {
     };
   }, [estaAberto, etapa]);
 
-  // Foco no primeiro botão do balão a cada etapa.
+  // Foco no primeiro botão do balão a cada etapa. Enquanto é medido, o balão fica
+  // transparente (opacity 0), e não com visibility: hidden, porque um elemento com
+  // visibility: hidden não recebe foco.
   useEffect(() => {
     if (estaAberto) balaoRef.current?.querySelector('button')?.focus();
   }, [estaAberto, etapa]);
@@ -108,7 +110,7 @@ function TermoGlossario({ texto, entrada, contexto }) {
           aria-label={`Glossário: ${entrada.termo}`}
           data-glossario-balao=""
           onKeyDown={teclas}
-          style={estilo ? { position: 'fixed', ...estilo } : { position: 'fixed', visibility: 'hidden' }}
+          style={estilo ? { position: 'fixed', ...estilo } : { position: 'fixed', left: 0, top: 0, opacity: 0, pointerEvents: 'none' }}
           className="z-[70] rounded-xl border border-sky-500/50 bg-slate-900 p-4 text-left text-sm font-normal leading-relaxed text-slate-100 shadow-2xl shadow-black/40"
         >
           {etapa === 'pergunta' ? (
@@ -132,7 +134,7 @@ function TermoGlossario({ texto, entrada, contexto }) {
               </div>
               {entrada.sinonimo && <p className="text-slate-300"><span className="font-semibold text-slate-200">Em outras palavras: </span>{entrada.sinonimo}</p>}
               <p><ChemText text={entrada.explicacao} semGlossario /></p>
-              <p className="text-xs text-slate-500">Consultar o glossário não desconta pontos.</p>
+              <p className="text-xs text-slate-400">Consultar o glossário não desconta pontos.</p>
             </div>
           )}
         </div>,
