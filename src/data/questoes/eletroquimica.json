@@ -127,7 +127,7 @@
       "enunciado": "Potenciais-padrão de redução: \\ce{Cu^{2+}/Cu} = +0,34 V e \\ce{Zn^{2+}/Zn} = −0,76 V. Qual é a ddp da pilha formada por eles?",
       "gabarito": { "valor": 1.1, "unidade": "V" },
       "verificacao": "0.34 - (-0.76)",
-      "resolucaoPassoAPasso": ["ddp = E°(cátodo) − E°(ânodo).", "O cobre, de maior potencial de redução, é o cátodo.", "ddp = 0,34 − (−0,76) = 1,10 V."],
+      "resolucaoPassoAPasso": ["ddp = *E*°(cátodo) − *E*°(ânodo).", "O cobre, de maior potencial de redução, é o cátodo.", "ddp = 0,34 − (−0,76) = 1,10 V."],
       "dica": "Maior potencial de redução menos o menor.",
       "errosComuns": [{ "descricao": "Somou os potenciais em vez de subtrair.", "resposta": { "valor": -0.42, "unidade": "V" } }],
       "revisado": false
@@ -194,7 +194,7 @@
     },
     {
       "id": "eletro-corrosao-q2", "temaId": "eletro-corrosao", "etapa": "em-2", "dificuldade": 2, "tipo": "multipla-escolha",
-      "enunciado": "Placas de magnésio são presas aos cascos de aço de navios como 'metal de sacrifício'. Como elas protegem o casco?",
+      "enunciado": "Placas de magnésio são presas aos cascos de aço de navios como “metal de sacrifício”. Como elas protegem o casco?",
       "alternativas": [{ "id": "a", "texto": "O magnésio tem menor potencial de redução e se oxida no lugar do ferro" }, { "id": "b", "texto": "O magnésio forma uma tinta sobre o casco" }, { "id": "c", "texto": "O magnésio reduz o ferro já enferrujado" }, { "id": "d", "texto": "O magnésio impede a passagem de luz" }],
       "gabarito": "a",
       "resolucaoPassoAPasso": ["Em contato com o ferro, o metal de menor potencial de redução se oxida primeiro.", "O magnésio funciona como ânodo e é corroído; o ferro fica protegido.", "As placas precisam ser trocadas de tempos em tempos."],
@@ -247,7 +247,7 @@
       "enunciado": "Uma corrente de 2 A passa por um circuito durante 965 s. Qual é a carga elétrica que circulou?",
       "gabarito": { "valor": 1930, "unidade": "C" },
       "verificacao": "2 * 965",
-      "resolucaoPassoAPasso": ["Q = i × t.", "Q = 2 A × 965 s = 1930 C."],
+      "resolucaoPassoAPasso": ["*Q* = *i* × *t*.", "*Q* = 2 A × 965 s = 1930 C."],
       "dica": "Carga = corrente × tempo.",
       "errosComuns": [{ "descricao": "Dividiu o tempo pela corrente.", "resposta": { "valor": 482.5, "unidade": "C" } }],
       "revisado": false
@@ -267,7 +267,7 @@
       "enunciado": "Quanto tempo leva para depositar 10,8 g de prata com uma corrente de 5 A? Semirreação: \\ce{Ag+ + e- -> Ag}. Ag = 108 g/mol; 1 mol de elétrons = 96 500 C.",
       "gabarito": { "valor": 1930, "unidade": "s" },
       "verificacao": "10.8 / 108 * 96500 / 5",
-      "resolucaoPassoAPasso": ["10,8 g ÷ 108 g/mol = 0,1 mol de Ag, que exige 0,1 mol de elétrons.", "Carga: 0,1 × 96 500 = 9650 C.", "t = Q ÷ i = 9650 ÷ 5 = 1930 s (cerca de 32 minutos)."],
+      "resolucaoPassoAPasso": ["10,8 g ÷ 108 g/mol = 0,1 mol de Ag, que exige 0,1 mol de elétrons.", "Carga: 0,1 × 96 500 = 9650 C.", "*t* = *Q* ÷ *i* = 9650 ÷ 5 = 1930 s (cerca de 32 minutos)."],
       "dica": "Calcule a carga necessária e divida pela corrente.",
       "errosComuns": [{ "descricao": "Deu a carga em coulombs como se fosse o tempo.", "resposta": { "valor": 9650, "unidade": "s" } }],
       "revisado": false

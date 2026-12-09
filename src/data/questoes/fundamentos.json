@@ -37,7 +37,7 @@
       "enunciado": "Roupas molhadas secam no varal porque a água passa do estado líquido para o gasoso. Essa mudança de estado se chama:",
       "alternativas": [{ "id": "a", "texto": "Fusão" }, { "id": "b", "texto": "Vaporização (evaporação)" }, { "id": "c", "texto": "Condensação" }, { "id": "d", "texto": "Solidificação" }],
       "gabarito": "b",
-      "resolucaoPassoAPasso": ["A água sai do estado líquido e vai para o ar como vapor.", "A passagem de líquido para gasoso é a vaporização; quando é lenta e acontece só na superfície, chama-se evaporação."],
+      "resolucaoPassoAPasso": ["A água sai do estado líquido e vai para o ar como vapor.", "A passagem de líquido para gasoso é a vaporização; quando é lenta e acontece só na superfície, chama-se **evaporação**."],
       "dica": "De que estado para qual estado a água passou?",
       "errosComuns": [{ "descricao": "Condensação é o caminho inverso: de gás para líquido, como as gotas num copo gelado.", "resposta": "c" }, { "descricao": "Fusão é a passagem de sólido para líquido.", "resposta": "a" }],
       "revisado": false
@@ -130,7 +130,7 @@
       "enunciado": "Um bloco de metal tem massa de 54 g e volume de 20 cm³. Qual é a densidade do bloco?",
       "gabarito": { "valor": 2.7, "unidade": "g/mL", "tolerancia": { "relativa": 0.02 } },
       "verificacao": "54 / 20",
-      "resolucaoPassoAPasso": ["Densidade = massa ÷ volume.", "d = 54 g ÷ 20 cm³ = 2,7 g/cm³ (o mesmo que 2,7 g/mL)."],
+      "resolucaoPassoAPasso": ["Densidade = massa ÷ volume.", "*d* = 54 g ÷ 20 cm³ = 2,7 g/cm³ (o mesmo que 2,7 g/mL)."],
       "dica": "Divida a massa pelo volume.",
       "errosComuns": [{ "descricao": "Dividiu o volume pela massa (a conta invertida).", "resposta": { "valor": 0.37, "unidade": "g/mL" } }],
       "revisado": false
@@ -150,7 +150,7 @@
       "enunciado": "O álcool etílico tem densidade de 0,79 g/mL. Qual é a massa de 250 mL de álcool?",
       "gabarito": { "valor": 197.5, "unidade": "g", "tolerancia": { "relativa": 0.01 } },
       "verificacao": "250 * 0.79",
-      "resolucaoPassoAPasso": ["Da definição d = m ÷ V, temos m = d × V.", "m = 0,79 g/mL × 250 mL = 197,5 g."],
+      "resolucaoPassoAPasso": ["Da definição *d* = *m* ÷ *V*, temos *m* = *d* × *V*.", "m = 0,79 g/mL × 250 mL = 197,5 g."],
       "dica": "Isole a massa na fórmula da densidade.",
       "errosComuns": [{ "descricao": "Dividiu o volume pela densidade em vez de multiplicar.", "resposta": { "valor": 316.5, "unidade": "g" } }],
       "revisado": false
@@ -269,7 +269,7 @@
     },
     {
       "id": "fund-separacao-heterogeneas-q3", "temaId": "fund-separacao-heterogeneas", "etapa": "ef-6", "dificuldade": 2, "tipo": "multipla-escolha",
-      "enunciado": "Qual destes métodos NÃO serve para separar areia e água?",
+      "enunciado": "Qual destes métodos **não** serve para separar areia e água?",
       "alternativas": [{ "id": "a", "texto": "Filtração" }, { "id": "b", "texto": "Esperar a areia assentar e despejar a água com cuidado" }, { "id": "c", "texto": "Separação magnética" }, { "id": "d", "texto": "Peneira de malha bem fina" }],
       "gabarito": "c",
       "resolucaoPassoAPasso": ["Filtração, decantação e peneira fina retêm a areia ou a deixam no fundo.", "A areia comum não é atraída por ímã, então a separação magnética não funciona."],
