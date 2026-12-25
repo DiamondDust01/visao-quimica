@@ -75,6 +75,12 @@ $env:JAVA_HOME = 'C:\Program Files\Eclipse Adoptium\jdk-21...'; npm run android:
   desinstalador) e o portátil compactado (`.7z`). Precisa do NSIS e do 7-Zip; os caminhos podem
   vir das variáveis `MAKENSIS` e `SEVEN_ZIP`. O desinstalador apaga só os arquivos que instalou.
 
+Também dá para gerar os pacotes no GitHub, sem usar o computador: em **Actions > Gerar
+instaladores > Run workflow**, escolha as plataformas. Os testes rodam antes e os arquivos ficam em
+"Artifacts", no fim da página da execução, por 30 dias. O APK gerado lá usa outra chave de
+depuração: o Android pode recusar a atualização por cima de um APK feito no computador, e
+desinstalar o app apaga o progresso (exporte o backup antes).
+
 Os instaladores prontos ficam nas branches `app-pc` (Windows, com Git LFS) e `app-mobile`
 (Android); veja [BRANCHES.md](BRANCHES.md). Nenhum pacote tem assinatura digital: o Windows e o
 Android podem mostrar avisos ou bloquear. Na máquina de build, o Controle Inteligente de

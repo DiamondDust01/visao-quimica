@@ -4,6 +4,12 @@ Todas as mudanças relevantes do Visão Química ficam registradas aqui, com a d
 Formato inspirado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/); versões seguem
 [SemVer](https://semver.org/lang/pt-BR/).
 
+## [Não lançado]
+
+### Adicionado
+- Workflow do GitHub Actions "Gerar instaladores" (`.github/workflows/instaladores.yml`), que gera
+  sob demanda o APK, os pacotes do Windows e a versão web.
+
 ## [0.8.0] - 2026-12-09
 
 ### Adicionado
