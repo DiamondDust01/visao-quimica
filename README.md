@@ -80,6 +80,7 @@ instaladores > Run workflow**, escolha as plataformas. Os testes rodam antes e o
 "Artifacts", no fim da página da execução, por 30 dias. O APK gerado lá usa outra chave de
 depuração: o Android pode recusar a atualização por cima de um APK feito no computador, e
 desinstalar o app apaga o progresso (exporte o backup antes).
+A chave fixa de assinatura está pendente: veja [AGENTS.md](AGENTS.md).
 
 Os instaladores prontos ficam nas branches `app-pc` (Windows, com Git LFS) e `app-mobile`
 (Android); veja [BRANCHES.md](BRANCHES.md). Nenhum pacote tem assinatura digital: o Windows e o
